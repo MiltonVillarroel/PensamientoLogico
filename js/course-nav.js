@@ -1,5 +1,5 @@
 /**
- * course-nav.js — Panel lateral de navegación entre clases y diapositivas
+ * js/course-nav.js — Panel lateral de navegación entre clases y diapositivas
  * Pensamiento Lógico Preuniversitario · Carrera de Psicología · UMSA
  *
  * Para habilitar una nueva clase al publicarla, cambiar `ready: false` a `ready: true`.
