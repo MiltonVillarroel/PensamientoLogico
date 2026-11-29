@@ -855,7 +855,7 @@
   <div class="slide slide-scroll" data-sec="Bloque 3 · Tablas de Verdad">
     <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Bloque 3 · 35–50 min · Copi &amp; Cohen § 8.2</div>
     <div class="slide-title">Construir 4 filas y conectores básicos</div>
-    <div class="slide-subtitle">Con <span class="logic">n</span> variables hay <span class="logic">2ⁿ</span> combinaciones (2 variables → 4 filas en orden canónico <strong>VV, VF, FV, FF</strong>)</div>
+    <div class="slide-subtitle">Usamos lógica clásica: V o F. Con <span class="logic">n</span> variables hay <span class="logic">2ⁿ</span> combinaciones (2 variables → 4 filas en orden canónico <strong>VV, VF, FV, FF</strong>)</div>
     <div class="two-cols mt1" style="max-width:1060px; align-items:start;">
       <div>
         <table class="ttbl">
@@ -1056,7 +1056,7 @@
         </div>
       </div>
       <div class="card" style="border-top:4px solid var(--pink);">
-        <div class="card-label" style="color:var(--pink);">«Modus Ponens» incorrecto · Inválido (p → q, q, ∴ p)</div>
+        <div class="card-label" style="color:var(--pink);">Afirmación del consecuente · Inválido (p → q, q, ∴ p)</div>
         <div class="arg-box mt1" style="padding:10px 14px; background:var(--bg-subtle); box-shadow:none;">
           <div class="arg-row" style="padding:4px 0; font-size:0.95rem;"><span class="arg-lbl hi">P1</span><span><strong>p → q:</strong> Si llueve, estoy mojado.</span></div>
           <div class="arg-row" style="padding:4px 0; font-size:0.95rem;"><span class="arg-lbl hi">P2</span><span><strong>q:</strong> Estoy mojado.</span></div>
@@ -1405,27 +1405,26 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e1-a">
-            <div class="ex-q-statement">¿Cuál es la tesis de Elena que cuestiona Diego?</div>
+            <div class="ex-q-statement">¿Qué tesis de Elena cuestiona Diego?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e1-a-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que intentar recordar tenga ventajas en alguna prueba posterior.</span>
+                <span>El plazo de la prueba puede afectar el recuerdo.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que las dos estrategias se hayan comparado mediante textos.</span>
+                <span>Recordar y releer se pueden comparar mediante textos.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-a-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que intentar recordar sea superior en todas las pruebas, cualquiera que sea el plazo.</span>
+                <span>Recordar supera a releer cualquiera que sea el plazo.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que el tiempo pueda relacionarse con la retención.</span>
+                <span>Recordar ofrece ventajas en alguna evaluación posterior.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(1, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-a" onclick="toggleExSol(1, 'a')">
               <span>💡</span> <span id="btn-lbl-e1-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e1-a">
@@ -1433,98 +1432,95 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Diego cuestiona una superioridad universal independiente del plazo. La tesis admite como prueba contraria un plazo en que el resultado se invierta.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Elena afirma una superioridad sin excepciones: en todas las pruebas y en cualquier plazo. Diego no niega que recordar pueda ofrecer ventajas en determinados plazos; cuestiona el alcance universal de la tesis.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e1-b">
-            <div class="ex-q-statement">¿Qué resultado del estudio usa Diego como razón para cuestionar a Elena?</div>
+            <div class="ex-q-statement">¿Qué resultado usa Diego como contraejemplo a esa tesis?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e1-b-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e1-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>A los cinco minutos rindió mejor el grupo que volvió a estudiar.</span>
+                <span>Ambas estrategias rindieron igual en las tres pruebas.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-b-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>A los dos días rindió mejor el grupo que practicó recordar.</span>
+                <span>Recordar fue mejor en la prueba a los dos días.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e1-b-C">
+              <div class="ex-opt-item" id="opt-e1-b-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>A la semana rindió mejor el grupo que practicó recordar.</span>
+                <span>Releer fue mejor en la prueba a los cinco minutos.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-b-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Los participantes recordaron exactamente lo mismo en todos los plazos.</span>
+                <span>Recordar fue mejor en la prueba a la semana.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(1, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-b" onclick="toggleExSol(1, 'b')">
               <span>💡</span> <span id="btn-lbl-e1-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e1-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">A los cinco minutos, volver a estudiar superó a practicar recordar. Esa comparación basta para contradecir «en todas las pruebas». Los dos resultados demorados favorecen recordar y no cuestionan esa tesis por sí solos.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La prueba inmediata favoreció a releer. Ese resultado basta para contradecir que recordar sea superior en todos los plazos. Las ventajas posteriores de recordar no eliminan esa excepción.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e1-c">
-            <div class="ex-q-statement">Según los datos completos del estudio, ¿qué contratesis está mejor respaldada frente a la postura de Elena?</div>
+            <div class="ex-q-statement">¿Qué conclusión recoge los tres plazos informados?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e1-c-A">
+              <div class="ex-opt-item" id="opt-e1-c-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>Releer supera a recordar en toda situación.</span>
+                <span>La estrategia con mejor resultado cambia según el plazo.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>La práctica de recordar solo funciona si se utiliza un chat.</span>
+                <span>Las estrategias resultan equivalentes cuando se comparan sus plazos.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-c-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>La diferencia entre estrategias desaparece cuando se evalúa la memoria.</span>
+                <span>Releer aventaja a recordar tanto en pruebas inmediatas como diferidas.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e1-c-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e1-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>En el estudio, la ventaja entre estrategias cambia según el plazo de la prueba.</span>
+                <span>Recordar aventaja a releer tanto en pruebas inmediatas como diferidas.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(1, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-c" onclick="toggleExSol(1, 'c')">
               <span>💡</span> <span id="btn-lbl-e1-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e1-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Conserva las diferencias entre plazos. A reemplaza una universalidad refutada por la universalidad opuesta. B agrega el uso de un chat y C borra diferencias que se registraron.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En el estudio, releer tuvo ventaja a los cinco minutos y practicar el recuerdo a los dos días y a la semana. Esa conclusión conserva las tres comparaciones sin convertir una ventaja local en una regla universal.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e1-d">
-            <div class="ex-q-statement">¿Cómo refutó Diego la afirmación universal de Elena?</div>
+            <div class="ex-q-statement">¿Qué procedimiento de refutación empleó Diego?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e1-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Probó la contratesis con una tabla de verdad de dos letras.</span>
+                <span>Mostró una contradicción entre las preferencias de Elena.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-d-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>Presentó un resultado concreto contrario a la afirmación universal «en todas las pruebas».</span>
+                <span>Presentó un contraejemplo al alcance universal de la tesis.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Cuestionó a Elena por su personalidad.</span>
+                <span>Cuestionó la autoridad de quien defendía la tesis.</span>
               </div>
               <div class="ex-opt-item" id="opt-e1-d-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Mostró que ninguno de los tres resultados puede ser verdadero.</span>
+                <span>Construyó una tabla de verdad con las dos estrategias.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(1, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-d" onclick="toggleExSol(1, 'd')">
               <span>💡</span> <span id="btn-lbl-e1-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e1-d">
@@ -1532,7 +1528,7 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Diego opone a la tesis universal un resultado específico que no concuerda con ella. Para refutar una afirmación universal de ese alcance, el caso contrario es pertinente (Roediger & Karpicke, 2006; Salazar et al., s. f., pp. 12–13).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Diego enfrenta la afirmación universal con un resultado que no la cumple. No necesita demostrar que releer sea superior en todo plazo ni cuestionar a la persona que sostiene la tesis. (Roediger &amp; Karpicke, 2006; Salazar et al., s. f., pp. 12–13).</p>
               
             </div>
           </div>
@@ -1580,134 +1576,130 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e2-a">
-            <div class="ex-q-statement">En el argumento de Julia, ¿qué punto cuestiona directamente Omar?</div>
+            <div class="ex-q-statement">¿Qué relación del argumento de Julia cuestiona Omar?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e2-a-A">
                 <span class="ex-opt-letter">A.</span>
+                <span>Que una respuesta extensa pueda ser leída por estudiantes.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-B">
+                <span class="ex-opt-letter">B.</span>
                 <span>Que una respuesta extensa pueda estar bien redactada.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-a-B" data-correct="true">
-                <span class="ex-opt-letter">B.</span>
-                <span>Que la extensión de las respuestas baste como evidencia de una mejora del aprendizaje.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e2-a-C">
+              <div class="ex-opt-item" id="opt-e2-a-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que exista una herramienta llamada tutor de IA.</span>
+                <span>Que una respuesta extensa pruebe mayor aprendizaje.</span>
               </div>
               <div class="ex-opt-item" id="opt-e2-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que un estudiante pueda aprender leyendo.</span>
+                <span>Que una respuesta extensa contenga información nueva.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(2, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-a" onclick="toggleExSol(2, 'a')">
               <span>💡</span> <span id="btn-lbl-e2-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e2-a">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Omar examina la conexión entre longitud de la respuesta y aprendizaje. A, C y D son afirmaciones diferentes de la razón que cuestiona.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Omar cuestiona que la extensión de la respuesta sea evidencia suficiente de aprendizaje. No afirma que una respuesta extensa sea falsa, ilegible o incapaz de aportar información.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e2-b">
-            <div class="ex-q-statement">Con la objeción de Omar únicamente, ¿qué se puede concluir con fundamento?</div>
+            <div class="ex-q-statement">Si solo contamos con la objeción de Omar, ¿qué queda establecido?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e2-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que el tutor perjudica a todos los estudiantes.</span>
+                <span>La brevedad de una respuesta asegura un mejor aprendizaje.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-b-B">
+              <div class="ex-opt-item" id="opt-e2-b-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que la tesis de Julia ya está demostrada porque ofreció una razón.</span>
+                <span>El efecto del tutor sobre el aprendizaje sigue sin probarse.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-b-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e2-b-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que aún hace falta comprobar si el tutor mejora el aprendizaje con evidencia adicional.</span>
+                <span>El tutor mejoró el aprendizaje por explicar con detalle.</span>
               </div>
               <div class="ex-opt-item" id="opt-e2-b-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que toda respuesta breve enseña mejor que una extensa.</span>
+                <span>El tutor redujo el aprendizaje de quienes lo utilizaron.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(2, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-b" onclick="toggleExSol(2, 'b')">
               <span>💡</span> <span id="btn-lbl-e2-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e2-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La razón es insuficiente para decidir la tesis. Queda pendiente comprobar la mejora. De la objeción no se obtiene que el tutor perjudique, que las respuestas breves sean superiores ni que la tesis ya esté demostrada.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Cuestionar la razón ofrecida deja la tesis sin ese apoyo suficiente. No demuestra por sí mismo la tesis contraria. El efecto real del tutor necesita una comprobación independiente.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e2-c">
-            <div class="ex-q-statement">¿Qué dato permitiría evaluar directamente si el tutor mejora el aprendizaje?</div>
+            <div class="ex-q-statement">¿Qué dato mediría más directamente el aprendizaje, comparando grupos semejantes?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e2-c-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e2-c-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Cómo resuelven los estudiantes tareas posteriores sin ayuda del tutor, comparándolos adecuadamente.</span>
+                <span>La preferencia por explicaciones extensas del tutor.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-c-B">
+              <div class="ex-opt-item" id="opt-e2-c-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>Cuántos párrafos puede generar el tutor en un minuto.</span>
+                <span>El desempeño posterior al resolver tareas sin ayuda.</span>
               </div>
               <div class="ex-opt-item" id="opt-e2-c-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Si Julia prefiere respuestas extensas.</span>
+                <span>La cantidad de recomendaciones que recibe el tutor.</span>
               </div>
               <div class="ex-opt-item" id="opt-e2-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Cuántas personas recomiendan el tutor en su página.</span>
+                <span>La cantidad de párrafos generados por el asistente.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(2, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-c" onclick="toggleExSol(2, 'c')">
               <span>💡</span> <span id="btn-lbl-e2-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e2-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una tarea posterior sin ayuda aporta información sobre lo que el estudiante puede hacer por sí mismo. La cantidad de párrafos, la preferencia o la popularidad no establecen ese aprendizaje.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El desempeño posterior sin ayuda permite examinar qué pueden hacer los estudiantes por sí mismos. La extensión, las preferencias y las recomendaciones no miden directamente esa capacidad. La comparación debe controlar diferencias relevantes entre grupos.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e2-d">
-            <div class="ex-q-statement">Si un chat resume el diálogo diciendo «Omar probó que el tutor es perjudicial», ¿qué respuesta corrige ese error con precisión?</div>
+            <div class="ex-q-statement">Un chat dice «Omar probó que el tutor perjudica el aprendizaje». ¿Qué corrección corresponde?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e2-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>«Omar confirmó que los estudiantes aprendieron menos».</span>
+                <span>Omar probó que el tutor no puede aportar información útil.</span>
               </div>
               <div class="ex-opt-item" id="opt-e2-d-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>«Omar probó que toda respuesta extensa es falsa».</span>
+                <span>Omar probó que las respuestas extensas contienen errores.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-d-C">
+              <div class="ex-opt-item" id="opt-e2-d-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>«Omar mostró que ninguna herramienta puede mejorar el aprendizaje».</span>
+                <span>Omar cuestionó una razón, sin probar el efecto del tutor.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e2-d-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e2-d-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>«Omar solo cuestionó la razón ofrecida; el efecto real del tutor requiere una comprobación independiente».</span>
+                <span>Omar probó una reducción del aprendizaje de los estudiantes.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(2, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-d" onclick="toggleExSol(2, 'd')">
               <span>💡</span> <span id="btn-lbl-e2-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e2-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Expresa lo que realmente alcanzó la objeción. Las otras respuestas convierten la limitación de una defensa en una afirmación más fuerte sobre el efecto del tutor (Bastani et al., 2025; Weston, 2006, pp. 101–104).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La objeción señala que la longitud no basta como evidencia. El diálogo no incluye un resultado empírico que demuestre perjuicio o beneficio del tutor. Hay que distinguir la evaluación del apoyo de una tesis de la verdad de esa tesis. (Bastani et al., 2025; Weston, 2006, pp. 101–104).</p>
               
             </div>
           </div>
@@ -1755,27 +1747,26 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e3-a">
-            <div class="ex-q-statement">¿Qué fórmula simboliza correctamente «No es cierto que Ana reciba un aviso y mire el teléfono»?</div>
+            <div class="ex-q-statement">¿Qué fórmula expresa «No es cierto que Ana reciba un aviso y mire el teléfono»?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e3-a-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>¬p ∧ ¬q</span>
+                <span>p ∧ ¬q</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>p ∧ ¬q</span>
+                <span>¬p ∧ ¬q</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-a-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>¬p ∨ q</span>
+                <span>¬p ∧ q</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-a-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
                 <span>¬(p ∧ q)</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(3, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-a" onclick="toggleExSol(3, 'a')">
               <span>💡</span> <span id="btn-lbl-e3-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e3-a">
@@ -1783,106 +1774,103 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«No es cierto que» niega toda la conjunción. La expresión interior es p ∧ q. Negar cada componente por separado correspondería al segundo enunciado («Ana no recibe un aviso y no mira el teléfono», ¬p ∧ ¬q).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La negación alcanza a la conjunción completa. El enunciado niega que ocurran ambas acciones, sin exigir que las dos dejen de ocurrir. Negar cada proposición y unirlas con «y» expresa una condición diferente.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e3-b">
-            <div class="ex-q-statement">Si evaluamos ¬(p ∧ q) en los cuatro casos posibles —1) p=V, q=V; 2) p=V, q=F; 3) p=F, q=V; 4) p=F, q=F—, ¿qué cuatro resultados se obtienen en ese orden?</div>
+            <div class="ex-q-statement">Evalúa «No es cierto que Ana reciba un aviso y mire el teléfono» en los casos (p,q): (V,V), (V,F), (F,V), (F,F). ¿Qué secuencia resulta?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e3-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>V, F, F, F.</span>
+                <span>V, V, V, F.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e3-b-B" data-correct="true">
+              <div class="ex-opt-item" id="opt-e3-b-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>F, V, V, V.</span>
+                <span>V, F, F, F.</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-b-C">
                 <span class="ex-opt-letter">C.</span>
                 <span>F, F, F, V.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e3-b-D">
+              <div class="ex-opt-item" id="opt-e3-b-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>V, V, V, F.</span>
+                <span>F, V, V, V.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(3, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-b" onclick="toggleExSol(3, 'b')">
               <span>💡</span> <span id="btn-lbl-e3-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e3-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La conjunción interior (p ∧ q) es V solo en la primera fila. Al negarla se invierten los cuatro valores y se obtiene F, V, V, V.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La conjunción p ∧ q solo es verdadera en VV. Al negarla se obtiene F, V, V, V. Cada posición corresponde al orden de casos indicado; la tabla de solución muestra el cálculo intermedio.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p ∧ q</th><th>¬(p ∧ q)</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e3-c">
-            <div class="ex-q-statement">¿En cuál de estas situaciones resulta verdadero que «No es cierto que Ana reciba un aviso y mire el teléfono» (¬(p ∧ q) = V), pero falso que «Ana no recibe un aviso y no mira el teléfono» (¬p ∧ ¬q = F)?</div>
+            <div class="ex-q-statement">¿En qué dos casos (p,q) es verdadera «No es cierto que Ana reciba un aviso y mire el teléfono», y falsa «Ana no recibe un aviso y no mira el teléfono»?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e3-c-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e3-c-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>p = V, q = F.</span>
+                <span>(V,V) y (F,F).</span>
               </div>
-              <div class="ex-opt-item" id="opt-e3-c-B">
+              <div class="ex-opt-item" id="opt-e3-c-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>p = V, q = V.</span>
+                <span>(V,F) y (F,V).</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-c-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>p = F, q = F.</span>
+                <span>(V,V) y (F,V).</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>No existe ninguna combinación en que ocurra eso.</span>
+                <span>(V,F) y (F,F).</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(3, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-c" onclick="toggleExSol(3, 'c')">
               <span>💡</span> <span id="btn-lbl-e3-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e3-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Si Ana recibe un aviso pero no mira el teléfono (fila VF, resaltada), ¬(p ∧ q) es V y ¬p ∧ ¬q es F. La fila FV también cumple eso, pero no aparece entre las opciones.</p>
-              <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>¬(p ∧ q)</th><th>¬p</th><th>¬q</th><th>¬p ∧ ¬q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-valid"><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En VF y FV ocurre exactamente una de las acciones: es falso que ocurran ambas y también es falso que no ocurra ninguna. Por eso ¬(p ∧ q) es verdadera y ¬p ∧ ¬q es falsa en las dos filas mixtas. VV no cumple la primera condición; FF no cumple la segunda.</p>
+              <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>¬(p ∧ q)</th><th>¬p</th><th>¬q</th><th>¬p ∧ ¬q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-valid"><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr class="row-valid"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e3-d">
-            <div class="ex-q-statement">¿Qué valor de verdad tiene «Ana recibe un aviso o mira el teléfono, o ambas cosas» (p ∨ q) cuando p = V y q = V?</div>
+            <div class="ex-q-statement">Ana recibe un aviso y mira el teléfono. Usando «o» inclusiva, ¿qué valor tiene «Ana recibe un aviso o mira el teléfono»?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e3-d-A">
+              <div class="ex-opt-item" id="opt-e3-d-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>F, porque «o» siempre exige elegir una sola alternativa.</span>
+                <span>V, porque la disyunción admite ambas acciones verdaderas.</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-d-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>F, porque las dos proposiciones deben ser falsas.</span>
+                <span>F, porque la disyunción exige ambas acciones falsas.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e3-d-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e3-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>V, porque la disyunción inclusiva permite ambas.</span>
+                <span>V, porque la disyunción exige ambas acciones verdaderas.</span>
               </div>
               <div class="ex-opt-item" id="opt-e3-d-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Depende de quién haya enviado el aviso, aunque p y q ya tengan valores fijados.</span>
+                <span>F, porque la disyunción exige una sola acción verdadera.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(3, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-d" onclick="toggleExSol(3, 'd')">
               <span>💡</span> <span id="btn-lbl-e3-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e3-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«O ambas cosas» establece el sentido inclusivo. En la fila VV (resaltada), p ∨ q es V (Copi & Cohen, 2007, pp. 324–328).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La disyunción inclusiva es verdadera cuando al menos una parte es verdadera, incluido el caso en que ambas lo son. La opción que también responde V pero exige ambas confunde la disyunción con la conjunción. (Copi &amp; Cohen, 2007, pp. 324–328).</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p ∨ q</th></tr></thead><tbody><tr class="row-valid"><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
@@ -1930,27 +1918,26 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e4-a">
-            <div class="ex-q-statement">¿Qué fórmula simboliza correctamente la regla «Ana accede a la actividad solo si tiene permiso»?</div>
+            <div class="ex-q-statement">¿Qué fórmula representa «Ana accede a la actividad solo si tiene permiso»?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e4-a-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
                 <span>p → q</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>q → p</span>
+                <span>p ↔ q</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-a-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>p ↔ q</span>
+                <span>p ∧ q</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>p ∧ q</span>
+                <span>q → p</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(4, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-a" onclick="toggleExSol(4, 'a')">
               <span>💡</span> <span id="btn-lbl-e4-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e4-a">
@@ -1958,106 +1945,103 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«Accede solo si tiene permiso» exige permiso cada vez que hay acceso; lo que va después de «solo si» es el consecuente. Se traduce p → q.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«Solo si tiene permiso» presenta el permiso como requisito para acceder: si p, entonces q. La frase no garantiza que toda persona con permiso acceda ni exige que ambas proposiciones tengan siempre el mismo valor.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e4-b">
-            <div class="ex-q-statement">Según la regla «Ana accede solo si tiene permiso», ¿qué afirmación describe correctamente la relación entre ambas condiciones?</div>
+            <div class="ex-q-statement">Según la regla, ¿qué relación existe entre tener permiso y acceder?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e4-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Tener permiso basta por sí solo para asegurar el acceso.</span>
+                <span>Acceder es necesario para tener permiso.</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-b-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Acceder y tener permiso son condiciones equivalentes.</span>
+                <span>Tener permiso equivale a acceder.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e4-b-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e4-b-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Tener permiso es condición necesaria para acceder.</span>
+                <span>Tener permiso es suficiente para acceder.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e4-b-D">
+              <div class="ex-opt-item" id="opt-e4-b-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>Acceder es condición necesaria para tener permiso.</span>
+                <span>Tener permiso es necesario para acceder.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(4, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-b" onclick="toggleExSol(4, 'b')">
               <span>💡</span> <span id="btn-lbl-e4-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e4-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El permiso es necesario (consecuente de p → q). Como muestra la fila FV, tener permiso no obliga a acceder (q → p sería F ahí), así que tampoco son equivalentes.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La regla excluye el acceso sin permiso; en ese sentido el permiso es necesario. Tenerlo no obliga a acceder. Invertir la relación introduciría una regla adicional que el caso no proporciona.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th><th>q → p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e4-c">
-            <div class="ex-q-statement">¿En cuál de los siguientes casos Ana incumple la regla («Ana accede solo si tiene permiso»), volviendo falso el condicional p → q?</div>
+            <div class="ex-q-statement">¿Cuál de estos casos incumple «Ana accede solo si tiene permiso»?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e4-c-A">
+              <div class="ex-opt-item" id="opt-e4-c-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>p = V, q = V.</span>
+                <span>Accede y no tiene permiso.</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>p = F, q = V.</span>
+                <span>Accede y tiene permiso.</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-c-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>p = F, q = F.</span>
+                <span>No accede y no tiene permiso.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e4-c-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e4-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>p = V, q = F.</span>
+                <span>No accede y tiene permiso.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(4, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-c" onclick="toggleExSol(4, 'c')">
               <span>💡</span> <span id="btn-lbl-e4-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e4-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La regla falla únicamente al acceder sin permiso: fila p = V, q = F (resaltada).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La única infracción es acceder sin cumplir el requisito. En un condicional material p → q corresponde a p verdadera y q falsa. Las situaciones sin acceso no violan esa regla.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e4-d">
-            <div class="ex-q-statement">Si Ana tiene permiso y decide no acceder, ¿qué valor de verdad toma la fórmula de la regla y por qué?</div>
+            <div class="ex-q-statement">Ana tiene permiso y decide no acceder. ¿Cómo se evalúa la regla como condicional material?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e4-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>F, porque tener permiso obliga a acceder.</span>
+                <span>Falsa: el permiso obliga a realizar el acceso.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e4-d-B" data-correct="true">
+              <div class="ex-opt-item" id="opt-e4-d-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>V, porque esa situación corresponde a la fila p = F, q = V.</span>
+                <span>Falsa: permiso y acceso tienen valores distintos.</span>
               </div>
               <div class="ex-opt-item" id="opt-e4-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>F, porque antecedente y consecuente tienen valores distintos.</span>
+                <span>Indeterminada: falta conocer el motivo de su decisión.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e4-d-D">
+              <div class="ex-opt-item" id="opt-e4-d-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>Es imposible calcularlo con esos datos.</span>
+                <span>Verdadera: no hubo acceso sin permiso.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(4, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-d" onclick="toggleExSol(4, 'd')">
               <span>💡</span> <span id="btn-lbl-e4-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e4-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Tener permiso (q = V) y no acceder (p = F) corresponde a la fila FV (resaltada), donde p → q es V. La tabla evalúa esa fila concreta y no sustituye observar la plataforma (Copi & Cohen, 2007, pp. 338–343).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Con p falsa y q verdadera, p → q es verdadero. La regla solo prohíbe acceder sin permiso y no impone una obligación de usarlo. El motivo de la decisión no interviene en el cálculo de ese condicional. (Copi &amp; Cohen, 2007, pp. 338–343).</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-valid"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
@@ -2105,45 +2089,43 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e5-a">
-            <div class="ex-q-statement">La expresión «si y solo si» exige que se cumplan dos condicionales a la vez. ¿Cuáles son?</div>
+            <div class="ex-q-statement">¿Qué dos direcciones exige «El registro se completa si y solo si se envió la respuesta»?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e5-a-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>p ∨ q y ¬p.</span>
+                <span>p ∨ q y ¬p ∨ ¬q.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e5-a-B" data-correct="true">
+              <div class="ex-opt-item" id="opt-e5-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>p → q y q → p.</span>
+                <span>q → p y p ∨ q.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-a-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>p → q y ¬q.</span>
+                <span>p → q y p ∧ q.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e5-a-D">
+              <div class="ex-opt-item" id="opt-e5-a-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>p ∧ q y ¬p ∧ ¬q simultáneamente.</span>
+                <span>p → q y q → p.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(5, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-a" onclick="toggleExSol(5, 'a')">
               <span>💡</span> <span id="btn-lbl-e5-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e5-a">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El bicondicional (p ↔ q) reúne las dos direcciones: p → q (si se completó el registro, se envió la respuesta) y q → p (si se envió la respuesta, se completa el registro).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La regla exige que completar el registro implique haber enviado la respuesta y que enviar la respuesta implique completar el registro. El bicondicional reúne ambas direcciones; una sola no basta.</p>
               
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e5-b">
-            <div class="ex-q-statement">Si calculamos el bicondicional p ↔ q en los cuatro casos posibles —1) p=V, q=V; 2) p=V, q=F; 3) p=F, q=V; 4) p=F, q=F—, ¿qué cuatro resultados se obtienen en ese orden?</div>
+            <div class="ex-q-statement">Evalúa p ↔ q en los casos (p,q): (V,V), (V,F), (F,V), (F,F). ¿Qué secuencia resulta?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e5-b-A">
+              <div class="ex-opt-item" id="opt-e5-b-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>V, F, V, V.</span>
+                <span>V, F, F, V.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-b-B">
                 <span class="ex-opt-letter">B.</span>
@@ -2151,36 +2133,35 @@
               </div>
               <div class="ex-opt-item" id="opt-e5-b-C">
                 <span class="ex-opt-letter">C.</span>
+                <span>V, F, V, V.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-D">
+                <span class="ex-opt-letter">D.</span>
                 <span>F, V, V, F.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e5-b-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>V, F, F, V.</span>
-              </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(5, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-b" onclick="toggleExSol(5, 'b')">
               <span>💡</span> <span id="btn-lbl-e5-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e5-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Los valores de p y q coinciden en VV y FF, y difieren en VF y FV. La columna resulta V, F, F, V.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El bicondicional es verdadero cuando p y q coinciden, tanto en VV como en FF, y falso cuando difieren. Esto expresa el cumplimiento simultáneo de las dos direcciones.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th><th>q → p</th><th>p ↔ q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e5-c">
-            <div class="ex-q-statement">¿En cuál de estos casos se cumple la regla en un solo sentido (p → q es V), pero falla el bicondicional de doble sentido (p ↔ q es F)?</div>
+            <div class="ex-q-statement">¿En qué caso p → q es verdadero y p ↔ q es falso?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e5-c-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>p = V, q = V.</span>
+                <span>p = F, q = F.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>p = V, q = F.</span>
+                <span>p = V, q = V.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-c-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
@@ -2188,10 +2169,10 @@
               </div>
               <div class="ex-opt-item" id="opt-e5-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>p = F, q = F.</span>
+                <span>p = V, q = F.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(5, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-c" onclick="toggleExSol(5, 'c')">
               <span>💡</span> <span id="btn-lbl-e5-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e5-c">
@@ -2199,40 +2180,39 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En FV (resaltada) el condicional p → q es V, pero p ↔ q es F porque falla la dirección inversa (q → p es F). Muestra qué añade exigir ambos sentidos.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En FV el condicional p → q no se incumple, pero la dirección q → p es falsa. Por eso el bicondicional falla. VV y FF satisfacen ambos; VF hace falso también p → q.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th><th>p ↔ q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e5-d">
-            <div class="ex-q-statement">Si en un caso concreto el sistema no completó el registro (p = F) y tampoco se envió la respuesta (q = F), ¿qué podemos concluir sobre el bicondicional p ↔ q?</div>
+            <div class="ex-q-statement">No se completó el registro y no se envió la respuesta. ¿Qué permite afirmar ese caso sobre p ↔ q?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e5-d-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e5-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que el bicondicional es V en ese caso, aunque comprobar un solo caso no demuestra que la regla funcione siempre.</span>
+                <span>Es falso en ese caso; no se realizó ninguna de las acciones.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e5-d-B">
+              <div class="ex-opt-item" id="opt-e5-d-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que el bicondicional es F porque ambas proposiciones son falsas.</span>
+                <span>Es verdadero en ese caso; queda por revisar los demás.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que todas las actividades de la plataforma funcionan correctamente.</span>
+                <span>Es falso en ese caso; ambas proposiciones son falsas.</span>
               </div>
               <div class="ex-opt-item" id="opt-e5-d-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que la tabla carece de una fila para ese caso.</span>
+                <span>Es verdadero en ese caso; queda probada la regla general.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(5, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-d" onclick="toggleExSol(5, 'd')">
               <span>💡</span> <span id="btn-lbl-e5-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e5-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En FF (resaltada), ambas proposiciones tienen el mismo valor y el bicondicional es V. Comprobar esa fila no garantiza el funcionamiento universal del sistema (Copi & Cohen, 2007, pp. 342–343 y 362).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En FF ambos lados coinciden, así que el bicondicional es verdadero en esa fila. Evaluar una sola situación no demuestra que un sistema real cumpla la regla en todas sus ejecuciones. (Copi &amp; Cohen, 2007, pp. 342–343 y 362).</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p ↔ q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr class="row-valid"><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
@@ -2280,134 +2260,130 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e6-a">
-            <div class="ex-q-statement">Al evaluar p = V y p = F en la tabla, ¿cómo se clasifican las fórmulas I, II y III en ese orden?</div>
+            <div class="ex-q-statement">¿Cómo se clasifican I, II y III al considerar todos los valores posibles de p?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e6-a-A">
+              <div class="ex-opt-item" id="opt-e6-a-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>Contingencia, contradicción, tautología.</span>
+                <span>Tautología, contradicción, contingencia.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Contradicción, tautología, contingencia.</span>
+                <span>Contingencia, contradicción, tautología.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e6-a-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e6-a-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Tautología, contradicción, contingencia.</span>
+                <span>Tautología, contingencia, contradicción.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Tautología, contingencia, contradicción.</span>
+                <span>Contradicción, tautología, contingencia.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(6, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-a" onclick="toggleExSol(6, 'a')">
               <span>💡</span> <span id="btn-lbl-e6-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e6-a">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">I es V en todas las filas, II es F en todas y III cambia. Son tautología, contradicción y contingencia, respectivamente.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">I, p ∨ ¬p, es verdadera con ambos valores de p; II, p ∧ ¬p, es falsa con ambos; III, p, cambia de valor. La clasificación usa la columna completa, no una sola observación del registro.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>¬p</th><th>I: p ∨ ¬p</th><th>II: p ∧ ¬p</th><th>III: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e6-b">
-            <div class="ex-q-statement">¿Qué valor de verdad toma la fórmula II (p ∧ ¬p) tanto cuando p = V como cuando p = F?</div>
+            <div class="ex-q-statement">¿Qué secuencia produce II, p ∧ ¬p, al evaluar primero p = V y después p = F?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e6-b-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e6-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>F en ambas filas.</span>
+                <span>V, F.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e6-b-B">
+              <div class="ex-opt-item" id="opt-e6-b-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>V en ambas filas.</span>
+                <span>F, F.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-b-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>V cuando p es V y F cuando p es F.</span>
+                <span>F, V.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-b-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>F cuando p es V y V cuando p es F.</span>
+                <span>V, V.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(6, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-b" onclick="toggleExSol(6, 'b')">
               <span>💡</span> <span id="btn-lbl-e6-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e6-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Siempre que p es V, ¬p es F, y viceversa. La conjunción nunca reúne dos V, así que II es F en ambas filas.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una proposición y su negación nunca son verdaderas simultáneamente en la lógica clásica usada aquí. En cada fila una de ellas es falsa, de modo que la conjunción es falsa en ambas.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>¬p</th><th>II: p ∧ ¬p</th></tr></thead><tbody><tr class="row-alert"><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e6-c">
-            <div class="ex-q-statement">¿Qué requisito debe cumplir la tabla de verdad de una fórmula para clasificarla como tautología?</div>
+            <div class="ex-q-statement">¿Qué condición caracteriza a una tautología en su tabla de verdad?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e6-c-A">
+              <div class="ex-opt-item" id="opt-e6-c-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que sea V en la fila que describe lo ocurrido ese día.</span>
+                <span>Su resultado es verdadero en todas las filas.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que todas sus proposiciones simples sean verdaderas.</span>
+                <span>Su resultado es verdadero en el caso observado.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-c-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que tenga al menos una fila V.</span>
+                <span>Su resultado es verdadero en alguna fila de la tabla.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e6-c-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e6-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que su columna de resultado sea V en todas las filas (todos los casos posibles).</span>
+                <span>Sus proposiciones simples son verdaderas en una fila.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(6, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-c" onclick="toggleExSol(6, 'c')">
               <span>💡</span> <span id="btn-lbl-e6-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e6-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una tautología exige V en todas las asignaciones (como I). Tener una sola fila V es compatible con una contingencia (como III, que falla en la fila 2).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una tautología resulta verdadera para todas las combinaciones posibles. Ser verdadera en alguna fila solo descarta la contradicción; el caso observado por sí solo no determina la clasificación completa.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>¬p</th><th>I: p ∨ ¬p</th><th>III: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e6-d">
-            <div class="ex-q-statement">Si sabemos que la fórmula I (p ∨ ¬p: «La respuesta quedó registrada o no quedó registrada») es una tautología, ¿qué podemos afirmar con certeza?</div>
+            <div class="ex-q-statement">I, p ∨ ¬p, es una tautología. ¿Qué establece esto sobre el registro de la respuesta?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e6-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que la respuesta efectivamente quedó registrada.</span>
+                <span>Establece que p ocurrió en el registro observado.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e6-d-B" data-correct="true">
+              <div class="ex-opt-item" id="opt-e6-d-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que esa estructura lógica es V tanto si la respuesta quedó registrada como si no.</span>
+                <span>Establece que p y su negación ocurrieron a la vez.</span>
               </div>
               <div class="ex-opt-item" id="opt-e6-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que las respuestas de todos los estudiantes son correctas.</span>
+                <span>Establece que p no ocurrió en el registro observado.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e6-d-D">
+              <div class="ex-opt-item" id="opt-e6-d-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que p y ¬p son verdaderas simultáneamente.</span>
+                <span>Establece la verdad de I sin decidir si ocurrió p.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(6, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-d" onclick="toggleExSol(6, 'd')">
               <span>💡</span> <span id="btn-lbl-e6-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e6-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La estructura es verdadera en ambas posibilidades para p. Para averiguar si una respuesta realmente quedó registrada hace falta comprobar el registro (Copi & Cohen, 2007, pp. 361–362).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La forma es verdadera tanto si la respuesta quedó registrada como si no. Por eso conocer la tautología no permite averiguar cuál de los dos hechos ocurrió: para eso hace falta observar el registro. (Copi &amp; Cohen, 2007, pp. 361–362).</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>¬p</th><th>I: p ∨ ¬p</th></tr></thead><tbody><tr class="row-valid"><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-valid"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
@@ -2455,45 +2431,43 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e7-a">
-            <div class="ex-q-statement">Al evaluar la validez de ambos argumentos mediante sus tablas de verdad, ¿qué resultado se obtiene?</div>
+            <div class="ex-q-statement">¿Cómo se clasifican I: p → q, p, ∴ q e II: p → q, q, ∴ p?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e7-a-A">
+              <div class="ex-opt-item" id="opt-e7-a-A" data-correct="true">
                 <span class="ex-opt-letter">A.</span>
-                <span>Los dos argumentos son válidos.</span>
+                <span>I es válido; II es inválido.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Los dos argumentos son inválidos.</span>
+                <span>I es inválido; II es válido.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-a-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>I es inválido y II es válido.</span>
+                <span>I es inválido; II es inválido.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e7-a-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e7-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>I es válido y II es inválido.</span>
+                <span>I es válido; II es válido.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(7, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-a" onclick="toggleExSol(7, 'a')">
               <span>💡</span> <span id="btn-lbl-e7-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e7-a">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En I, solo VV hace verdaderas ambas premisas (p → q y p), y allí q es V. En II, la fila FV hace verdaderas ambas premisas (p → q y q) pero falsa la conclusión p.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">I es modus ponens y no admite premisas verdaderas con conclusión falsa. II afirma el consecuente y sí admite ese caso: p falsa y q verdadera. Se evalúan las formas bajo la misma interpretación de p y q.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>p → q</th></tr></thead><tbody><tr class="row-valid"><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e7-b">
-            <div class="ex-q-statement">¿Qué combinación de p y q (fila de la tabla) demuestra que el Argumento II (p → q, q, ∴ p) es inválido?</div>
+            <div class="ex-q-statement">¿Qué fila hace verdaderas las premisas de II y falsa su conclusión?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e7-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>p = V, q = V.</span>
+                <span>p = V, q = F.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-b-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
@@ -2501,14 +2475,14 @@
               </div>
               <div class="ex-opt-item" id="opt-e7-b-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>p = V, q = F.</span>
+                <span>p = F, q = F.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-b-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>p = F, q = F.</span>
+                <span>p = V, q = V.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(7, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-b" onclick="toggleExSol(7, 'b')">
               <span>💡</span> <span id="btn-lbl-e7-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e7-b">
@@ -2516,73 +2490,71 @@
                 <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La fila FV (resaltada) muestra respuesta no enviada (p = F) con comprobante recibido (q = V). Ambas premisas son V y la conclusión p es F.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En FV, p → q y q son verdaderas mientras que p, la conclusión de II, es falsa. Una fila solo es un contraejemplo a la validez si cumple las tres condiciones a la vez.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: q</th><th>∴ C: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e7-c">
-            <div class="ex-q-statement">En el Argumento I (p → q, p, ∴ q), ¿qué ocurre en la única fila donde sus dos premisas son verdaderas?</div>
+            <div class="ex-q-statement">En I, ¿qué ocurre cuando sus dos premisas, p → q y p, son verdaderas?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e7-c-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e7-c-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>La conclusión q también es V, por lo que no existe ningún contraejemplo.</span>
+                <span>p → q es falsa: la fila es VF.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>La conclusión q es F, por lo que queda refutado el argumento.</span>
+                <span>q también es falsa: la fila es VF.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e7-c-C">
+              <div class="ex-opt-item" id="opt-e7-c-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>La premisa p → q resulta F.</span>
+                <span>q también es verdadera: la fila es VV.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Las dos premisas tienen valores diferentes.</span>
+                <span>p y q son falsas: la fila es FF.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(7, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-c" onclick="toggleExSol(7, 'c')">
               <span>💡</span> <span id="btn-lbl-e7-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e7-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La única fila pertinente para I es VV (resaltada): ambas premisas son V y la conclusión q también es V. No hay contraejemplo formal.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La premisa p exige p verdadera. Entre esas filas, p → q solo es verdadera si q también lo es. La única fila con ambas premisas verdaderas es VV y no refuta la conclusión.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: p</th><th>∴ C: q</th></tr></thead><tbody><tr class="row-valid"><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e7-d">
-            <div class="ex-q-statement">Una compañera señala la fila p = V, q = F y dice: «Como la conclusión q es falsa aquí, el Argumento I es inválido». ¿Por qué está equivocada?</div>
+            <div class="ex-q-statement">¿Por qué la fila p = V, q = F no refuta la validez de I?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e7-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Porque p es V, y un antecedente verdadero impide usar esa fila.</span>
+                <span>Porque un antecedente verdadero excluye evaluar esa fila.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e7-d-B">
+              <div class="ex-opt-item" id="opt-e7-d-B" data-correct="true">
                 <span class="ex-opt-letter">B.</span>
-                <span>Porque q es F, y solo se pueden calcular filas verdaderas.</span>
+                <span>Porque en esa fila una de las premisas es falsa.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e7-d-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e7-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Porque en esa fila la premisa p → q también es F; no se da «todas las premisas V y conclusión F».</span>
+                <span>Porque una conclusión falsa excluye evaluar esa fila.</span>
               </div>
               <div class="ex-opt-item" id="opt-e7-d-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>Porque la letra q aparece tanto en una premisa como en la conclusión.</span>
+                <span>Porque en esa fila las dos premisas son verdaderas.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(7, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-d" onclick="toggleExSol(7, 'd')">
               <span>💡</span> <span id="btn-lbl-e7-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e7-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En VF (resaltada) la conclusión q es F, pero también es F la premisa P1 (p → q). El criterio exige todas las premisas V al mismo tiempo que la conclusión F (Copi & Cohen, 2007, pp. 349–351).</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En VF la conclusión q es falsa, pero también lo es la premisa p → q. La validez prohíbe únicamente una combinación de todas las premisas verdaderas y conclusión falsa; no exige que la conclusión sea verdadera en toda fila. (Copi &amp; Cohen, 2007, pp. 349–351).</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: p</th><th>∴ C: q</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
@@ -2634,134 +2606,130 @@
         <div style="display:flex; flex-direction:column; flex:1;">
           
           <div class="ex-inciso-pane active" id="pane-e8-a">
-            <div class="ex-q-statement">Para construir un contraejemplo que refute la forma p → q, q, ∴ p, ¿qué valores deben tener p y q?</div>
+            <div class="ex-q-statement">¿Qué valores refutan la forma p → q, q, ∴ p, conservando el significado de p y q?</div>
             <div class="ex-opt-list">
-              
-              <div class="ex-opt-item" id="opt-e8-a-A" data-correct="true">
+              <div class="ex-opt-item" id="opt-e8-a-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>p = F, q = V.</span>
+                <span>p = V, q = V.</span>
               </div>
               <div class="ex-opt-item" id="opt-e8-a-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>p = V, q = F.</span>
+                <span>p = F, q = F.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-a-C">
+              <div class="ex-opt-item" id="opt-e8-a-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>p = V, q = V.</span>
+                <span>p = F, q = V.</span>
               </div>
               <div class="ex-opt-item" id="opt-e8-a-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>p = F, q = F.</span>
+                <span>p = V, q = F.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(8, 'a')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-a" onclick="toggleExSol(8, 'a')">
               <span>💡</span> <span id="btn-lbl-e8-a">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e8-a">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La fila FV (resaltada) conserva verdaderas ambas premisas (p → q y q) y vuelve falsa la conclusión (p). Las otras filas tienen una premisa falsa o una conclusión verdadera.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Se necesita q verdadera y p falsa. Así ambas premisas son verdaderas y la conclusión es falsa. Un caso que haga falsa alguna premisa no refuta la validez de esta forma.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: q</th><th>∴ C: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e8-b">
-            <div class="ex-q-statement">¿Qué situación concreta traduce esa fila contraejemplo sin contradecir la regla hipotética?</div>
+            <div class="ex-q-statement">¿Qué situación expresa un contraejemplo sin incumplir la regla hipotética?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e8-b-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>La explicación es correcta y pasó el control.</span>
+                <span>Una explicación incorrecta es rechazada por el control.</span>
               </div>
               <div class="ex-opt-item" id="opt-e8-b-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>La explicación es incorrecta y el control la rechazó.</span>
+                <span>Una explicación correcta supera el control de la ficha.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-b-C" data-correct="true">
+              <div class="ex-opt-item" id="opt-e8-b-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>La explicación es incorrecta, pero superó un control que no detectaba ese tipo de error.</span>
+                <span>Una explicación correcta es rechazada por el control.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-b-D">
+              <div class="ex-opt-item" id="opt-e8-b-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>La explicación es correcta, pero el control la rechazó.</span>
+                <span>Una explicación incorrecta supera el control de la ficha.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(8, 'b')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-b" onclick="toggleExSol(8, 'b')">
               <span>💡</span> <span id="btn-lbl-e8-b">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e8-b">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una explicación incorrecta (p = F) que supera un control limitado (q = V) corresponde exactamente a la fila FV: mantiene p → q en V sin contradecir la regla.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El control puede dejar pasar un error que su lista limitada no detecta. Eso hace q verdadera y p falsa sin incumplir la regla, que exige pasar el control si la explicación es correcta, pero no establece la dirección inversa.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: q</th><th>∴ C: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e8-c">
-            <div class="ex-q-statement">Si quieres pedirle al chat una verificación lógica rigurosa de tu contraejemplo, ¿qué instrucción debes darle?</div>
+            <div class="ex-q-statement">¿Qué pedido comprueba la estructura lógica del contraejemplo?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e8-c-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>«Mantén tu primera respuesta porque la presentaste con seguridad».</span>
+                <span>«Busca una situación en que alguna de las premisas sea falsa».</span>
               </div>
               <div class="ex-opt-item" id="opt-e8-c-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>«Cambia el significado de “correcta” hasta que la conclusión resulte verdadera».</span>
+                <span>«Conserva tu veredicto y redacta una defensa más convincente».</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-c-C">
+              <div class="ex-opt-item" id="opt-e8-c-C" data-correct="true">
                 <span class="ex-opt-letter">C.</span>
-                <span>«Confirma que el tutor siempre se equivoca, ya que encontramos un caso posible».</span>
+                <span>«Calcula las dos premisas y la conclusión con los mismos valores».</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-c-D" data-correct="true">
+              <div class="ex-opt-item" id="opt-e8-c-D">
                 <span class="ex-opt-letter">D.</span>
-                <span>«Calcula p → q, q y p en mi caso. Indica si todas las premisas son V y la conclusión F».</span>
+                <span>«Cambia el significado de correcta hasta sostener la conclusión».</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(8, 'c')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-c" onclick="toggleExSol(8, 'c')">
               <span>💡</span> <span id="btn-lbl-e8-c">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e8-c">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Pide verificar los tres valores de la fila FV con significados constantes de p y q para comprobar si cumple el criterio formal de invalidez.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La comprobación necesita evaluar p → q, q y p bajo una sola asignación y con significados constantes. Se busca que las dos premisas sean verdaderas y la conclusión falsa. Cambiar el significado o hallar una premisa falsa no satisface ese criterio.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: q</th><th>∴ C: p</th></tr></thead><tbody><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>
           <div class="ex-inciso-pane" id="pane-e8-d">
-            <div class="ex-q-statement">Si tu caso contrario refuta correctamente la forma p → q, q, ∴ p, ¿qué has demostrado exactamente?</div>
+            <div class="ex-q-statement">¿Qué demuestra un contraejemplo correcto a la forma del argumento?</div>
             <div class="ex-opt-list">
-              
               <div class="ex-opt-item" id="opt-e8-d-A">
                 <span class="ex-opt-letter">A.</span>
-                <span>Que la explicación concreta del tutor es falsa en la realidad.</span>
+                <span>Que una explicación concreta del tutor ya fue refutada.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-d-B" data-correct="true">
+              <div class="ex-opt-item" id="opt-e8-d-B">
                 <span class="ex-opt-letter">B.</span>
-                <span>Que la forma del argumento no garantiza la conclusión; para saber si una explicación concreta es correcta hay que revisarla directamente.</span>
+                <span>Que la regla hipotética es falsa en cualquier situación.</span>
               </div>
               <div class="ex-opt-item" id="opt-e8-d-C">
                 <span class="ex-opt-letter">C.</span>
-                <span>Que todos los controles lógicos son inútiles.</span>
+                <span>Que el control de la ficha rechaza toda explicación correcta.</span>
               </div>
-              <div class="ex-opt-item" id="opt-e8-d-D">
+              <div class="ex-opt-item" id="opt-e8-d-D" data-correct="true">
                 <span class="ex-opt-letter">D.</span>
-                <span>Que p → q es una contradicción.</span>
+                <span>Que esa forma no garantiza la verdad de su conclusión.</span>
               </div>
             </div>
-            <button class="ex-sol-btn" onclick="toggleExSol(8, 'd')">
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-d" onclick="toggleExSol(8, 'd')">
               <span>💡</span> <span id="btn-lbl-e8-d">Mostrar solución razonada</span>
             </button>
             <div class="ex-sol-card" id="sol-e8-d">
               <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
                 <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
               </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Se refutó la garantía formal de la inferencia (fila FV). Además, p → q tiene filas V y F (no es contradicción). Para evaluar una explicación concreta hace falta examinarla.</p>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El contraejemplo refuta la garantía deductiva de la forma. No demuestra que una explicación particular del tutor sea falsa ni que la regla condicional sea una contradicción. Los casos concretos requieren revisión directa.</p>
               <div style="margin-top:0.55rem; overflow-x:auto;"><table class="ttbl ttbl-sm"><thead><tr><th>p</th><th>q</th><th>P1: p → q</th><th>P2: q</th><th>∴ C: p</th></tr></thead><tbody><tr><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td></tr><tr><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td></tr><tr class="row-alert"><td class="val-f">F</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-v">V</td><td class="val-f">F</td></tr><tr><td class="val-f">F</td><td class="val-f">F</td><td class="val-v">V</td><td class="val-f">F</td><td class="val-f">F</td></tr></tbody></table></div>
             </div>
           </div>

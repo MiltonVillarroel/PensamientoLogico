@@ -7,8 +7,8 @@
 (function () {
   const COURSE_CLASSES = [
     { num: '01', file: 'clase-01.html', title: 'Argumentación y primeras herramientas', ready: true },
-    { num: '02', file: 'clase-02.html', title: 'Demostración, refutación y tablas de verdad', ready: true },
-    { num: '03', file: 'clase-03.html', title: 'Inducción y analogía', ready: true },
+    { num: '02', file: 'clase-02.html', title: 'Demostración, refutación y tablas de verdad', ready: true, review: true },
+    { num: '03', file: 'clase-03.html', title: 'Inducción y analogía', ready: true, review: true },
     { num: '04', file: 'clase-04.html', title: 'Deducción y reglas de inferencia', ready: false },
     { num: '05', file: 'clase-05.html', title: 'Argumentaciones múltiples', ready: false },
     { num: '06', file: 'clase-06.html', title: 'Silogismos categóricos', ready: false },
@@ -469,6 +469,9 @@
   const drawer = document.createElement('aside');
   drawer.id = 'course-nav-drawer';
   drawer.setAttribute('role', 'dialog');
+  drawer.setAttribute('aria-modal', 'true');
+  drawer.setAttribute('aria-hidden', 'true');
+  drawer.inert = true;
   drawer.setAttribute('aria-label', 'Navegación entre clases y diapositivas');
 
   // Lista de clases
@@ -476,8 +479,8 @@
     const isCurrent = currentFile === c.file || currentFile === c.file.replace('.html', '');
     if (c.ready) {
       const tag = isCurrent
-        ? '<span class="cnav-tag tag-cur">Actual</span>'
-        : '<span class="cnav-tag tag-ok">Ir</span>';
+        ? `<span class="cnav-tag tag-cur">${c.review ? 'En revisión' : 'Actual'}</span>`
+        : c.review ? '<span class="cnav-tag tag-soon">En revisión</span>' : '<span class="cnav-tag tag-ok">Ir</span>';
       return `
         <a href="${c.file}" class="cnav-class-item${isCurrent ? ' is-current' : ''}">
           <span class="cnav-num">${c.num}</span>
@@ -599,21 +602,40 @@
     jumpInput.addEventListener('blur', commitJumpInput);
   }
 
+  let returnFocus = null;
+  let inertBeforeOpen = [];
+
   function openDrawer() {
+    if (drawer.classList.contains('open')) return;
+    returnFocus = document.activeElement;
     syncActiveSlide(false);
+    drawer.inert = false;
+    drawer.setAttribute('aria-hidden', 'false');
     drawer.classList.add('open');
     backdrop.classList.add('open');
     btn.setAttribute('aria-expanded', 'true');
+    inertBeforeOpen = Array.from(document.body.children)
+      .filter(el => el !== drawer && el !== backdrop && !['SCRIPT', 'STYLE'].includes(el.tagName))
+      .map(el => [el, el.inert]);
+    inertBeforeOpen.forEach(([el]) => { el.inert = true; });
     const activeBtn = drawer.querySelector('.cnav-slide-btn.is-active');
-    if (activeBtn) {
-      activeBtn.scrollIntoView({ block: 'nearest' });
-    }
+    if (activeBtn) activeBtn.scrollIntoView({ block: 'nearest' });
+    closeBtn.focus({ preventScroll: true });
   }
 
   function closeDrawer() {
+    if (!drawer.classList.contains('open')) return;
     drawer.classList.remove('open');
     backdrop.classList.remove('open');
     btn.setAttribute('aria-expanded', 'false');
+    inertBeforeOpen.forEach(([el, wasInert]) => { el.inert = wasInert; });
+    inertBeforeOpen = [];
+    const focusTarget = returnFocus && returnFocus.isConnected &&
+      returnFocus.getClientRects().length && !returnFocus.closest('[inert]') ? returnFocus : btn;
+    focusTarget.focus({ preventScroll: true });
+    drawer.inert = true;
+    drawer.setAttribute('aria-hidden', 'true');
+    returnFocus = null;
   }
 
   btn.addEventListener('click', () => {
@@ -658,6 +680,22 @@
     }
 
     const isOpen = drawer.classList.contains('open');
+    if (isOpen && e.key === 'Tab') {
+      const focusable = Array.from(drawer.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex="0"]'))
+        .filter(el => el.getClientRects().length > 0);
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!first) return;
+      if (!drawer.contains(document.activeElement) || (e.shiftKey && document.activeElement === first)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+      e.stopImmediatePropagation();
+      return;
+    }
     if (e.key === 'Escape' && isOpen) {
       e.preventDefault();
       e.stopImmediatePropagation();
@@ -750,6 +788,8 @@
       if (!card) return;
 
       const isShown = card.classList.contains('shown');
+      const toggle = pane && pane.querySelector('.ex-sol-btn');
+      if (toggle) toggle.setAttribute('aria-expanded', String(!isShown));
       if (isShown) {
         card.classList.remove('shown');
         if (btnLbl) btnLbl.textContent = 'Mostrar solución razonada';

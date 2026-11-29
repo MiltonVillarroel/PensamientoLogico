@@ -15,7 +15,7 @@ El sitio web está concebido como una herramienta de apoyo dual:
 2. **Para el estudiante:** Como entorno de consulta autónomo, accesible desde navegadores de escritorio y dispositivos móviles, sincronizado con los textos del curso y los materiales en PDF.
 
 ### Principios clave:
-* **Zero-dependencies:** Construido con HTML5 semántico, CSS3 modular con variables y JavaScript nativo (Vanilla ES6+). No requiere empaquetadores,Node.js ni frameworks pesados; abre directamente en cualquier navegador moderno.
+* **Sin dependencias de ejecución instalables:** Construido con HTML5 semántico, CSS3 con variables locales a cada página y JavaScript nativo (Vanilla ES6+). No requiere empaquetadores,Node.js ni frameworks pesados; abre directamente en cualquier navegador moderno. Las fuentes de Google requieren conexión; las familias de respaldo permiten leer el material sin ellas.
 * **Estilo Formal y Académico:** Inspirado en la tradición editorial universitaria, combinando fuentes serif clásicas (`EB Garamond`) con tipografías de interfaz modernas (`Inter`) y de código/notación (`Roboto Mono`).
 * **Tema Claro por defecto con modo oscuro integrado:** Adaptable a entornos con mucha luz (aula) o baja iluminación (estudio nocturno).
 
@@ -50,7 +50,7 @@ El sitio web es una transposición didáctica de los documentos normativos ubica
 
 ## 3. Sistema de Diseño y Estilos Sincronizados
 
-Tanto `index.html` como los archivos de clases comparten exactamente las mismas variables CSS y la escala tipográfica.
+Tanto `index.html` como los archivos de clases siguen una paleta y una escala tipográfica comunes. Los estilos principales están incluidos en cada HTML; `course-nav.js` comparte los estilos y la lógica de navegación. Cualquier ajuste común debe revisarse en las tres páginas.
 
 ### 3.1. Tipografías Oficiales
 
@@ -184,6 +184,8 @@ Para garantizar que los ejercicios complementarios sean comprensibles al primer 
 * **Claridad y cero ambigüedad:** Redactar preguntas directas y autocontenidas. Evitar términos vagos (*«¿qué anotación...?»*, *«¿qué parte...?»*, *«¿qué evaluación...?»*) o referencias ciegas a otro texto/inciso (*«el primer enunciado»*, *«las frases de a) y b)»*) sin explicitar a qué se refieren.
 * **Sin jerga críptica sin contexto:** Cuando se pidan resultados de tablas de verdad, explicitar qué representan los casos (p. ej., los cuatro casos `1) p=V, q=V; 2) p=V, q=F; 3) p=F, q=V; 4) p=F, q=F`) en lugar de depender de sobreentendidos técnicos como *«columna final»* o *«asignaciones»*.
 * **Sin adelantar respuestas (*spoilers*):** Al explicitar una frase o tabla en un inciso, no revelar la fórmula o columna que se evalúa en otro inciso.
+* **Opciones sin pistas formales:** Redactar alternativas del mismo tipo, con longitudes y nivel de detalle comparables. Los distractores deben representar errores plausibles. Las explicaciones extensas pertenecen al solucionario. Distribuir las claves sin imponer una respuesta A, B, C y D en cada ejercicio.
+* **Datos y supuestos explícitos:** Definir población, resultado medido, plazo, condiciones del caso y convenciones lógicas antes de preguntar. No usar un inciso posterior para revelar la traducción pedida en uno anterior.
 * **Preservación del Tetratlón:** Los fragmentos y tareas del **Tetratlón** del libro base (*Pensamiento Lógico-5*) **no se modifican**. Toda mejora de claridad aplica únicamente a los ejercicios complementarios y debe mantenerse sincronizada entre el Markdown/PDF de `Avance/` y el archivo `clase-NN.html` correspondiente.
 
 ---
@@ -194,9 +196,9 @@ A continuación se detalla la hoja de ruta temática y bibliográfica establecid
 
 | Clase | Archivo objetivo | Contenido del Texto Base (*Pensamiento Lógico-5*) | Complemento Teórico (*Copi / Weston*) | Taller y Actividad Observable |
 |:---:|---|---|---|---|
-| **01** | `clase-01.html` | Introducción y Cap. I (pp. 4–11). | Copi & Cohen caps. 1 y 8; Weston cap. I. | Prototipos, Tetratlón (4 fragmentos) y 9 ejercicios complementarios. *(Completada)* |
-| **02** | `clase-02.html` | Cap. II. Demostración y refutación (pp. 12–15). | Copi & Cohen cap. 8 (tablas de verdad, condicionales, condiciones necesarias y suficientes); Weston caps. I y VII. | Prototipos (Nietzsche, Ferrater Mora), Tetratlón II (Jung, Russell, Bunge, Piaget) y 8 ejercicios complementarios. *(Completada)* |
-| **03** | `clase-03.html` *(Completada)* | Cap. III. Inducción y Cap. IV. Analogía (pp. 16–23). | Weston caps. II–III (ejemplos, representatividad, contraejemplos); Copi cap. 11 (evaluación de analogías). | Dos Tetratlones (III y IV), 9 ejercicios de generalización y analogía en psicología. |
+| **01** | `clase-01.html` | Introducción y Cap. I (pp. 4–11). | Copi & Cohen caps. 1 y 8; Weston cap. I. | Prototipos, Tetratlón (4 fragmentos) y 9 ejercicios complementarios. *(Vigente)* |
+| **02** | `clase-02.html` | Cap. II. Demostración y refutación (pp. 12–15). | Copi & Cohen cap. 8 (tablas de verdad, condicionales, condiciones necesarias y suficientes); Weston caps. I y VII. | Prototipos (Nietzsche, Ferrater Mora), Tetratlón II (Jung, Russell, Bunge, Piaget) y 8 ejercicios complementarios. *(Implementada; contenido en revisión)* |
+| **03** | `clase-03.html` *(Implementada; contenido en revisión)* | Cap. III. Inducción y Cap. IV. Analogía (pp. 16–23). | Weston caps. II–III (ejemplos, representatividad, contraejemplos); Copi cap. 11 (evaluación de analogías). | Dos Tetratlones (III y IV), 9 ejercicios de generalización y analogía en psicología. |
 | **04** | `clase-04.html` | Cap. V. Deducción (pp. 24–27). | Copi & Cohen caps. 7 y 9 (Modus Ponens, Modus Tollens, silogismos disyuntivo e hipotético, reglas de inferencia). | Tetratlón V, formalización de argumentos en lenguaje proposicional y deducciones de pocos pasos con justificación de regla. |
 | **05** | `clase-05.html` | Cap. VI. Argumentaciones múltiples (pp. 28–31). | Copi & Cohen caps. 8–9 (equivalencias lógicas, De Morgan, condicional, doble negación). | Tetratlón VI, distinción entre argumentos encadenados y yuxtapuestos, conclusiones intermedias y demostraciones paso a paso. |
 | **06** | `clase-06.html` | Aplicación práctica de V y VI. | Copi & Cohen caps. 5–6 (proposiciones categóricas A, E, I, O; términos S, P, M; diagramas de Venn). | Traducción de enunciados cotidianos a forma estándar, validación geométrica con diagramas de Venn y explicación de falacias silogísticas. |
@@ -235,3 +237,13 @@ Al comenzar la maquetación de una nueva clase (ej. `clase-02.html`):
    * Comprobar la navegación con teclado en modo claro y oscuro.
    * Comprobar que el botón `⌂` devuelva a `index.html`.
    * Ejecutar `git add .`, `git commit` y `git push origin main`.
+
+
+## 7. Revisión de los ejercicios complementarios (29 de noviembre de 2026)
+
+- Se revisaron los 104 incisos de las tres clases: opciones, enunciados, claves y explicaciones.
+- Los Markdown y PDF vigentes permanecen en `Avance/`; las páginas reflejan las mismas preguntas y claves.
+- En clase 2, el ejercicio 3c considera las dos filas mixtas. Se explicitan las convenciones de cálculo y se evitan traducciones reveladas por otro inciso.
+- En clase 3 se precisa la medida de los olvidos, el promedio que se predice por analogía y el alcance de los argumentos sobre Nora.
+- Las clases 2 y 3 continúan accesibles con el rótulo **En revisión**, en correspondencia con el índice de `Avance/`. Acceso web no equivale a aprobación pedagógica.
+- El panel lateral gestiona foco, navegación con Tab, cierre con Escape y devolución del foco. Las soluciones comunican su estado con `aria-expanded`.
