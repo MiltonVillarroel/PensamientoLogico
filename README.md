@@ -27,15 +27,19 @@ El proyecto se organiza dentro de la carpeta `sitio/`:
 
 ```
 sitio/
-├── index.html          # Portal institucional y directorio de las 9 clases
-├── clase-01.html       # Diapositivas interactivas de la Clase 1 (38 slides)
-├── clase-02.html       # Diapositivas interactivas de la Clase 2 (28 slides)
-├── clase-03.html       # Diapositivas interactivas de la Clase 3 (31 slides)
-├── clase-04.html       # (Próxima entrega) Deducción y reglas de inferencia
-├── ...                 # (Clases 04 a 09)
-├── course-nav.js       # Panel lateral compartido para saltar entre clases y diapositivas
-├── qr.svg              # Código QR de acceso móvil al sitio
-└── README.md           # Documentación técnica y pedagógica (este archivo)
+├── index.html                      # Portal institucional (Sesiones 01–04 visibles y disponibles; 05–09 ocultas)
+├── clase-01.html                   # Diapositivas interactivas de la Clase 1 (44 slides)
+├── clase-02.html                   # Diapositivas interactivas de la Clase 2 (33 slides)
+├── clase-03.html                   # Diapositivas interactivas de la Clase 3 · Inducción (18 slides)
+├── clase-04.html                   # Diapositivas interactivas de la Clase 4 · Integración de contenidos (16 slides)
+├── assets/
+│   ├── qr.svg                      # Código QR de acceso móvil al sitio
+│   └── slides/                     # Láminas lamina-01.webp a lamina-15.webp extraídas de presentacion.pdf
+├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-04)
+├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-04)
+├── pendientes/
+│   └── clase-03-pendiente.html     # Material pendiente de Clase 3 (Cap. IV Analogía, Tetratlón IV y Ejercicios 4–7 y 9)
+└── README.md                       # Documentación técnica y pedagógica (este archivo)
 ```
 
 ### Relación con los Materiales Canónicos (`Avance/`):
@@ -190,9 +194,9 @@ Para garantizar que los ejercicios complementarios sean comprensibles al primer 
 
 ---
 
-## 5. Especificaciones para el Desarrollo de las Siguientes Clases (2 a 9)
+## 5. Especificaciones del plan general (Clases 2 a 9)
 
-A continuación se detalla la hoja de ruta temática y bibliográfica establecida en `Avance/Docente - Curso - Planificación.md`, que deberá implementarse en cada archivo subsiguiente:
+A continuación se detalla la hoja de ruta temática y bibliográfica completa establecida en `Avance/Docente - Curso - Planificación.md` (el estado activo vigente de las sesiones 1 a 4 en el portal se detalla en la **Sección 8**):
 
 | Clase | Archivo objetivo | Contenido del Texto Base (*Pensamiento Lógico-5*) | Complemento Teórico (*Copi / Weston*) | Taller y Actividad Observable |
 |:---:|---|---|---|---|
@@ -247,3 +251,17 @@ Al comenzar la maquetación de una nueva clase (ej. `clase-02.html`):
 - En clase 3 se precisa la medida de los olvidos, el promedio que se predice por analogía y el alcance de los argumentos sobre Nora.
 - Las clases 2 y 3 continúan accesibles con el rótulo **En revisión**, en correspondencia con el índice de `Avance/`. Acceso web no equivale a aprobación pedagógica.
 - El panel lateral gestiona foco, navegación con Tab, cierre con Escape y devolución del foco. Las soluciones comunican su estado con `aria-expanded`.
+
+---
+
+## 8. Actualización e integración de láminas (29 de noviembre de 2026)
+
+- **Separación de recursos:** estilos, scripts e imágenes organizados en `css/`, `js/` y `assets/` (`assets/qr.svg` y `assets/slides/lamina-01.webp` a `lamina-15.webp`).
+- **Autores en encabezados:** se incorporaron **Lic. Milton Alejandro Villarroel Garvizu** y **M. Sc. Claudio Vargas Ticona** en el encabezado/pie de `index.html`, en las portadas de `clase-01.html` a `clase-04.html` y en el encabezado del menú lateral `js/course-nav.js`.
+- **Integración de láminas de `presentacion.pdf`:**
+  - `clase-01.html` (**44 diapositivas**): integra láminas 2 a 7 en el tramo teórico conservando las 38 diapositivas previas.
+  - `clase-02.html` (**33 diapositivas**): integra láminas 8 a 12 conservando las 28 diapositivas previas.
+  - `clase-03.html` (**18 diapositivas**): ajustada exclusivamente al **Capítulo III (Inducción)** hasta la diapositiva 7 (*Prototipo 2: Ardila y Bunge*), manteniendo el **Tetratlón III** y los 4 ejercicios correspondientes a Inducción (encuesta muestral, proporciones con denominadores, «todos»/«la mayoría» y auditoría de titular de IA).
+  - `clase-04.html` (**16 diapositivas**): **Integración de contenidos** con portada y las láminas 1 a 15 completas (`lamina-01.webp` a `lamina-15.webp`).
+- **Material pendiente de Clase 3:** las diapositivas de Analogía (Cap. IV), las láminas 13–15, el Tetratlón IV y los ejercicios 4, 5, 6, 7 y 9 se guardaron fuera del portal en [`pendientes/clase-03-pendiente.html`](pendientes/clase-03-pendiente.html) (17 diapositivas) para su uso posterior.
+- **Portal y navegación rápida en práctica:** en `index.html` y `js/course-nav.js` se ocultaron las sesiones **05 a 09** y se marcaron como **Disponible** las sesiones **01 a 04**. En las clases 1, 2 y 3 se unificaron los encabezados de los ejercicios y se añadieron dos botones de salto directo (**`Tetratlón`** y **`Ejercicios para desarrollar el pensamiento crítico`**) en portada, taller y panel lateral.

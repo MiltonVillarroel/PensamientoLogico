@@ -27,8 +27,11 @@
   <div class="slide slide-cover active" data-sec="">
     <div style="text-align:center; max-width:880px;">
       <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:.18em;
-                  text-transform:uppercase; color:var(--text-muted); margin-bottom:22px;">
+                  text-transform:uppercase; color:var(--text-muted); margin-bottom:10px;">
         Pensamiento Lógico · Carrera de Psicología · UMSA
+      </div>
+      <div style="font-family:var(--font-sans); font-size:0.88rem; color:var(--text-secondary); margin-bottom:20px;">
+        Autores: <strong>Lic. Milton Alejandro Villarroel Garvizu</strong> y <strong>M. Sc. Claudio Vargas Ticona</strong>
       </div>
       <div class="cover-title">Clase 2</div>
       <div class="cover-sub">Demostración, refutación<br>y tablas de verdad</div>
@@ -40,6 +43,10 @@
       </div>
       <div style="margin-top:34px; font-size:.95rem; color:var(--text-muted); line-height:1.7;">
         Fuentes: <em>Pensamiento Lógico-5</em> (pp. 12–15) · Copi &amp; Cohen (2007, Cap. 8) · Weston (2006)
+      </div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
       </div>
     </div>
   </div>
@@ -557,7 +564,11 @@
   <div class="slide slide-scroll" data-sec="Taller · 100–180 min">
     <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Taller · 100–180 min</div>
     <div class="slide-title">Taller de ejercicios</div>
-    <div class="slide-subtitle">Tetratlón del capítulo II (pp. 14–15) y cuadernillo complementario</div>
+    <div class="slide-subtitle">Tetratlón del capítulo II (pp. 14–15) y ejercicios para desarrollar el pensamiento crítico</div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+      </div>
     <div class="taller-grid mt2 mx-auto">
       <div class="tc-card" style="border-top:4px solid var(--accent);">
         <div class="tc-time">100–130 min</div>
@@ -567,13 +578,13 @@
       </div>
       <div class="tc-card" style="border-top:4px solid var(--green);">
         <div class="tc-time">130–160 min</div>
-        <div class="tc-title">Taller complementario</div>
+        <div class="tc-title">Pensamiento crítico — Ejercicios 1–7</div>
         <div class="tc-body">Integrar demostración y refutación con condiciones y tablas de verdad.<br>
-          <em>Priorizar en aula: Ejercicios 1 y 4 completos, y 7.a y 7.d (El resto queda como refuerzo)</em></div>
+          <em>Priorizar en aula: Ejercicios 1 y 4 completos, y 7.a y 7.d (El resto queda como práctica opcional)</em></div>
       </div>
       <div class="tc-card" style="border-top:4px solid var(--purple);">
         <div class="tc-time">160–176 min</div>
-        <div class="tc-title">Diálogo con un chat (LLM)</div>
+        <div class="tc-title">Pensamiento crítico — Diálogo con LLM</div>
         <div class="tc-body">Construir un caso contrario propio, enviarlo al chat y verificar sus filas contra la tabla propia.<br>
           <em>Ejercicio 8 en parejas (conducción y verificación de tabla)</em></div>
       </div>
@@ -589,8 +600,8 @@
   <!-- ════════════════════════════════
        TETRATLÓN 1 — Jung y las teorías psicológicas
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón 1/4">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón 1 · p. 14 del libro base</div>
+  <div id="sec-tetratlon" class="slide slide-scroll" data-sec="Tetratlón · 1/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 1/4 · p. 14 del libro base</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Jung y las teorías psicológicas</div>
     <div class="slide-subtitle">Carl Gustav Jung · Fragmento citado en Salazar et al. (s. f., p. 14)</div>
 
@@ -649,8 +660,8 @@
   <!-- ════════════════════════════════
        TETRATLÓN 2 — Russell y la discrepancia
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón 2/4">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón 2 · p. 14 del libro base</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 2/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 2/4 · p. 14 del libro base</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Russell y la discrepancia con el entorno</div>
     <div class="slide-subtitle">Bertrand Russell · <em>La conquista de la felicidad</em> (p. 82)</div>
 
@@ -709,8 +720,8 @@
   <!-- ════════════════════════════════
        TETRATLÓN 3 — Bunge y el conductismo
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón 3/4">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón 3 · pp. 14–15 del libro base</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 3/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 3/4 · pp. 14–15 del libro base</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Bunge y el conductismo</div>
     <div class="slide-subtitle">Mario Bunge · <em>Ser, saber, hacer</em> (2002, p. 96)</div>
 
@@ -769,8 +780,8 @@
   <!-- ════════════════════════════════
        TETRATLÓN 4 — Piaget y la génesis del conocimiento
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón 4/4">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón 4 · p. 15 del libro base</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 4/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 4/4 · p. 15 del libro base</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Piaget y la génesis del conocimiento</div>
     <div class="slide-subtitle">Jean Piaget · <em>La epistemología genética</em> (1970, pp. 9–10)</div>
 
@@ -825,10 +836,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 1 — Una afirmación demasiado amplia sobre el repaso
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 1/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 1 · 1. Demostrar y refutar</div>
+  <div id="sec-critico" class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 1/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 1/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Una afirmación demasiado amplia sobre el repaso</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -996,10 +1007,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 2 — ¿Criticar una defensa equivale a probar lo contrario?
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 2/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 2 · 1. Demostrar y refutar</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 2/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 2/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">¿Criticar una defensa equivale a probar lo contrario?</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1167,10 +1178,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 3 — El aviso y la mirada
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 3/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 3 · 2. Calcular conectores</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 3/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 3/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">El aviso y la mirada</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1338,10 +1349,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 4 — El permiso del aula virtual
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 4/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 4 · 3. Condiciones suficientes y necesarias</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 4/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 4/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">El permiso del aula virtual</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1509,10 +1520,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 5 — ¿La regla vale en ambos sentidos?
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 5/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 5 · 3. Condiciones suficientes y necesarias</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 5/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 5/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">¿La regla vale en ambos sentidos?</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1680,10 +1691,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 6 — Tres afirmaciones de un informe
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 6/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 6 · 4. Examinar fórmulas y argumentos</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 6/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 6/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Tres afirmaciones de un informe</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1851,10 +1862,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 7 — Dos argumentos sobre un comprobante
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 7/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 7 · 4. Examinar fórmulas y argumentos</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 7/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 7/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Dos argumentos sobre un comprobante</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -2022,10 +2033,10 @@
   <!-- ════════════════════════════════
        EJERCICIO 8 — Construye un caso y discútelo con el chat
   ════════════════════════════════ -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 8/8">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 8 · 5. Dialogar con un modelo de lenguaje</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 8/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 8/8</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Construye un caso y discútelo con el chat</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 2 (Orden de filas: VV, VF, FV, FF)</div>
+    <div class="slide-subtitle">Clase 2 · Orden de filas: VV, VF, FV, FF</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -2233,7 +2244,7 @@
     </div>
     <div class="bq mt3 mx-auto" style="max-width:920px; border-left-color:var(--amber);">
       🎯 <strong>Próxima clase (Clase 3):</strong>
-      Inducción y analogía — Generalización muestral, representatividad, contraejemplos y razonamiento por semejanza en psicología.
+      Inducción — Generalización muestral, representatividad, proporciones con denominadores y contraejemplos en psicología.
     </div>
   </div>
 

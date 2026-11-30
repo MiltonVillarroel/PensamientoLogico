@@ -144,6 +144,15 @@ header.site-header {
   font-weight: 500;
 }
 
+.brand-text .brand-authors {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+  margin-top: 0.1rem;
+}
+
 .header-actions {
   display: flex;
   align-items: center;

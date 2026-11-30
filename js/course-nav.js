@@ -7,14 +7,9 @@
 (function () {
   const COURSE_CLASSES = [
     { num: '01', file: 'clase-01.html', title: 'Argumentación y primeras herramientas', ready: true },
-    { num: '02', file: 'clase-02.html', title: 'Demostración, refutación y tablas de verdad', ready: true, review: true },
-    { num: '03', file: 'clase-03.html', title: 'Inducción y analogía', ready: true, review: true },
-    { num: '04', file: 'clase-04.html', title: 'Deducción y reglas de inferencia', ready: false },
-    { num: '05', file: 'clase-05.html', title: 'Argumentaciones múltiples', ready: false },
-    { num: '06', file: 'clase-06.html', title: 'Silogismos categóricos', ready: false },
-    { num: '07', file: 'clase-07.html', title: 'Errores en la argumentación (Falacias)', ready: false },
-    { num: '08', file: 'clase-08.html', title: 'Repaso general y construcción de argumentos', ready: false },
-    { num: '09', file: 'clase-09.html', title: 'Consolidación y práctica integradora', ready: false }
+    { num: '02', file: 'clase-02.html', title: 'Demostración, refutación y tablas de verdad', ready: true },
+    { num: '03', file: 'clase-03.html', title: 'Inducción', ready: true },
+    { num: '04', file: 'clase-04.html', title: 'Integración de contenidos', ready: true }
   ];
 
   // Detectar archivo actual (compatible con URLs con o sin .html)
@@ -133,6 +128,8 @@
     .cnav-close {
       width: 34px;
       height: 34px;
+      flex-shrink: 0;
+      margin-left: 10px;
       border-radius: 50%;
       border: 1px solid var(--border);
       background: var(--bg-subtle);
@@ -308,6 +305,73 @@
 
     @media (max-width: 960px) {
       #section-label { display: none; }
+    }
+
+    /* Botones de salto directo a Tetratlón y Pensamiento Crítico */
+    .workshop-jump-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 1.1rem;
+      margin-bottom: 0.45rem;
+    }
+    .wjump-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: var(--font-sans, 'Inter', sans-serif);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .wjump-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--brand-accent);
+      background: var(--bg-hover);
+    }
+    .wjump-btn.wjump-tetra {
+      border-color: rgba(180, 83, 9, 0.38);
+      color: var(--amber);
+    }
+    .wjump-btn.wjump-crit {
+      border-color: rgba(4, 120, 87, 0.38);
+      color: var(--green);
+    }
+    .cnav-quick-jumps {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .cnav-qjump-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: var(--font-sans, 'Inter', sans-serif);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all .18s ease;
+    }
+    .cnav-qjump-btn:hover {
+      border-color: var(--brand-accent);
+      background: var(--bg-hover);
+      color: var(--brand-accent);
     }
 
     /* Selector numérico editable en la barra inferior */
@@ -498,6 +562,8 @@
 
   // Lista dinámica de diapositivas de la clase actual
   const slideEls = Array.from(document.querySelectorAll('#presentation > .slide'));
+  const hasTetra = slideEls.some(el => el.id === 'sec-tetratlon');
+  const hasCrit = slideEls.some(el => el.id === 'sec-critico');
   const slideListHtml = slideEls.map((el, idx) => {
     const titleEl = el.querySelector('.slide-title, .cover-title');
     let label = titleEl ? titleEl.textContent.trim().replace(/\s+/g, ' ') : `Diapositiva ${idx + 1}`;
@@ -513,7 +579,7 @@
     <div class="cnav-header">
       <div>
         <div class="cnav-brand-title">Pensamiento Lógico</div>
-        <div class="cnav-brand-sub">UMSA · Navegación del curso</div>
+        <div class="cnav-brand-sub">UMSA · Autores: Lic. Milton Alejandro Villarroel Garvizu y M. Sc. Claudio Vargas Ticona</div>
       </div>
       <button type="button" class="cnav-close" id="cnav-close-btn" title="Cerrar panel (Esc)" aria-label="Cerrar panel">✕</button>
     </div>
@@ -529,6 +595,15 @@
           ${classListHtml}
         </div>
       </div>
+
+      ${(hasTetra || hasCrit) ? `
+      <div>
+        <div class="cnav-sec-title">Acceso rápido a práctica</div>
+        <div class="cnav-quick-jumps">
+          ${hasTetra ? '<button type="button" class="cnav-qjump-btn" data-jump-sec="sec-tetratlon"><span>📝 Tetratlón</span><span>→</span></button>' : ''}
+          ${hasCrit ? '<button type="button" class="cnav-qjump-btn" data-jump-sec="sec-critico"><span>🧠 Ejercicios para desarrollar el pensamiento crítico</span><span>→</span></button>' : ''}
+        </div>
+      </div>` : ''}
 
       <div>
         <div class="cnav-sec-title">Diapositivas de esta clase (${slideEls.length})</div>
@@ -646,6 +721,23 @@
   backdrop.addEventListener('click', closeDrawer);
 
   // Saltar a una diapositiva dentro de la clase actual
+  window.goToSection = function (secId) {
+    const idx = slideEls.findIndex(s => s.id === secId);
+    if (idx >= 0 && typeof window.goTo === 'function') {
+      window.goTo(idx);
+    }
+    if (drawer.classList.contains('open')) {
+      closeDrawer();
+    }
+  };
+
+  drawer.querySelectorAll('.cnav-qjump-btn').forEach(qb => {
+    qb.addEventListener('click', () => {
+      const targetId = qb.getAttribute('data-jump-sec');
+      if (targetId) window.goToSection(targetId);
+    });
+  });
+
   slideBtns.forEach(sb => {
     sb.addEventListener('click', () => {
       const idx = parseInt(sb.getAttribute('data-slide-idx'), 10);

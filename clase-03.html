@@ -23,19 +23,26 @@
   <div class="slide slide-cover active" data-sec="">
     <div style="text-align:center; max-width:900px;">
       <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:.18em;
-                  text-transform:uppercase; color:var(--text-muted); margin-bottom:22px;">
+                  text-transform:uppercase; color:var(--text-muted); margin-bottom:10px;">
         Pensamiento Lógico · Carrera de Psicología · UMSA
       </div>
+      <div style="font-family:var(--font-sans); font-size:0.88rem; color:var(--text-secondary); margin-bottom:20px;">
+        Autores: <strong>Lic. Milton Alejandro Villarroel Garvizu</strong> y <strong>M. Sc. Claudio Vargas Ticona</strong>
+      </div>
       <div class="cover-title">Clase 3</div>
-      <div class="cover-sub">Inducción y razonamiento<br>por analogía</div>
+      <div class="cover-sub">Inducción:<br>de la muestra a la población</div>
       <div style="width:74px; height:3px; background:var(--grad-accent); border-radius:2px; margin:24px auto;"></div>
       <div class="cover-meta">
-        <span class="badge b-blue">📚 Caps. III y IV · Inferencias ampliativas</span>
+        <span class="badge b-blue">📚 Cap. III · Inducción</span>
         <span class="badge b-amber">⏱ 180 minutos</span>
         <span class="badge b-purple">🎓 Nivel Preuniversitario</span>
       </div>
       <div style="margin-top:34px; font-size:.95rem; color:var(--text-muted); line-height:1.7;">
-        Fuentes: <em>Pensamiento Lógico-5</em> (pp. 16–23) · Copi &amp; Cohen (2007, Cap. 11) · Weston (2006, Caps. II–III)
+        Fuentes: <em>Pensamiento Lógico-5</em> (pp. 16–19) · Copi &amp; Cohen (2007, Cap. 11) · Weston (2006, Cap. II)
+      </div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
       </div>
     </div>
   </div>
@@ -48,22 +55,19 @@
     <ul class="nlist mx-auto" style="max-width:860px;">
       <li>
         <span class="n">01</span>
-        <span>Distinguir una <span class="hi">generalización inductiva</span> (de una muestra a una población)
-        de una <span class="hi-p">analogía</span> (de un caso conocido a otro semejante).</span>
+        <span>Reconocer una <span class="hi">generalización inductiva</span> y distinguir lo efectivamente observado (<strong>muestra</strong>) de la <strong>población</strong> a la que se extiende.</span>
       </li>
       <li>
         <span class="n">02</span>
-        <span>Evaluar la <strong>representatividad de una muestra</strong>, calcular proporciones con su denominador
-        y separar «todos» de «la mayoría».</span>
+        <span>Evaluar la <strong>representatividad de una muestra</strong> y advertir cuándo el sesgo invalida la generalización aunque aumente la cantidad.</span>
       </li>
       <li>
         <span class="n">03</span>
-        <span>Reconstruir una analogía en <span class="hi-g">origen, destino, semejanzas, diferencias y propiedad inferida</span>,
-        sin confundirla con una metáfora.</span>
+        <span>Calcular <span class="hi-g">proporciones con su denominador</span> y distinguir «todos» (refutable con un contraejemplo) de «la mayoría».</span>
       </li>
       <li>
         <span class="n">04</span>
-        <span>Fortalecer o limitar conclusiones probables e identificar qué nueva evidencia obligaría a revisarlas.</span>
+        <span>Limitar el alcance de conclusiones probables e identificar qué nueva evidencia exigiría revisarlas en el análisis del Tetratlón III.</span>
       </li>
     </ul>
   </div>
@@ -226,150 +230,6 @@
     </div>
   </div>
 
-  <!-- SLIDE 8 — ANALOGÍA: ESQUEMA Y METÁFORA (42–55 min) -->
-  <div class="slide slide-scroll" data-sec="Bloque 2 · Analogía (Cap. IV)">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Bloque 2 · 42–55 min · Libro pp. 20–21</div>
-    <div class="slide-title">Analogía: del caso conocido al caso nuevo</div>
-    <div class="slide-subtitle">Comparar objetos, atributos compartidos y una propiedad que se infiere para el caso nuevo</div>
-    <div class="two-cols mt1" style="max-width:1100px; align-items:start;">
-      <div>
-        <table class="tbl">
-          <thead><tr><th>Elemento</th><th>Ejemplo didáctico (aprendizaje)</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Caso de origen</strong></td><td>Grupo A: practicó recordar y rindió bien 1 semana después.</td></tr>
-            <tr><td><strong>Caso de destino</strong></td><td>Grupo B: todavía no rindió esa prueba.</td></tr>
-            <tr><td><strong>Semejanzas</strong></td><td>Edad, material, práctica y plazo parecidos.</td></tr>
-            <tr><td><strong>Propiedad inferida</strong></td><td>B podría obtener un resultado semejante.</td></tr>
-            <tr><td><strong class="hi-k">Diferencias</strong></td><td>Si B copia con respuestas visibles en vez de recordar, <strong>se debilita</strong> la predicción.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="one-col">
-        <div class="card" style="border-top:4px solid var(--purple);">
-          <div class="card-label" style="color:var(--purple);">Esquema formal (Cap. IV)</div>
-          <div class="card-body">
-            • <strong>P1:</strong> A y B comparten los atributos <span class="logic">w, x, y</span>.<br>
-            • <strong>P2:</strong> Además, B posee el atributo <span class="logic">z</span>.<br>
-            • <strong>∴ C:</strong> Probablemente A también posea <span class="logic">z</span>.
-          </div>
-        </div>
-        <div class="bq" style="border-left-color:var(--amber); font-size:0.96rem;">
-          🎭 <strong>Imagen ≠ Argumento:</strong> «Nuestras vidas son los ríos / que van a dar en la mar» (Manrique) o «la memoria se parece a un rompecabezas» ilustran una idea, pero por sí solas <strong>no infieren</strong> ningún resultado nuevo.
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SLIDE 9 — PROTOTIPOS (ANALOGÍA): SEMMELWEIS Y PIAGET (42–55 min) -->
-  <div class="slide slide-scroll" data-sec="Bloque 2 · Prototipos Cap. IV">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Prototipos (Cap. IV) · 42–55 min · Libro pp. 21–22</div>
-    <div class="slide-title">Dos analogías clásicas del libro base</div>
-    <div class="slide-subtitle">Identificar origen, destino, atributos compartidos y propiedad inferida</div>
-    <div class="two-cols mt1" style="max-width:1100px; align-items:start;">
-      <div class="card" style="border-top:4px solid var(--accent);">
-        <div class="card-label">Prototipo 1 · Semmelweis (Hempel, p. 19)</div>
-        <div class="card-title">Kolletschka y la fiebre puerperal</div>
-        <div class="card-body" style="font-size:0.97rem;">
-          • <strong>Origen:</strong> El médico Kolletschka murió tras herirse con un escalpelo de autopsia («materia cadavérica» en la sangre).<br>
-          • <strong>Semejanzas:</strong> Mismos síntomas y curso mortal que las parturientas atendidas tras autopsias.<br>
-          • <strong>Inferencia:</strong> Probablemente las pacientes también murieron por envenenamiento de sangre similar.
-        </div>
-      </div>
-      <div class="card" style="border-top:4px solid var(--green);">
-        <div class="card-label" style="color:var(--green);">Prototipo 2 · Jean Piaget (p. 21–22)</div>
-        <div class="card-title">Crecimiento orgánico y desarrollo psíquico</div>
-        <div class="card-body" style="font-size:0.97rem;">
-          • <strong>Origen:</strong> Crecimiento orgánico (evolución hacia un nivel relativamente estable en la madurez).<br>
-          • <strong>Destino:</strong> Desarrollo psíquico desde el nacimiento al espíritu adulto.<br>
-          • <strong>Inferencia:</strong> El desarrollo mental es también una «progresiva equilibración» hacia equilibrios superiores.
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- LÁMINA PDF 13 — #3 LA HIPÓTESIS -->
-  <div class="slide" data-sec="Bloque 2 · Hipótesis">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Presentación del curso · Lámina 13</div>
-    <div class="slide-title pdf-sr-title">#3 La hipótesis (Lámina)</div>
-    <div class="pdf-plate-wrap" oncontextmenu="return false;">
-      <img src="assets/slides/lamina-13.webp" alt="#3 La hipótesis: explicación sujeta a comprobación o refutación" class="pdf-plate-img" draggable="false" loading="lazy">
-    </div>
-  </div>
-
-  <!-- LÁMINA PDF 14 — LA BASE DE UNA HIPÓTESIS -->
-  <div class="slide" data-sec="Bloque 2 · Hipótesis">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Presentación del curso · Lámina 14</div>
-    <div class="slide-title pdf-sr-title">La base de una hipótesis: Suposición, Conjetura y Presuposición (Lámina)</div>
-    <div class="pdf-plate-wrap" oncontextmenu="return false;">
-      <img src="assets/slides/lamina-14.webp" alt="La base de una hipótesis: suposición, conjetura y presuposición" class="pdf-plate-img" draggable="false" loading="lazy">
-    </div>
-  </div>
-
-  <!-- SLIDE 10 — SEMEJANZAS PERTINENTES Y ESTRUCTURA (55–68 min) -->
-  <div class="slide slide-scroll" data-sec="Bloque 2 · Evaluación de Analogías">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Bloque 2 · 55–68 min · Copi § 11.2 &amp; Weston R. 12</div>
-    <div class="slide-title">¿Qué vuelve fuerte o débil una analogía?</div>
-    <div class="slide-subtitle">No gana quien enumera más parecidos, sino quien compara relaciones conectadas con el resultado</div>
-    <div class="grid g3 mt1" style="max-width:1080px;">
-      <div class="card" style="border-top:4px solid var(--green);">
-        <div class="card-label" style="color:var(--green);">1. Pertinencia causal</div>
-        <div class="card-title">Semejanzas que importan</div>
-        <div class="card-body">Coincidir en <strong>edad, tarea, práctica y plazo</strong> apoya una predicción de memoria. Coincidir en el <em>color del aula</em> no aporta casi nada.</div>
-      </div>
-      <div class="card" style="border-top:4px solid var(--accent);">
-        <div class="card-label">2. Estructura compartida</div>
-        <div class="card-title">Relación entre partes</div>
-        <div class="card-body">4 pasillos × 10 personas ↔ 4 canales digitales × 10 señales (Gick &amp; Holyoak). No hace falta parecido físico, sino conservar la <strong>restricción</strong>.</div>
-      </div>
-      <div class="card" style="border-top:4px solid var(--pink);">
-        <div class="card-label" style="color:var(--pink);">3. Diferencias y variedad</div>
-        <div class="card-title">Qué debilita o fortalece</div>
-        <div class="card-body">Una <strong>diferencia relevante</strong> (ej. cambiar prueba de 1 semana a inmediata) exige revisar la transferencia; casos previos variados la fortalecen.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SLIDE 11 — INTEGRACIÓN CAP. III Y IV (68–80 min) -->
-  <div class="slide" data-sec="Bloque 2 · Integración">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Integración · 68–80 min</div>
-    <div class="slide-title">¿Generalización, analogía o imagen verbal?</div>
-    <div class="slide-subtitle">Mismo ámbito de aprendizaje: compara qué tipo de paso realiza cada afirmación</div>
-    <table class="tbl mt1 mx-auto" style="max-width:1020px;">
-      <thead>
-        <tr><th>Afirmación</th><th>Tipo</th><th>Qué concluye</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>«16 de 20 mejoraron en este taller; por tanto, la mayoría de estudiantes mejora con este método».</td>
-          <td><span class="badge b-blue">Generalización inductiva</span></td>
-          <td>Salta de una <strong>muestra</strong> observada a toda una <strong>población</strong>.</td>
-        </tr>
-        <tr>
-          <td>«El grupo A rindió bien con este método; B tiene edad, tarea y plazo iguales, así que rendirá parecido».</td>
-          <td><span class="badge b-purple">Razonamiento por analogía</span></td>
-          <td>Traslada una propiedad de un <strong>caso conocido</strong> a <strong>otro caso</strong> semejante (no a todo el universo).</td>
-        </tr>
-        <tr>
-          <td>«La memoria humana es como una biblioteca ordenada por estantes».</td>
-          <td><span class="badge b-amber">Semejanza ilustrativa</span></td>
-          <td>Evoca una imagen visual para explicar; <strong>no</strong> demuestra ningún dato nuevo.</td>
-        </tr>
-      </tbody>
-    </table>
-    <div class="bq mt2 mx-auto" style="max-width:1020px; border-left-color:var(--purple); font-size:0.96rem;">
-      📌 <strong>Convención bibliográfica:</strong> Copi llama «inductivo» en sentido amplio tanto a generalizaciones como a analogías. Siguiendo nuestro libro base, llamamos <strong>inducción (generalización)</strong> al paso hacia una población y <strong>analogía</strong> al paso hacia otro caso.
-    </div>
-  </div>
-
-  <!-- LÁMINA PDF 15 — ¡CUIDADO CON LA OPINIÓN! -->
-  <div class="slide" data-sec="Bloque 2 · Integración">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Presentación del curso · Lámina 15</div>
-    <div class="slide-title pdf-sr-title">¡Cuidado con la opinión! (Lámina)</div>
-    <div class="pdf-plate-wrap" oncontextmenu="return false;">
-      <img src="assets/slides/lamina-15.webp" alt="¡Cuidado con la opinión!: postura personal sin fundamento frente a afirmaciones demostrables" class="pdf-plate-img" draggable="false" loading="lazy">
-    </div>
-  </div>
-
   <!-- SLIDE 12 — DESCANSO (80–90 min) -->
   <div class="slide slide-break" data-sec="">
     <div style="text-align:center;">
@@ -377,7 +237,7 @@
       <div class="cover-title" style="font-size:clamp(2.5rem,6vw,5rem);">Descanso</div>
       <div class="cover-sub" style="font-size:clamp(1.1rem,2vw,1.6rem);">10 minutos · Minuto 80–90</div>
       <div style="margin-top:28px; color:var(--text-muted); font-family:var(--font-mono); font-size:.95rem; letter-spacing:.05em;">
-        Al regresar: Tetratlón III (Inducción), Tetratlón IV (Analogía) y Taller complementario
+        Al regresar: Tetratlón III (Inducción) y ejercicios para desarrollar el pensamiento crítico
       </div>
     </div>
   </div>
@@ -386,38 +246,41 @@
   <div class="slide slide-scroll" data-sec="Taller · 90–180 min">
     <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Taller · 90–180 min</div>
     <div class="slide-title">Taller de ejercicios</div>
-    <div class="slide-subtitle">Dos Tetratlones del libro base (pp. 17–23) y banco complementario</div>
+    <div class="slide-subtitle">Tetratlón III (pp. 17–19) y ejercicios para desarrollar el pensamiento crítico</div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+      </div>
     <div class="taller-grid mt2 mx-auto">
       <div class="tc-card" style="border-top:4px solid var(--accent);">
-        <div class="tc-time">90–118 min</div>
+        <div class="tc-time">Bloque principal</div>
         <div class="tc-title">Tetratlón III — Inducción (pp. 17–19)</div>
-        <div class="tc-body">Gardner/Goodman, Freud y dos fragmentos de Fromm. Identificar premisas, conclusión, apoyo y si hay muestra.<br>
-          <em>10 min individual · 6 min parejas · 12 min corrección</em></div>
-      </div>
-      <div class="tc-card" style="border-top:4px solid var(--purple);">
-        <div class="tc-time">118–145 min</div>
-        <div class="tc-title">Tetratlón IV — Analogía (pp. 22–23)</div>
-        <div class="tc-body">Darwin, Gardner, Jung y Bandura. Señalar objetos, atributos compartidos, premisas y conclusión analógica.<br>
-          <em>9 min individual · 6 min parejas · 12 min corrección</em></div>
+        <div class="tc-body">Gardner/Goodman, Freud y dos fragmentos de Fromm. Identificar premisas, conclusión, apoyo y si existe muestra.<br>
+          <em>Trabajo individual, contraste por parejas y corrección</em></div>
       </div>
       <div class="tc-card" style="border-top:4px solid var(--green);">
-        <div class="tc-time">145–160 min</div>
-        <div class="tc-title">Taller complementario</div>
-        <div class="tc-body">Proporciones con denominadores y estructura de transferencia.<br>
-          <em>Priorizar en aula: Ejercicio 2 completo y 5.b–c</em></div>
+        <div class="tc-time">Práctica opcional 1–2</div>
+        <div class="tc-title">Pensamiento crítico · Muestra y proporciones</div>
+        <div class="tc-body"><strong>Ejercicio 1:</strong> La encuesta del grupo de estudio (sesgo muestral).<br>
+          <strong>Ejercicio 2:</strong> Más olvidos, ¿mayor proporción? (cálculo con denominadores).</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--purple);">
+        <div class="tc-time">Práctica opcional 3</div>
+        <div class="tc-title">Pensamiento crítico · Alcance y contraejemplo</div>
+        <div class="tc-body"><strong>Ejercicio 3:</strong> «Todos», «la mayoría» y una excepción.<br>
+          Diferenciar refutación universal de proporción mayoritaria.</div>
       </div>
       <div class="tc-card" style="border-top:4px solid var(--amber);">
-        <div class="tc-time">160–180 min</div>
-        <div class="tc-title">Diálogo con LLM + Cierre individual</div>
-        <div class="tc-body"><strong>160–176 min:</strong> Ejercicio 9 en parejas (objeción y revisión de analogía).<br>
-          <strong>176–180 min:</strong> Cierre individual con <strong>Ejercicio 3.c</strong>.</div>
+        <div class="tc-time">Práctica opcional 4</div>
+        <div class="tc-title">Pensamiento crítico · Auditoría de generalización</div>
+        <div class="tc-body"><strong>Ejercicio 4:</strong> Auditar un titular sobre compañía artificial contrastando muestra, duración y alcance.</div>
       </div>
     </div>
   </div>
 
   <!-- TETRATLÓN III.1 — Gardner / Goodman -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón III (1/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón III · Ejercicio 1 · pp. 17–18</div>
+  <div id="sec-tetratlon" class="slide slide-scroll" data-sec="Tetratlón · 1/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 1/4 · pp. 17–18</div>
     <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Gardner, Goodman y el garabato</div>
     <div class="slide-subtitle">Howard Gardner · <em>Arte, mente y cerebro</em> (1997, p. 77)</div>
     <div class="ex-container">
@@ -460,8 +323,8 @@
   </div>
 
   <!-- TETRATLÓN III.2 — Freud -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón III (2/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón III · Ejercicio 2 · p. 18</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 2/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 2/4 · p. 18</div>
     <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Freud y el yo como depósito de libido</div>
     <div class="slide-subtitle">Sigmund Freud · <em>Más allá del principio del placer</em> (p. 34)</div>
     <div class="ex-container">
@@ -504,8 +367,8 @@
   </div>
 
   <!-- TETRATLÓN III.3 — Fromm (Amor) -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón III (3/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón III · Ejercicio 3 · p. 19</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 3/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 3/4 · p. 19</div>
     <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Fromm y el conocimiento en el amor</div>
     <div class="slide-subtitle">Erich Fromm · <em>La condición humana actual</em> (1989, p. 106)</div>
     <div class="ex-container">
@@ -548,8 +411,8 @@
   </div>
 
   <!-- TETRATLÓN III.4 — Fromm (Sociedad) -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón III (4/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón III · Ejercicio 4 · p. 19</div>
+  <div class="slide slide-scroll" data-sec="Tetratlón · 4/4">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón · Fragmento 4/4 · p. 19</div>
     <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Fromm y las explicaciones de la sociedad</div>
     <div class="slide-subtitle">Erich Fromm · <em>Psicoanálisis de la sociedad contemporánea</em> (1964, pp. 224–225)</div>
     <div class="ex-container">
@@ -591,189 +454,11 @@
     </div>
   </div>
 
-  <!-- TETRATLÓN IV.1 — Darwin -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón IV (1/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón IV · Ejercicio 1 · p. 22</div>
-    <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Darwin: humanos y monos</div>
-    <div class="slide-subtitle">Charles Darwin · <em>El origen del hombre</em> (1978, p. 8)</div>
-    <div class="ex-container">
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 22 del libro</span></div>
-        <div class="ex-case-body" style="font-style:italic; font-size:0.98rem; line-height:1.7;">
-          «<span class="t-premise" id="t5-p">Muchas especies de monos tienen un pronunciado gusto por el té, el café y las bebidas espirituosas; fuman también el tabaco con placer, como he tenido ocasión de observar yo mismo. Brehm asegura que los habitantes del África del Norte oriental cazan los mandriles poniendo, en los lugares que frecuentan, vasos conteniendo una cerveza fuerte, con la que se embriagan. Ha observado algunos de estos animales cautivos, en estado de embriaguez, y da un relato curioso de las extrañas gesticulaciones a que se entregan. Al día siguiente parecen encontrarse sombríos y de mal humor, cogiéndose la cabeza entre las manos y presentando una expresión lastimera; se apartan con disgusto cuando se les ofrece cerveza o vino, y sólo apetecen jugo de limón.</span> Estos hechos, poco importantes, prueban, <span class="t-indicator" id="t5-i">por consiguiente</span>, <span class="t-conclusion" id="t5-c">cuán semejantes son los nervios del gusto en el hombre y los monos, y cuán parecidamente puede ser afectado el sistema nervioso de ambos.</span>»
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
-          <button class="ex-sol-btn" onclick="toggleTetraMark('t5')"><span>🎨</span> <span id="t5-btn-text">Mostrar Marcación Analítica</span></button>
-        </div>
-        <div id="t5-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Indicador</span>
-        </div>
-      </div>
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (ANALOGÍA)</span><span>Cuatro consignas</span></div>
-        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.92rem;">
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿Cuántos y cuáles son los objetos comparados?</strong>
-            <span>Dos clases de organismos: <strong>seres humanos y monos</strong> (menciona mandriles dentro del segundo conjunto; no da un número cerrado de individuos).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos y cuáles son los atributos comparados?</strong>
-            <span>Tres familias de semejanzas conductuales: gusto/consumo de ciertas sustancias (té, café, tabaco, alcohol); embriaguez; malestar y rechazo posterior. (La semejanza del sistema nervioso es lo inferido, no un dato observado).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisas de partida</strong>
-            <span>Observaciones y relatos sobre preferencias, consumo y reacciones de los monos, comparadas con reacciones humanas presupuestas.</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión del razonamiento analógico</strong>
-            <span>Semejanza de los nervios del gusto y del modo en que puede ser afectado el sistema nervioso de ambos («por consiguiente»). Comparación histórica, no identidad anatómica probada.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TETRATLÓN IV.2 — Gardner (Aves) -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón IV (2/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón IV · Ejercicio 2 · p. 22</div>
-    <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Gardner: canto de aves y sistemas simbólicos</div>
-    <div class="slide-subtitle">Howard Gardner · <em>Las inteligencias múltiples</em> (1999, p. 81)</div>
-    <div class="ex-container">
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 22 del libro</span></div>
-        <div class="ex-case-body" style="font-style:italic; font-size:1.03rem;">
-          «<span class="t-premise" id="t6-p">El aprendizaje de los cantos de las aves aporta un modelo intrigante de la forma en que los organismos llegan a dominar una clase muy particular de habilidad por medio del interjuego de la estimulación ambiental, práctica exploratoria y una predisposición a desarrollar determinadas estructuras del sistema nervioso.</span> Considero, <span class="t-indicator" id="t6-i">en consecuencia</span>, <span class="t-conclusion" id="t6-c">que algún día podrán llegar a aplicarse algunos de los principios involucrados en el aprendizaje del canto de aves a los procesos con los cuales los organismos superiores (incluyendo a los seres humanos) llegan a dominar los sistemas cognoscitivos y simbólicos de su propio ambiente cultural.</span>»
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
-          <button class="ex-sol-btn" onclick="toggleTetraMark('t6')"><span>🎨</span> <span id="t6-btn-text">Mostrar Marcación Analítica</span></button>
-        </div>
-        <div id="t6-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisa (Celeste)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Indicador</span>
-        </div>
-      </div>
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (ANALOGÍA)</span><span>Cuatro consignas</span></div>
-        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.92rem;">
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿Cuántos y cuáles son los objetos comparados?</strong>
-            <span>Dos dominios de aprendizaje: <strong>canto de aves</strong> y <strong>sistemas cognoscitivos y simbólicos</strong> en otros organismos (incluidos seres humanos).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos y cuáles son los atributos comparados?</strong>
-            <span>Tres ejes en el modelo: estimulación ambiental, práctica exploratoria y predisposición a desarrollar estructuras del sistema nervioso (su papel en humanos requiere investigación).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisas de partida</strong>
-            <span>El aprendizaje del canto resulta de la interacción de esos factores y sirve de modelo para comparar otras adquisiciones de habilidades.</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión analógica</strong>
-            <span>Algunos principios del canto podrían aplicarse al aprendizaje de sistemas culturales («en consecuencia»; «algún día» y «algunos» limitan el alcance).</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TETRATLÓN IV.3 — Jung -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón IV (3/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón IV · Ejercicio 3 · p. 23</div>
-    <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Jung: energía física y procesos psíquicos</div>
-    <div class="slide-subtitle">Carl Gustav Jung · <em>Recuerdos, sueños, pensamientos</em> (2002, pp. 247–248)</div>
-    <div class="ex-container">
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 23 del libro</span></div>
-        <div class="ex-case-body" style="font-style:italic; font-size:1.0rem;">
-          «<span class="t-premise" id="t7-p">También en la física se habla de energía y sus modos de manifestarse, como la electricidad, la luz, el calor, etc. Lo mismo sucede en psicología. También se trata aquí en primer lugar de energía (es decir de valores de intensidad, en más o menos), y sus maneras de manifestarse pueden ser muy diversas. A través de la concepción energética de la libido surge una cierta unificación de las concepciones, mientras que en el trasfondo se hallan las cuestiones en controversia frecuente acerca de la naturaleza de la libido —si es sexualidad, fuerza, hambre u otra cosa. Mi objetivo era realizar una unificación, también en psicología, como se expresa en ciencias naturales bajo la forma de una energética general. […]</span> Consideraba, por ejemplo, <span class="t-conclusion" id="t7-c">los impulsos humanos como manifestaciones de procesos energéticos y, <span class="t-indicator" id="t7-i">por lo tanto</span>, fuerzas análogas al calor, la luz, etc.</span>»
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
-          <button class="ex-sol-btn" onclick="toggleTetraMark('t7')"><span>🎨</span> <span id="t7-btn-text">Mostrar Marcación Analítica</span></button>
-        </div>
-        <div id="t7-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Indicador</span>
-        </div>
-      </div>
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (ANALOGÍA)</span><span>Cuatro consignas</span></div>
-        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.92rem;">
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿Cuántos y cuáles son los objetos comparados?</strong>
-            <span>Dos ámbitos de explicación: <strong>fenómenos físicos</strong> y <strong>fenómenos psicológicos</strong> (especialmente libido e impulsos).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos y cuáles son los atributos comparados?</strong>
-            <span>Dos correspondencias principales: variaciones de intensidad (más o menos) y diversidad de manifestaciones bajo un concepto unificador de energía (más la unificación teórica como tercer rasgo si se distingue).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisas de partida</strong>
-            <span>En física se describen diversas manifestaciones de energía; Jung propone entender impulsos e intensidades mediante una concepción energética unificada.</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión y precaución</strong>
-            <span>Los impulsos pueden concebirse como fuerzas análogas al calor o la luz. <em>Precaución:</em> no demuestra que sea una magnitud física medida ni autoriza transferir leyes físicas sin evidencia adicional.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TETRATLÓN IV.4 — Bandura -->
-  <div class="slide slide-scroll" data-sec="Taller · Tetratlón IV (4/4)">
-    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón IV · Ejercicio 4 · p. 23</div>
-    <div class="slide-title" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Bandura y la predicción sobre otro niño</div>
-    <div class="slide-subtitle">Albert Bandura et al. (1961) · Experimento del muñeco Bobo y extensión a un caso nuevo</div>
-    <div class="ex-container">
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>FICHA DE ESTUDIO Y CASO HIPOTÉTICO</span><span style="color:var(--accent);">p. 23 del libro</span></div>
-        <div class="ex-case-body" style="font-size:0.99rem;">
-          <p style="margin-bottom:0.65rem;">El libro remite a un video sobre el experimento de Bandura y pide construir el razonamiento analógico al aplicarlo a otro niño. Ficha basada en el <a href="https://psychclassics.yorku.ca/Bandura/bobo.htm" target="_blank" rel="noopener noreferrer">artículo original (1961)</a>:</p>
-          <blockquote><span class="t-premise" id="t8-p">En el estudio participaron 72 niños de edad preescolar. Se compararon condiciones de exposición a un modelo adulto agresivo, a uno no agresivo y de control. Más tarde se observó su conducta en otra situación, sin el modelo presente. El grupo expuesto al modelo agresivo mostró mayor imitación de agresión que los otros grupos.</span></blockquote>
-          <p style="margin-top:0.65rem;"><span class="t-indicator" id="t8-i">Caso nuevo:</span> <span class="t-conclusion" id="t8-c">Otro niño preescolar observa el mismo tipo de conducta de un modelo en condiciones comparables y dispone de una oportunidad semejante de juego. Aún no se observó su respuesta.</span></p>
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
-          <button class="ex-sol-btn" onclick="toggleTetraMark('t8')"><span>🎨</span> <span id="t8-btn-text">Mostrar Marcación Analítica</span></button>
-        </div>
-        <div id="t8-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Estudio de origen (Celeste)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Caso de destino (Rojo)</span>
-          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Transición</span>
-        </div>
-      </div>
-      <div class="ex-panel">
-        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (ANALOGÍA)</span><span>Cuatro consignas</span></div>
-        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.92rem;">
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿Cuántos y cuáles son los objetos comparados?</strong>
-            <span><strong>Los niños del estudio</strong> (origen) y <strong>el nuevo niño</strong> (destino). No confundir al modelo adulto con el niño sobre quien se predice.</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos y cuáles son los atributos comparados?</strong>
-            <span>Edad/etapa de desarrollo, exposición al modelo, condiciones de la actividad y oportunidad de manifestar la conducta. (La respuesta del niño nuevo es lo inferido, no una semejanza ya observada).</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisas de partida</strong>
-            <span>En el estudio se observó imitación tras la exposición; el caso nuevo comparte esas condiciones pertinentes de exposición y juego posterior.</span>
-          </div>
-          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
-            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión analógica</strong>
-            <span>El nuevo niño <strong>podría</strong> imitar alguna conducta observada. Expectativa revisable; un promedio de grupo no determina a un individuo.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- EJERCICIO 1 — La encuesta del grupo de estudio -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 1/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 1 · 1. Generalizar con ejemplos</div>
+  <div id="sec-critico" class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 1/4">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 1/4</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">La encuesta del grupo de estudio</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
+    <div class="slide-subtitle">Clase 3 · Una opción por inciso</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -939,10 +624,10 @@
 
 
   <!-- EJERCICIO 2 — Más olvidos, ¿mayor proporción? -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 2/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 2 · 1. Generalizar con ejemplos</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 2/4">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 2/4</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Más olvidos, ¿mayor proporción?</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
+    <div class="slide-subtitle">Clase 3 · Una opción por inciso</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1107,10 +792,10 @@
 
 
   <!-- EJERCICIO 3 — Todos, la mayoría y una excepción -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 3/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 3 · 1. Generalizar con ejemplos</div>
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 3/4">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 3/4</div>
     <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Todos, la mayoría y una excepción</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
+    <div class="slide-subtitle">Clase 3 · Una opción por inciso</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
@@ -1275,696 +960,17 @@
   </div>
 
 
-  <!-- EJERCICIO 4 — ¿Comparar es ya argumentar? -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 4/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 4 · 2. Reconstruir y resolver analogías</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">¿Comparar es ya argumentar?</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
+  <!-- EJERCICIO 8 — Audita un titular sobre compañía artificial -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 4/4">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 4/4</div>
+    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Audita un titular sobre compañía artificial</div>
+    <div class="slide-subtitle">Clase 3 · Una opción por inciso</div>
 
     <div class="ex-container">
       <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
         <div class="ex-source-header">
           <span>CASO DE ESTUDIO</span>
           <span style="color:var(--accent);">Ejercicio 4</span>
-        </div>
-        <div class="ex-case-body"><p>Considera dos textos didácticos de psicología del aprendizaje.</p>
-<p><strong>I:</strong> «Recordar una experiencia se parece a reconstruir un rompecabezas».</p>
-<p><strong>II:</strong> «El grupo A, formado por jóvenes de 17 años, practicó recordar un texto con retroalimentación y obtuvo un promedio de <strong>8 sobre 10</strong> en una prueba sin ayuda una semana después. El grupo B comparte edad, práctica y plazo; trabajó con un texto de dificultad semejante y rendirá una prueba equivalente. Su resultado aún no se conoce. Por esas semejanzas, se espera que B obtenga un promedio próximo al de A».</p>
-<p>El promedio de la prueba es el resultado que se quiere anticipar; las semejanzas son razones para una expectativa, no una garantía. El caso aplica la distinción de Copi y Cohen (2007, pp. 443-446) y Weston (2006, pp. 47-50).</p></div>
-        
-        <div class="ex-proc-box">
-          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
-            <li style="margin-bottom:0.3rem;">Puedes buscar una conclusión y la razón que la respalda en cada texto. En II, separa el caso conocido, el nuevo y el resultado que se traslada.</li>
-            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
-          <span>4 incisos</span>
-        </div>
-        <div class="ex-tabs-bar">
-          <button class="ex-tab-btn active" id="tab-btn-e4-a" onclick="switchExTab(4, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e4-b" onclick="switchExTab(4, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e4-c" onclick="switchExTab(4, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e4-d" onclick="switchExTab(4, 'd')">Inciso d)</button>
-        </div>
-        <div style="display:flex; flex-direction:column; flex:1;">
-          
-          <div class="ex-inciso-pane active" id="pane-e4-a">
-            <div class="ex-q-statement">¿Qué diferencia hay entre I, la imagen del rompecabezas, y II, la predicción sobre B?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e4-a-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>I y II garantizan sus conclusiones mediante deducción.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-a-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>I infiere un resultado; II ilustra una semejanza.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-a-C" data-correct="true">
-                <span class="ex-opt-letter">C.</span>
-                <span>I ilustra una semejanza; II infiere un resultado.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-a-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>I y II describen resultados ya medidos en ambos grupos.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-a" onclick="toggleExSol(4, 'a')">
-              <span>💡</span> <span id="btn-lbl-e4-a">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e4-a">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">I expresa una comparación ilustrativa sin usarla para defender otra afirmación. II usa condiciones compartidas con A para anticipar el promedio de B. Se trata de una predicción apoyada en semejanzas, no de un resultado ya observado.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e4-b">
-            <div class="ex-q-statement">En II, ¿cuál es el caso de destino de la analogía?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e4-b-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>La práctica con retroalimentación realizada por A.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-b-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>La imagen del rompecabezas utilizada en el texto I.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-b-C" data-correct="true">
-                <span class="ex-opt-letter">C.</span>
-                <span>El grupo B, cuyo promedio todavía se desconoce.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-b-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>El grupo A, cuyo promedio ya se ha registrado.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-b" onclick="toggleExSol(4, 'b')">
-              <span>💡</span> <span id="btn-lbl-e4-b">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e4-b">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">A es el caso conocido que sirve de origen. B es el destino al que se traslada la expectativa de obtener un promedio semejante. La práctica es una condición compartida, no el caso que se quiere predecir.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e4-c">
-            <div class="ex-q-statement">¿Qué resultado se predice para B, sin haberlo medido todavía?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e4-c-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Que recibirá la prueba en el mismo plazo que A.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-c-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Que tiene la misma edad que los integrantes de A.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-c-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Que practicó con un material de dificultad semejante.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-c-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>Que obtendrá un promedio próximo a ocho sobre diez.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-c" onclick="toggleExSol(4, 'c')">
-              <span>💡</span> <span id="btn-lbl-e4-c">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e4-c">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La edad, el material y el plazo son datos de comparación proporcionados por el caso. La conclusión nueva es el promedio que B podría obtener. Distinguir lo dado de lo inferido evita tratar la predicción como observación.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e4-d">
-            <div class="ex-q-statement">¿Qué dato permitiría contrastar la predicción sobre B?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e4-d-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Una nueva enumeración de las semejanzas ya conocidas entre grupos.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-d-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>El promedio de A presentado con una explicación más convincente.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-d-C" data-correct="true">
-                <span class="ex-opt-letter">C.</span>
-                <span>Su promedio en la prueba prevista, bajo condiciones comparables.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e4-d-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Una descripción más detallada de la imagen del rompecabezas.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-d" onclick="toggleExSol(4, 'd')">
-              <span>💡</span> <span id="btn-lbl-e4-d">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e4-d">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Hay que observar el resultado de B en la prueba prevista y compararlo con la predicción. Repetir los datos de A o las semejanzas puede explicar el argumento, pero no proporciona el resultado que falta. (Copi &amp; Cohen, 2007, pp. 443–446).</p>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- EJERCICIO 5 — El reto de las rutas -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 5/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 5 · 2. Reconstruir y resolver analogías</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">El reto de las rutas</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
-
-    <div class="ex-container">
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>CASO DE ESTUDIO</span>
-          <span style="color:var(--accent);">Ejercicio 5</span>
-        </div>
-        <div class="ex-case-body">
-          <p style="margin-bottom:0.65rem;">Esta adaptación didáctica propia practica la transferencia de relaciones estudiada por Gick y Holyoak (1980). En un campus ficticio, 40 voluntarios deben llegar juntos a una biblioteca central. Hay cuatro pasillos independientes; cada uno admite como máximo diez personas a la vez. La solución fue dividirlos en cuatro grupos de diez y coordinar la llegada.</p><p style="margin-bottom:0.65rem;">En un simulador digital, deben llegar simultáneamente 40 unidades de señal a un centro. Hay cuatro canales independientes; cada uno se bloquea si lleva más de diez unidades a la vez. <a href="https://doi.org/10.1016/0010-0285(80)90013-4" target="_blank" rel="noopener noreferrer">Investigación sobre solución por analogía</a></p>
-        </div>
-        
-        <div class="ex-proc-box">
-          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
-            <li style="margin-bottom:0.3rem;">Puedes emparejar voluntarios con unidades, pasillos con canales y llegada conjunta con convergencia simultánea. Después revisa qué límite impone cada trayecto.</li>
-            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
-          <span>4 incisos</span>
-        </div>
-        <div class="ex-tabs-bar">
-          <button class="ex-tab-btn active" id="tab-btn-e5-a" onclick="switchExTab(5, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e5-b" onclick="switchExTab(5, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e5-c" onclick="switchExTab(5, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e5-d" onclick="switchExTab(5, 'd')">Inciso d)</button>
-        </div>
-        <div style="display:flex; flex-direction:column; flex:1;">
-          
-          <div class="ex-inciso-pane active" id="pane-e5-a">
-            <div class="ex-q-statement">¿Qué relación comparten el caso de los voluntarios y el de las señales?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e5-a-A" data-correct="true">
-                <span class="ex-opt-letter">A.</span>
-                <span>El total se distribuye por rutas limitadas y converge simultáneamente.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-a-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>El total atraviesa una sola ruta y llega en momentos diferentes.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-a-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>El desplazamiento exige que personas y señales tengan el mismo aspecto.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-a-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>El desplazamiento exige eliminar el límite de capacidad de cada ruta.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-a" onclick="toggleExSol(5, 'a')">
-              <span>💡</span> <span id="btn-lbl-e5-a">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e5-a">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La semejanza pertinente relaciona cantidad total, capacidad por trayecto y llegada simultánea. Esas relaciones permiten transferir una solución aunque los objetos transportados sean distintos.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e5-b">
-            <div class="ex-q-statement">¿Qué operación cumple la capacidad de los canales y la meta simultánea de cuarenta unidades?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e5-b-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Enviar diez por canal en cuatro llegadas separadas.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-b-B" data-correct="true">
-                <span class="ex-opt-letter">B.</span>
-                <span>Enviar diez por canal y coordinar las cuatro llegadas.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-b-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Enviar cuarenta por un canal con una sola llegada.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-b-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Enviar diez por un canal y dar por alcanzada la meta.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-b" onclick="toggleExSol(5, 'b')">
-              <span>💡</span> <span id="btn-lbl-e5-b">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e5-b">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Cuatro canales por diez unidades permiten reunir cuarenta sin superar ningún límite. La coordinación debe asegurar la llegada simultánea. Enviar menos unidades o separarlas en el tiempo incumple la meta; concentrarlas en un canal excede su capacidad.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e5-c">
-            <div class="ex-q-statement">¿Qué cambio impediría aplicar directamente esa solución manteniendo la meta simultánea de cuarenta?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e5-c-A" data-correct="true">
-                <span class="ex-opt-letter">A.</span>
-                <span>Dejar un solo canal con capacidad para diez unidades.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-c-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Cambiar el nombre del centro y mantener las rutas.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-c-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Cambiar los colores y mantener las capacidades.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-c-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Cambiar las figuras de señal y mantener las rutas.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-c" onclick="toggleExSol(5, 'c')">
-              <span>💡</span> <span id="btn-lbl-e5-c">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e5-c">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La solución depende de disponer de cuatro trayectos capaces de aportar diez unidades a la llegada conjunta. Con un solo canal de diez, esa distribución simultánea ya no está disponible. Los otros cambios conservan la estructura relevante.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e5-d">
-            <div class="ex-q-statement">¿Qué correspondencia conserva la función de los elementos en la solución?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e5-d-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Biblioteca: canal; grupo de diez: centro de llegada.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-d-B" data-correct="true">
-                <span class="ex-opt-letter">B.</span>
-                <span>Pasillo: canal; grupo de diez: diez unidades de señal.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-d-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Voluntario: biblioteca; pasillo: cuarenta unidades de señal.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e5-d-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Pasillo: centro; grupo de diez: cuatro canales disponibles.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-d" onclick="toggleExSol(5, 'd')">
-              <span>💡</span> <span id="btn-lbl-e5-d">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e5-d">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El pasillo y el canal cumplen la función de ruta con capacidad limitada; un grupo de diez corresponde a diez unidades transportadas. La biblioteca y el centro son destinos. La correspondencia depende de funciones y relaciones, no solo de palabras compartidas.</p>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- EJERCICIO 6 — ¿Qué se parece de manera pertinente? -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 6/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 6 · 2. Reconstruir y resolver analogías</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">¿Qué se parece de manera pertinente?</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
-
-    <div class="ex-container">
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>CASO DE ESTUDIO</span>
-          <span style="color:var(--accent);">Ejercicio 6</span>
-        </div>
-        <div class="ex-case-body">
-          <p style="margin-bottom:0.65rem;">Caso inventado sobre memoria, inspirado en el tema de Roediger y Karpicke (2006). En A, jóvenes de 17 años practican recordar un texto y muestran una ventaja frente a releer en una prueba una semana después. Se quiere anticipar si ocurrirá algo semejante en otro grupo.</p><p style="margin-bottom:0.65rem;"><strong>B:</strong> jóvenes de 17 años, un texto de dificultad semejante, la misma práctica y prueba una semana después. <strong>C:</strong> niños de siete años que nombran imágenes y son evaluados treinta segundos después; su aula tiene el mismo color que la de A. No conocemos todavía los resultados de B ni de C.</p>
-        </div>
-        
-        <div class="ex-proc-box">
-          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
-            <li style="margin-bottom:0.3rem;">Puedes ordenar las semejanzas por su relación con edad, tarea, práctica y plazo. Después distingue qué resultado se conoce y cuál se está prediciendo (Copi & Cohen, 2007, pp. 450–454).</li>
-            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
-          <span>4 incisos</span>
-        </div>
-        <div class="ex-tabs-bar">
-          <button class="ex-tab-btn active" id="tab-btn-e6-a" onclick="switchExTab(6, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e6-b" onclick="switchExTab(6, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e6-c" onclick="switchExTab(6, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e6-d" onclick="switchExTab(6, 'd')">Inciso d)</button>
-        </div>
-        <div style="display:flex; flex-direction:column; flex:1;">
-          
-          <div class="ex-inciso-pane active" id="pane-e6-a">
-            <div class="ex-q-statement">¿Qué comparación ofrece mejor apoyo a una predicción semejante al resultado de A?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e6-a-A" data-correct="true">
-                <span class="ex-opt-letter">A.</span>
-                <span>A-B, por conservar práctica, material y plazo comparables.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-a-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Ninguna, porque los grupos están formados por personas distintas.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-a-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>A-C, por conservar el color del aula donde se realiza la tarea.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-a-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>A-B y A-C, porque toda semejanza aporta el mismo apoyo.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-a" onclick="toggleExSol(6, 'a')">
-              <span>💡</span> <span id="btn-lbl-e6-a">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e6-a">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">B comparte varias condiciones vinculadas con el desempeño observado: edad, dificultad del material, práctica y plazo. C cambia esas condiciones. Una analogía no exige identidad de personas, y una semejanza superficial no sustituye a las pertinentes.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e6-b">
-            <div class="ex-q-statement">Según la información del caso, ¿qué característica aporta menos apoyo a la predicción de aprendizaje?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e6-b-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>La dificultad del texto.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-b-B" data-correct="true">
-                <span class="ex-opt-letter">B.</span>
-                <span>El color del aula.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-b-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>El tipo de práctica.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-b-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>El plazo de evaluación.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-b" onclick="toggleExSol(6, 'b')">
-              <span>💡</span> <span id="btn-lbl-e6-b">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e6-b">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El caso no establece una relación entre el color del aula y el aprendizaje. Práctica, plazo y dificultad sí describen condiciones de la actividad y su evaluación. Se juzga la pertinencia con la información disponible, sin afirmar que un color nunca pueda influir en ningún contexto.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e6-c">
-            <div class="ex-q-statement">Si B se evaluara inmediatamente, en vez de una semana después, ¿qué cambiaría?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e6-c-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>La predicción queda garantizada por utilizar el mismo texto.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-c-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>La comparación conserva las condiciones del resultado observado.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-c-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>El nuevo plazo demuestra que B tendrá un resultado inferior al de A.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-c-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>El nuevo plazo introduce una diferencia pertinente para la predicción.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-c" onclick="toggleExSol(6, 'c')">
-              <span>💡</span> <span id="btn-lbl-e6-c">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e6-c">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El plazo de evaluación es una de las condiciones compartidas con A. Cambiarlo exige revisar la transferencia, pero no permite afirmar anticipadamente que B rendirá peor o mejor. Sigue faltando observar su resultado.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e6-d">
-            <div class="ex-q-statement">¿Qué evidencia ampliaría el apoyo a una predicción en contextos variados?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e6-d-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Una confirmación del chat basada en los mismos datos ya disponibles.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-d-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Una nueva presentación del resultado de A como regla para otros grupos.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-d-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Una descripción más precisa del único resultado conocido de A.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e6-d-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>Resultados semejantes en varios contextos de aprendizaje comparables.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-d" onclick="toggleExSol(6, 'd')">
-              <span>💡</span> <span id="btn-lbl-e6-d">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e6-d">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Nuevas observaciones en contextos distintos permiten examinar si el patrón se mantiene con condiciones pertinentes comparables. Reformular el mismo dato no amplía la evidencia. La convergencia fortalece una predicción sin convertirla en necesidad lógica. (Copi &amp; Cohen, 2007, pp. 450–454).</p>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- EJERCICIO 7 — Del grupo observado a Nora -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 7/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 7 · 3. Integrar y revisar conclusiones</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Del grupo observado a Nora</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
-
-    <div class="ex-container">
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>CASO DE ESTUDIO</span>
-          <span style="color:var(--accent);">Ejercicio 7</span>
-        </div>
-        <div class="ex-case-body"><p>Caso inventado sobre aprendizaje por observación, tema clásico de Bandura et al. (1961). En dos grupos de veinte jóvenes de 17 a 18 años se presentó la misma demostración para organizar listas por categorías. Después, <strong>16 de los 20 integrantes de cada grupo</strong> utilizaron esa estrategia en la tarea. No se informa que los grupos sean una muestra representativa de todos los jóvenes.</p>
-<p>Se proponen <strong>dos argumentos por separado; II no utiliza I como premisa</strong>:</p>
-<p><strong>I:</strong> «En los grupos observados la mayoría utilizó la estrategia. Probablemente también la utilizará la mayoría de los jóvenes de 17 a 18 años que realicen esta tarea después de la misma demostración».</p>
-<p><strong>II:</strong> «Nora tiene 17 años, realizará la misma tarea y recibirá la misma demostración que los participantes observados. Por esas semejanzas, probablemente utilizará la estrategia».</p>
-<p>La conducta de Nora todavía no se ha observado. Los datos sobre listas son inventados, no resultados del estudio de Bandura.</p></div>
-        
-        <div class="ex-proc-box">
-          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
-            <li style="margin-bottom:0.3rem;">Puedes señalar si la conclusión se extiende hacia una población o hacia una persona nueva. Después examina qué condiciones necesita conservar la predicción.</li>
-            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
-          <span>4 incisos</span>
-        </div>
-        <div class="ex-tabs-bar">
-          <button class="ex-tab-btn active" id="tab-btn-e7-a" onclick="switchExTab(7, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e7-b" onclick="switchExTab(7, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e7-c" onclick="switchExTab(7, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e7-d" onclick="switchExTab(7, 'd')">Inciso d)</button>
-        </div>
-        <div style="display:flex; flex-direction:column; flex:1;">
-          
-          <div class="ex-inciso-pane active" id="pane-e7-a">
-            <div class="ex-q-statement">Considerados por separado, ¿qué pasos realizan I y II, respectivamente?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e7-a-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Ilustrar una semejanza y describir una clasificación por categorías.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-a-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Deducir un resultado necesario y describir un resultado observado.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-a-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Predecir por analogía un individuo y generalizar hacia una población.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-a-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>Generalizar hacia una población y predecir por analogía un individuo.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-a" onclick="toggleExSol(7, 'a')">
-              <span>💡</span> <span id="btn-lbl-e7-a">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e7-a">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">I amplía un patrón observado hacia otros jóvenes de la población definida. II compara directamente a Nora con los participantes observados para anticipar su conducta, sin tomar I como premisa. La distinción se refiere al alcance y a la base de cada inferencia.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e7-b">
-            <div class="ex-q-statement">¿Qué grado de certeza tiene la predicción de que Nora utilizará la estrategia?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e7-b-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Es una consecuencia necesaria de compartir la misma edad.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-b-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Es un comportamiento observado, pendiente de descripción.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-b-C" data-correct="true">
-                <span class="ex-opt-letter">C.</span>
-                <span>Es una expectativa basada en semejanzas, aún sin observar a Nora.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-b-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Es una frecuencia individual fijada por los datos del grupo.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-b" onclick="toggleExSol(7, 'b')">
-              <span>💡</span> <span id="btn-lbl-e7-b">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e7-b">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Las semejanzas pueden apoyar la expectativa, pero todavía no se conoce la conducta de Nora. La frecuencia de los grupos observados no fija automáticamente su resultado individual ni garantiza que la demostración produzca la misma respuesta.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e7-c">
-            <div class="ex-q-statement">¿Qué diferencia eliminaría una condición central de la comparación con Nora?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e7-c-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Nora lleva otra mochila al recibir la misma demostración.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-c-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Nora ocupa otra silla con igual visibilidad de la tarea.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-c-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Nora realiza la misma tarea en un aula con otro nombre.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-c-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>Nora no recibe la demostración por ningún medio accesible.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-c" onclick="toggleExSol(7, 'c')">
-              <span>💡</span> <span id="btn-lbl-e7-c">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e7-c">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La predicción supone que Nora tiene acceso a la demostración. Sin recibirla por ningún medio se pierde esa condición compartida. Los demás cambios no alteran el acceso ni la tarea según lo descrito.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e7-d">
-            <div class="ex-q-statement">¿Qué información fortalecería la generalización I hacia la población definida?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e7-d-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Una conclusión ampliada de «la mayoría» a «todos».</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-d-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>Una descripción más precisa de los participantes ya observados.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-d-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Un relato más persuasivo de los mismos resultados.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e7-d-D" data-correct="true">
-                <span class="ex-opt-letter">D.</span>
-                <span>Resultados comparables en nuevos grupos de esa población.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-d" onclick="toggleExSol(7, 'd')">
-              <span>💡</span> <span id="btn-lbl-e7-d">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e7-d">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La extensión necesita examinar nuevos casos y su selección dentro de la población, conservando las condiciones pertinentes. Una mejor descripción del mismo dato o una conclusión verbalmente más amplia no añade observaciones.</p>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- EJERCICIO 8 — Audita un titular sobre compañía artificial -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 8/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 8 · 3. Integrar y revisar conclusiones</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Audita un titular sobre compañía artificial</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
-
-    <div class="ex-container">
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>CASO DE ESTUDIO</span>
-          <span style="color:var(--accent);">Ejercicio 8</span>
         </div>
         <div class="ex-case-body">
           <p style="margin-bottom:0.65rem;">De Freitas et al. (2026) estudiaron compañeros de IA. En el estudio longitudinal de una semana se registraron reducciones momentáneas de soledad después del uso. Eso no equivale a establecer una mejora duradera fuera de la interacción. <a href="https://doi.org/10.1093/jcr/ucaf040" target="_blank" rel="noopener noreferrer">Artículo de investigación</a></p><p style="margin-bottom:0.65rem;">Un LLM produce este titular simulado: «La IA elimina definitivamente la soledad de todos los adolescentes bolivianos y sustituye sus amistades». El fragmento del estudio y el titular son los únicos materiales para responder; no se atribuye ese titular a los autores.</p>
@@ -2123,178 +1129,6 @@
   </div>
 
 
-  <!-- EJERCICIO 9 — Negocia una analogía con el chat -->
-  <div class="slide slide-scroll" data-sec="Taller · Ejercicio 9/9">
-    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicio 9 · 3. Integrar y revisar conclusiones</div>
-    <div class="slide-title" style="font-size:clamp(2.0rem,3.6vw,2.9rem);">Negocia una analogía con el chat</div>
-    <div class="slide-subtitle">Cuadernillo estudiantil · Clase 3 (Una opción por inciso)</div>
-
-    <div class="ex-container">
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>CASO DE ESTUDIO</span>
-          <span style="color:var(--accent);">Ejercicio 9</span>
-        </div>
-        <div class="ex-case-body">
-          <p style="margin-bottom:0.65rem;">Caso didáctico sobre estudio y LLM, relacionado con la práctica de recuperación de Roediger y Karpicke (2006). <strong>Grupo A:</strong> intenta responder sin apuntes y recibe retroalimentación; después muestra un buen recuerdo en una prueba sin ayuda. <strong>Grupo B:</strong> copia respuestas de un chat mientras las tiene visibles; su recuerdo sin ayuda todavía no se ha evaluado. Ambos grupos tienen edad y tema de estudio semejantes.</p><p style="margin-bottom:0.65rem;">Un compañero concluye «B aprenderá igual que A porque ambos trabajan repetidamente con el mismo contenido».</p>
-        </div>
-        
-        <div class="ex-chat-box">
-          <div class="ex-proc-title" style="color:var(--purple);">Interacción con el chat</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;"><li style="margin-bottom:0.3rem;">1. Antes de consultarlo, puedes anotar qué se conoce de A, qué falta de B y una diferencia entre las actividades.</li><li style="margin-bottom:0.3rem;">2. Envía el caso y pide: «Examina la analogía. Expón la mejor defensa posible y señala el supuesto que necesita. Usa solo los datos del caso; no inventes resultados de B».</li><li style="margin-bottom:0.3rem;">3. Responde con una objeción propia y pide una revisión de la conclusión y una manera de comprobarla. Si el modelo ya detectó la diferencia, pídele que explique qué evidencia falta para sostener que ambos aprenderán igual.</li></ol>
-        </div>
-        <div class="ex-proc-box">
-          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
-          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
-            <li style="margin-bottom:0.3rem;">Puedes conservar una tabla de semejanzas y diferencias, tu objeción y el cambio que pidió o aceptó el chat. Las opciones se resuelven con el caso, independientemente de lo que responda el modelo.</li>
-            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
-        <div class="ex-source-header">
-          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
-          <span>4 incisos</span>
-        </div>
-        <div class="ex-tabs-bar">
-          <button class="ex-tab-btn active" id="tab-btn-e9-a" onclick="switchExTab(9, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e9-b" onclick="switchExTab(9, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e9-c" onclick="switchExTab(9, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e9-d" onclick="switchExTab(9, 'd')">Inciso d)</button>
-        </div>
-        <div style="display:flex; flex-direction:column; flex:1;">
-          
-          <div class="ex-inciso-pane active" id="pane-e9-a">
-            <div class="ex-q-statement">¿Qué limita la inferencia de que B aprenderá igual que A?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e9-a-A" data-correct="true">
-                <span class="ex-opt-letter">A.</span>
-                <span>La semejanza de contenido no conserva la práctica ni establece el resultado.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-a-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>La semejanza de edad elimina la necesidad de comparar sus actividades.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-a-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>La diferencia de grupo impide formular cualquier expectativa sobre aprendizaje.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-a-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>La semejanza de tema demuestra que ambos realizaron la misma práctica.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e9-a" onclick="toggleExSol(9, 'a')">
-              <span>💡</span> <span id="btn-lbl-e9-a">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e9-a">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En A se recupera información sin verla y se recibe retroalimentación; en B se copia una respuesta visible. Compartir contenido no basta para trasladar el resultado de A, y todavía no se ha observado el recuerdo de B.</p>
-              <table class="tbl tbl-sm"><thead><tr><th>Elemento</th><th>Grupo A (Origen)</th><th>Grupo B (Destino)</th></tr></thead><tbody><tr><td><strong>Actividad</strong></td><td>Recuperar sin apuntes + feedback</td><td>Copiar con respuestas visibles</td></tr><tr><td><strong>Prueba sin ayuda</strong></td><td>Buen recuerdo observado</td><td>Todavía no evaluada</td></tr></tbody></table>
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e9-b">
-            <div class="ex-q-statement">¿Qué objeción identifica una diferencia pertinente entre las actividades?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e9-b-A" data-correct="true">
-                <span class="ex-opt-letter">A.</span>
-                <span>«A intenta recordar sin ver la respuesta; B copia una respuesta visible».</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-b-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>«A recibe un nombre de grupo; B recibe un nombre de grupo diferente».</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-b-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>«A y B trabajan repetidamente con información sobre un mismo contenido».</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-b-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>«A y B tienen edades semejantes y estudian contenidos del mismo tema».</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e9-b" onclick="toggleExSol(9, 'b')">
-              <span>💡</span> <span id="btn-lbl-e9-b">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e9-b">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La objeción señala cómo se usa el contenido: recuperación sin apoyo frente a copia con respuesta visible. Las semejanzas ya mencionadas no responden a esa diferencia, y las etiquetas de los grupos no son pertinentes.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e9-c">
-            <div class="ex-q-statement">¿Qué conclusión responde a la objeción sin inventar el resultado de B?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e9-c-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>B recordará menos, porque copiar siempre perjudica.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-c-B">
-                <span class="ex-opt-letter">B.</span>
-                <span>B no aprenderá, porque la analogía inicial ha fallado.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-c-C" data-correct="true">
-                <span class="ex-opt-letter">C.</span>
-                <span>El resultado de B sigue abierto; falta medirlo sin ayuda.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-c-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>B recordará igual, porque repetir contenidos basta.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e9-c" onclick="toggleExSol(9, 'c')">
-              <span>💡</span> <span id="btn-lbl-e9-c">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e9-c">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Cuestionar el apoyo de una predicción no demuestra automáticamente el resultado contrario. La conclusión revisada reconoce la diferencia de actividades y exige evaluar B bajo condiciones comparables antes de afirmar igualdad o desventaja.</p>
-              
-            </div>
-          </div>
-          <div class="ex-inciso-pane" id="pane-e9-d">
-            <div class="ex-q-statement">El chat acepta la objeción y limita su conclusión. ¿Qué se obtuvo con ese cambio?</div>
-            <div class="ex-opt-list">
-              <div class="ex-opt-item" id="opt-e9-d-A">
-                <span class="ex-opt-letter">A.</span>
-                <span>Una medición nueva del recuerdo del grupo B sin ayuda.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-d-B" data-correct="true">
-                <span class="ex-opt-letter">B.</span>
-                <span>Una revisión del argumento con los mismos datos disponibles.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-d-C">
-                <span class="ex-opt-letter">C.</span>
-                <span>Una demostración de igualdad en el aprendizaje de ambos grupos.</span>
-              </div>
-              <div class="ex-opt-item" id="opt-e9-d-D">
-                <span class="ex-opt-letter">D.</span>
-                <span>Una comprobación de que el grupo B recordó menos que A.</span>
-              </div>
-            </div>
-            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e9-d" onclick="toggleExSol(9, 'd')">
-              <span>💡</span> <span id="btn-lbl-e9-d">Mostrar solución razonada</span>
-            </button>
-            <div class="ex-sol-card" id="sol-e9-d">
-              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
-                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
-                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
-              </div>
-              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Se revisó la relación entre las premisas y la conclusión. El chat no realizó la prueba pendiente de B. La mejora del argumento y la obtención de evidencia empírica son pasos diferentes.</p>
-              <div style="margin-top:0.55rem; padding:0.6rem 0.8rem; background:rgba(109,40,217,0.06); border-left:3px solid var(--purple); font-size:0.86rem;"><strong>Interacción esperada:</strong> Si el chat equipara repetir contenido con intentar recordarlo, el estudiante puede preguntar si copiar con la respuesta visible conserva el procedimiento de A. Si el chat inventa un resultado de B, puede señalar que falta esa observación. Si reconoce la limitación desde el principio, puede pedirle que proponga una comparación con materiales, tiempo y evaluación sin ayuda equivalentes. La actividad termina con una conclusión proporcionada y una forma de contrastarla; la calidad del modelo no cambia la clave del ejercicio.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- SLIDE 31 — RESUMEN DE LA CLASE -->
   <div class="slide" data-sec="">
     <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Resumen de la clase</div>
@@ -2311,24 +1145,19 @@
         <div class="sc-body">Siempre necesitan denominador. «Todos» cae con 1 excepción; «la mayoría» se evalúa por proporción.</div>
       </div>
       <div class="sc">
-        <div class="sc-icon">🔄</div>
-        <div class="sc-title">Analogía</div>
-        <div class="sc-body">Compara origen y destino en semejanzas pertinentes; distinta de una metáfora ilustrativa.</div>
-      </div>
-      <div class="sc">
         <div class="sc-icon">⚖️</div>
         <div class="sc-title">Fuerza Probable</div>
-        <div class="sc-body">Inducción y analogía ofrecen apoyo revisable, no necesidad deductiva ni porcentaje automático.</div>
+        <div class="sc-body">La inducción ofrece apoyo probable y revisable, no necesidad deductiva ni porcentaje automático.</div>
       </div>
       <div class="sc">
-        <div class="sc-icon">🧪</div>
-        <div class="sc-title">Evidencia y Chat</div>
-        <div class="sc-body">Una diferencia pertinente debilita la transferencia; reformular con un chat no crea datos nuevos.</div>
+        <div class="sc-icon">🔍</div>
+        <div class="sc-title">Alcance de la Crítica</div>
+        <div class="sc-body">Criticar fallas de diseño en un estudio concreto no equivale a descartar sin evidencia todo un campo.</div>
       </div>
     </div>
     <div class="bq mt3 mx-auto" style="max-width:940px; border-left-color:var(--amber);">
       🎯 <strong>Próxima clase (Clase 4):</strong>
-      Deducción y reglas de inferencia — Modus Ponens, Modus Tollens, silogismos disyuntivo e hipotético y deducciones paso a paso.
+      Integración de contenidos — Articulación de los temas avanzados y ejercicios integradores del módulo.
     </div>
   </div>
 
