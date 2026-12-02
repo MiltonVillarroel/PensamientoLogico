@@ -27,16 +27,17 @@ El proyecto se organiza dentro de la carpeta `sitio/`:
 
 ```
 sitio/
-├── index.html                      # Portal institucional (Sesiones 01–04 visibles y disponibles; 05–09 ocultas)
+├── index.html                      # Portal institucional (Sesiones 01–05 visibles y disponibles; 06–09 ocultas)
 ├── clase-01.html                   # Diapositivas interactivas de la Clase 1 (44 slides)
 ├── clase-02.html                   # Diapositivas interactivas de la Clase 2 (33 slides)
 ├── clase-03.html                   # Diapositivas interactivas de la Clase 3 · Inducción (18 slides)
 ├── clase-04.html                   # Diapositivas interactivas de la Clase 4 · Integración de contenidos (16 slides)
+├── clase-05.html                   # Diapositivas interactivas de la Clase 5 · Proposición, validez, simbolización y reglas (12 slides)
 ├── assets/
 │   ├── qr.svg                      # Código QR de acceso móvil al sitio
-│   └── slides/                     # Láminas lamina-01.webp a lamina-15.webp extraídas de presentacion.pdf
-├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-04)
-├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-04)
+│   └── slides/                     # Láminas lamina-01.webp a lamina-26.webp extraídas de presentacion.pdf
+├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-05)
+├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-05)
 ├── pendientes/
 │   └── clase-03-pendiente.html     # Material pendiente de Clase 3 (Cap. IV Analogía, Tetratlón IV y Ejercicios 4–7 y 9)
 └── README.md                       # Documentación técnica y pedagógica (este archivo)
@@ -263,5 +264,6 @@ Al comenzar la maquetación de una nueva clase (ej. `clase-02.html`):
   - `clase-02.html` (**33 diapositivas**): integra láminas 8 a 12 conservando las 28 diapositivas previas.
   - `clase-03.html` (**18 diapositivas**): ajustada exclusivamente al **Capítulo III (Inducción)** hasta la diapositiva 7 (*Prototipo 2: Ardila y Bunge*), manteniendo el **Tetratlón III** y los 4 ejercicios correspondientes a Inducción (encuesta muestral, proporciones con denominadores, «todos»/«la mayoría» y auditoría de titular de IA).
   - `clase-04.html` (**16 diapositivas**): **Integración de contenidos** con portada y las láminas 1 a 15 completas (`lamina-01.webp` a `lamina-15.webp`).
+  - `clase-05.html` (**12 diapositivas**): **Proposición, validez, simbolización y reglas de inferencia** con portada y las láminas 16 a 26 (`lamina-16.webp` a `lamina-26.webp`, incluyendo Modus Ponens y Modus Tollens).
 - **Material pendiente de Clase 3:** las diapositivas de Analogía (Cap. IV), las láminas 13–15, el Tetratlón IV y los ejercicios 4, 5, 6, 7 y 9 se guardaron fuera del portal en [`pendientes/clase-03-pendiente.html`](pendientes/clase-03-pendiente.html) (17 diapositivas) para su uso posterior.
-- **Portal y navegación rápida en práctica:** en `index.html` y `js/course-nav.js` se ocultaron las sesiones **05 a 09** y se marcaron como **Disponible** las sesiones **01 a 04**. En las clases 1, 2 y 3 se unificaron los encabezados de los ejercicios y se añadieron dos botones de salto directo (**`Tetratlón`** y **`Ejercicios para desarrollar el pensamiento crítico`**) en portada, taller y panel lateral.
+- **Portal y navegación rápida en práctica:** en `index.html` y `js/course-nav.js` se ocultaron las sesiones **06 a 09** y se marcaron como **Disponible** las sesiones **01 a 05**. En las clases 1, 2 y 3 se unificaron los encabezados de los ejercicios y se añadieron dos botones de salto directo (**`Tetratlón`** y **`Ejercicios para desarrollar el pensamiento crítico`**) en portada, taller y panel lateral.

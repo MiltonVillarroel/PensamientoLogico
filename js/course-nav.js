@@ -9,7 +9,8 @@
     { num: '01', file: 'clase-01.html', title: 'Argumentación y primeras herramientas', ready: true },
     { num: '02', file: 'clase-02.html', title: 'Demostración, refutación y tablas de verdad', ready: true },
     { num: '03', file: 'clase-03.html', title: 'Inducción', ready: true },
-    { num: '04', file: 'clase-04.html', title: 'Integración de contenidos', ready: true }
+    { num: '04', file: 'clase-04.html', title: 'Integración de contenidos', ready: true },
+    { num: '05', file: 'clase-05.html', title: 'Proposición, validez, simbolización y reglas de inferencia', ready: true }
   ];
 
   // Detectar archivo actual (compatible con URLs con o sin .html)
