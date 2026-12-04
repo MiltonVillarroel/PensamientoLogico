@@ -27,17 +27,18 @@ El proyecto se organiza dentro de la carpeta `sitio/`:
 
 ```
 sitio/
-├── index.html                      # Portal institucional (Sesiones 01–05 visibles y disponibles; 06–09 ocultas)
+├── index.html                      # Portal institucional (Sesiones 01–06 visibles y disponibles; 07–09 ocultas)
 ├── clase-01.html                   # Diapositivas interactivas de la Clase 1 (44 slides)
 ├── clase-02.html                   # Diapositivas interactivas de la Clase 2 (33 slides)
 ├── clase-03.html                   # Diapositivas interactivas de la Clase 3 · Inducción (18 slides)
 ├── clase-04.html                   # Diapositivas interactivas de la Clase 4 · Integración de contenidos (16 slides)
 ├── clase-05.html                   # Diapositivas interactivas de la Clase 5 · Proposición, validez, simbolización y reglas (12 slides)
+├── clase-06.html                   # Diapositivas interactivas de la Clase 6 · Analogía y Deducción Caps. IV y V (30 slides)
 ├── assets/
 │   ├── qr.svg                      # Código QR de acceso móvil al sitio
 │   └── slides/                     # Láminas lamina-01.webp a lamina-26.webp extraídas de presentacion.pdf
-├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-05)
-├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-05)
+├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-06)
+├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-06)
 ├── pendientes/
 │   └── clase-03-pendiente.html     # Material pendiente de Clase 3 (Cap. IV Analogía, Tetratlón IV y Ejercicios 4–7 y 9)
 └── README.md                       # Documentación técnica y pedagógica (este archivo)
@@ -195,21 +196,21 @@ Para garantizar que los ejercicios complementarios sean comprensibles al primer 
 
 ---
 
-## 5. Especificaciones del plan general (Clases 2 a 9)
+## 5. Especificaciones del plan general (Clases 1 a 9)
 
-A continuación se detalla la hoja de ruta temática y bibliográfica completa establecida en `Avance/Docente - Curso - Planificación.md` (el estado activo vigente de las sesiones 1 a 4 en el portal se detalla en la **Sección 8**):
+A continuación se detalla la hoja de ruta actualizada según `Avance/Docente - Curso - Planificación.md` tras el ajuste académico del 3 de diciembre de 2026 (el detalle de la actualización previa de láminas figura en la **Sección 8** y el de la Clase 6 en la **Sección 9**):
 
-| Clase | Archivo objetivo | Contenido del Texto Base (*Pensamiento Lógico-5*) | Complemento Teórico (*Copi / Weston*) | Taller y Actividad Observable |
+| Clase | Archivo objetivo | Contenido del Texto Base (*Pensamiento Lógico-5*) / Módulo | Complemento Teórico (*Copi / Weston*) | Taller y Actividad Observable |
 |:---:|---|---|---|---|
-| **01** | `clase-01.html` | Introducción y Cap. I (pp. 4–11). | Copi & Cohen caps. 1 y 8; Weston cap. I. | Prototipos, Tetratlón (4 fragmentos) y 9 ejercicios complementarios. *(Vigente)* |
-| **02** | `clase-02.html` | Cap. II. Demostración y refutación (pp. 12–15). | Copi & Cohen cap. 8 (tablas de verdad, condicionales, condiciones necesarias y suficientes); Weston caps. I y VII. | Prototipos (Nietzsche, Ferrater Mora), Tetratlón II (Jung, Russell, Bunge, Piaget) y 8 ejercicios complementarios. *(Implementada; contenido en revisión)* |
-| **03** | `clase-03.html` *(Implementada; contenido en revisión)* | Cap. III. Inducción y Cap. IV. Analogía (pp. 16–23). | Weston caps. II–III (ejemplos, representatividad, contraejemplos); Copi cap. 11 (evaluación de analogías). | Dos Tetratlones (III y IV), 9 ejercicios de generalización y analogía en psicología. |
-| **04** | `clase-04.html` | Cap. V. Deducción (pp. 24–27). | Copi & Cohen caps. 7 y 9 (Modus Ponens, Modus Tollens, silogismos disyuntivo e hipotético, reglas de inferencia). | Tetratlón V, formalización de argumentos en lenguaje proposicional y deducciones de pocos pasos con justificación de regla. |
-| **05** | `clase-05.html` | Cap. VI. Argumentaciones múltiples (pp. 28–31). | Copi & Cohen caps. 8–9 (equivalencias lógicas, De Morgan, condicional, doble negación). | Tetratlón VI, distinción entre argumentos encadenados y yuxtapuestos, conclusiones intermedias y demostraciones paso a paso. |
-| **06** | `clase-06.html` | Aplicación práctica de V y VI. | Copi & Cohen caps. 5–6 (proposiciones categóricas A, E, I, O; términos S, P, M; diagramas de Venn). | Traducción de enunciados cotidianos a forma estándar, validación geométrica con diagramas de Venn y explicación de falacias silogísticas. |
-| **07** | `clase-07.html` | Cap. VII. Errores en la argumentación (pp. 32–35). | Copi & Cohen cap. 3 (falacias); Weston cap. X (falacias clásicas de pertinencia, ambigüedad y datos). | Tetratlón VII, identificación de falacias en textos de opinión y reformulación rigurosa de argumentos débiles. |
-| **08** | `clase-08.html` | Cap. VIII. Repaso general y Pentatlón (pp. 36–38). | Weston caps. VII–IX (ensayo basado en argumentos, objeciones y contraargumentos); Copi (repaso). | Resolución guiada del Pentatlón, redacción de argumentos evaluables y defensa ante objeciones. |
-| **09** | `clase-09.html` | Recuperación selectiva I–VIII. | Batería integradora de Copi, Cohen y Weston. | Simulacro de examen integrador, resolución cronometrada y corrección colectiva justificada. |
+| **01** | `clase-01.html` | Introducción y Cap. I (pp. 4–11) + láminas 2–7. | Copi & Cohen caps. 1 y 8; Weston cap. I. | Prototipos, Tetratlón I (4 fragmentos) y 9 ejercicios complementarios. *(Vigente)* |
+| **02** | `clase-02.html` | Cap. II. Demostración y refutación (pp. 12–15) + láminas 8–12. | Copi & Cohen cap. 8 (tablas de verdad, condicionales, condiciones necesarias y suficientes); Weston caps. I y VII. | Prototipos, Tetratlón II (Jung, Russell, Bunge, Piaget) y 8 ejercicios complementarios. *(Implementada; revisión pendiente en `Avance/`)* |
+| **03** | `clase-03.html` | Cap. III. Inducción (pp. 16–19; Cap. IV diferido a Clase 6). | Weston cap. II (ejemplos, representatividad, denominadores, contraejemplos). | Tetratlón III y 4 ejercicios críticos sobre generalización inductiva. *(Implementada)* |
+| **04** | `clase-04.html` | Integración de contenidos · Láminas 1–15 de la presentación. | Síntesis de Copi & Cohen y Weston sobre argumentación, demostración e hipótesis. | Recorrido integrador completo por las láminas 1 a 15. *(Implementada)* |
+| **05** | `clase-05.html` | Módulo deductivo · Láminas 16–26 de la presentación. | Copi & Cohen caps. 1, 8 y 9; Weston cap. VI (reglas 24–25). | Proposición, premisa y conclusión, validez y solidez, simbolización, *Modus Ponens* y *Modus Tollens*. *(Implementada)* |
+| **06** | `clase-06.html` | **Cap. IV. Razonamiento por analogía y Cap. V. Deducción (pp. 20–27).** | Weston caps. III (regla 12) y VI (reglas 24–30); Copi & Cohen §§ 1.6–1.7, 7.6, 8.4, 9.1 y 11.1–11.2. | Ambos Tetratlones (IV y V), validez vs. solidez, reglas MP/MT/SH/SD/Simp./Conj./Ad., analogía lógica refutatoria y 9 ejercicios críticos contra sesgos de IA. *(Implementada; propuesta pendiente en `Avance/`)* |
+| **07** | `clase-07.html` | Cap. VI. Argumentaciones múltiples (pp. 28–31) y selección introductoria de silogismos. *(Reprogramación propuesta)* | Copi & Cohen caps. 5–6 y reglas de reemplazo del cap. 9 según ritmo del grupo. | Tetratlón VI, conclusiones intermedias, pruebas con reemplazos y silogismos categóricos básicos. |
+| **08** | `clase-08.html` | Cap. VII. Errores en la argumentación (pp. 32–35). *(Reprogramación propuesta)* | Copi & Cohen cap. 3 (falacias); Weston cap. X. | Tetratlón VII, distinción entre forma inválida, premisa falsa y evidencia insuficiente. |
+| **09** | `clase-09.html` | Cap. VIII. Repaso general y Pentatlón (pp. 36–38) + consolidación. *(Reprogramación propuesta)* | Weston caps. VII–IX; repaso de Copi & Cohen. | Resolución guiada del Pentatlón e integración previa al examen único. |
 
 ---
 
@@ -267,3 +268,13 @@ Al comenzar la maquetación de una nueva clase (ej. `clase-02.html`):
   - `clase-05.html` (**12 diapositivas**): **Proposición, validez, simbolización y reglas de inferencia** con portada y las láminas 16 a 26 (`lamina-16.webp` a `lamina-26.webp`, incluyendo Modus Ponens y Modus Tollens).
 - **Material pendiente de Clase 3:** las diapositivas de Analogía (Cap. IV), las láminas 13–15, el Tetratlón IV y los ejercicios 4, 5, 6, 7 y 9 se guardaron fuera del portal en [`pendientes/clase-03-pendiente.html`](pendientes/clase-03-pendiente.html) (17 diapositivas) para su uso posterior.
 - **Portal y navegación rápida en práctica:** en `index.html` y `js/course-nav.js` se ocultaron las sesiones **06 a 09** y se marcaron como **Disponible** las sesiones **01 a 05**. En las clases 1, 2 y 3 se unificaron los encabezados de los ejercicios y se añadieron dos botones de salto directo (**`Tetratlón`** y **`Ejercicios para desarrollar el pensamiento crítico`**) en portada, taller y panel lateral.
+
+---
+
+## 9. Publicación de la Clase 6 y ajuste académico (3 de diciembre de 2026)
+
+- **Ajuste en `Avance/`:** se actualizó `Avance/Docente - Curso - Planificación.md` (con respaldo previo en `Documentos/`), `Avance/00 - Índice.md` y se redactaron y exportaron a PDF los cuatro documentos de la **Clase 6** (*propuesta pendiente de revisión*) dedicados únicamente a los capítulos **IV (Razonamiento por analogía)** y **V (Deducción)** de *Pensamiento Lógico-5*, articulados con Inducción (Clase 3), Integración (Clase 4) y Láminas 16–26 (Clase 5).
+- **Implementación en `sitio/`:**
+  - `clase-06.html` (**30 diapositivas**), `css/clase-06.css` y `js/clase-06.js`: portada con autores y botones directos (`Tetratlón` y `Ejercicios para desarrollar el pensamiento crítico`), bloque teórico interactivo (recuperando validez vs. solidez y la duda de *Modus Ponens* con premisas falsas), **Tetratlón IV** completo (Darwin, Gardner, Jung y Bandura con ficha verificada de 1961), **Tetratlón V** completo (Piaget × 2, Jung y Skinner con orden invertido y conector `«porque»`), y **9 ejercicios críticos (36 incisos)** sincronizados con el banco canónico.
+  - `index.html` y `js/course-nav.js`: habilitan la **Sesión 06 · Disponible** junto con las sesiones 01–05, manteniendo ocultas las sesiones **07 a 09**.
+- **Auditoría y verificación:** claves distribuidas uniformemente (`9 A, 9 B, 9 C, 9 D`), longitud equilibrada (razón máxima `1.27`), cero marcadores absolutos delatores, verificación veritativa de pruebas/contramodelos y comprobación interactiva en navegador local sin errores de consola ni peticiones fallidas.
