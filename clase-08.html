@@ -1,0 +1,2003 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clase 8 — Errores en la argumentación y repaso general · Pensamiento Lógico Preuniversitario</title>
+  <meta name="description" content="Clase 8: Errores en la argumentación (Cap. VII) y Repaso general con Pentatlón VIII (Cap. VIII), Tetratlón VII, falacias (Copi Cap. 3, Weston Cap. X) y auditoría integral de IA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/clase-08.css">
+</head>
+<body>
+
+<div id="top-bar"><div id="progress-bar"></div></div>
+<div id="slide-label">01 / 27</div>
+<div id="section-label"></div>
+<button id="theme-toggle" title="Cambiar tema">🌙</button>
+
+<div id="presentation">
+  <!-- SLIDE 1 — PORTADA -->
+  <div class="slide slide-cover active" data-sec="">
+    <div style="text-align:center; max-width:920px;">
+      <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:.18em;
+                  text-transform:uppercase; color:var(--text-muted); margin-bottom:10px;">
+        Pensamiento Lógico · Carrera de Psicología · UMSA
+      </div>
+      <div style="font-family:var(--font-sans); font-size:0.88rem; color:var(--text-secondary); margin-bottom:20px;">
+        Autores: <strong>Lic. Milton Alejandro Villarroel Garvizu</strong> y <strong>M. Sc. Claudio Vargas Ticona</strong>
+      </div>
+      <div class="cover-title">Clase 8</div>
+      <div class="cover-sub">Errores en la argumentación y repaso general<br><span style="font-size:0.72em; opacity:0.85;">Capítulos VII y VIII · pp. 32–38</span></div>
+      <div style="width:74px; height:3px; background:var(--grad-accent); border-radius:2px; margin:24px auto;"></div>
+      <div class="cover-meta">
+        <span class="badge b-pink">📚 Caps. VII y VIII · Libro base</span>
+        <span class="badge b-amber">⏱ 180 minutos</span>
+        <span class="badge b-blue">🎓 Nivel Preuniversitario</span>
+      </div>
+      <div style="margin-top:32px; font-size:.95rem; color:var(--text-muted); line-height:1.7;">
+        Fuentes: <em>Pensamiento Lógico-5</em> (pp. 32–38) · Copi &amp; Cohen (2007, Cap. 3) · Weston (2006, Caps. VII–X y Apéndice)
+      </div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 — PROPÓSITO -->
+  <div class="slide" data-sec="">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Propósito de la clase</div>
+    <div class="slide-title">¿Qué vas a consolidar al cierre del texto base?</div>
+    <div class="slide-subtitle">Cerramos los capítulos VII y VIII de <em>Pensamiento Lógico-5</em> preparando la síntesis integral hacia el examen único:</div>
+    <ul class="nlist mx-auto" style="max-width:880px;">
+      <li>
+        <span class="n">01</span>
+        <span>Distinguir <strong>falacia</strong>, <strong>sofisma</strong> y <strong>paralogismo</strong>, y separar las infracciones de <em>forma</em> de los engaños de <span class="hi-k">contenido y retórica</span> (Cap. VII, p. 32).</span>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <span>Reconocer las principales falacias de <strong>atinencia</strong> (<em>ad hominem, ad populum, ad baculum, ad misericordiam, ad ignorantiam, causa falsa, petición de principio, pregunta compleja, falso dilema</em>) y de <strong>ambigüedad</strong> (<em>equívoco, composición, división, definición persuasiva</em>).</span>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <span>Integrar los tres pilares del <strong>repaso general</strong> (Cap. VIII, p. 36), diferenciar <strong>demostrar</strong> de <strong>refutar</strong> y resolver íntegramente el <strong>Tetratlón VII</strong> y el <strong>Pentatlón VIII</strong>.</span>
+      </li>
+      <li>
+        <span class="n">04</span>
+        <span>Auditar textos mixtos y respuestas de <strong>IA</strong> que encubren falsa dicotomía, hombre de paja y definición emotiva bajo tono sereno.</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SLIDE 3 — RECUPERACIÓN -->
+  <div class="slide slide-scroll" data-sec="Bloque 1 · Recuperación (0–12 min)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Activación · 0–12 min · Síntesis del curso</div>
+    <div class="slide-title">Tres malentendidos habituales sobre las falacias</div>
+    <div class="slide-subtitle">Haz clic en cada tarjeta para depurar criterios antes de explorar el Capítulo VII</div>
+    <div class="click-cards">
+      <div class="cc" id="cc8-r1" onclick="toggleCC('cc8-r1')">
+        <div class="cc-q">1. ¿Toda afirmación falsa o error aritmético es una falacia?</div>
+        <div class="cc-a">
+          <span class="badge b-pink">No · Error material ≠ Falacia</span>
+          <div style="margin-top:8px;">
+            Sumar mal una calificación (74 en lugar de 78) es un fallo fáctico aislado. Hay <strong>falacia</strong> cuando se pretende derivar errada o tramposamente una conclusión desde premisas sin relación lógica suficiente.
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+      <div class="cc" id="cc8-r2" onclick="toggleCC('cc8-r2')">
+        <div class="cc-q">2. ¿Una tesis verdadera puede defenderse mediante una falacia?</div>
+        <div class="cc-a">
+          <span class="badge b-green">Sí · Mal respaldo para algo quizá cierto</span>
+          <div style="margin-top:8px;">
+            La falacia invalida el <strong>paso justificatorio</strong>, no garantiza que la tesis opuesta sea cierta. Incluso una conclusión verdadera queda mal defendida si solo invoca amenazas o rumores.
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+      <div class="cc" id="cc8-r3" onclick="toggleCC('cc8-r3')">
+        <div class="cc-q">3. Si alguien renuncia a la lógica (epílogo de James, p. 38), ¿sigue usando tesis y razones?</div>
+        <div class="cc-a">
+          <span class="badge b-blue">Sí · Discurso argumentativo inevitable</span>
+          <div style="margin-top:8px;">
+            Como señala el Cap. VIII (pp. 36–38), debatir el alcance de cualquier ciencia exige aún identificar qué tesis se propone y qué argumentos la respaldan o atacan.
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 — CAP. VII DEFINICIÓN, HUME Y PROTOTIPOS DE JUNG -->
+  <div class="slide slide-scroll" data-sec="Bloque 2 · Falacias (Cap. VII)">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Cap. VII · 12–28 min · Libro pp. 32–33</div>
+    <div class="slide-title">Falacia, sofisma, paralogismo y prototipos de Jung</div>
+    <div class="slide-subtitle">Persuasión retórica no equivale a validez lógica; los engaños de contenido manipulan tema y lenguaje</div>
+    <div class="two-cols mt1" style="max-width:1100px; align-items:start;">
+      <div class="one-col">
+        <div class="card" style="border-top:4px solid var(--pink);">
+          <div class="card-label" style="color:var(--pink);">Vocabulario técnico (p. 32)</div>
+          <div class="card-body" style="font-size:0.95rem;">
+            • <strong>Falacia</strong> (<em>fallacia</em>): engaño argumentativo; ausencia de relación lógica entre premisas y conclusión.<br>
+            • <strong>Sofisma</strong> (<em>sophisma</em>): razonamiento engañoso / persuasión mañosa (sofística s. IV a. n. e.).<br>
+            • <strong>Paralogismo</strong> (<em>pará logismós</em>): error contra la razón.<br>
+            • <strong>Forma vs. Contenido:</strong> violar reglas válidas frente a manipular tema, emociones o sentido de palabras.
+          </div>
+        </div>
+        <div class="bq" style="border-left-color:var(--amber); font-size:0.9rem;">
+          «En general hay un grado de duda, de cautela y modestia que, en toda clase de investigaciones, debe acompañar siempre al razonador cabal.» — <em>David Hume</em> (libro base, p. 32).
+        </div>
+      </div>
+      <div class="one-col">
+        <div class="card" style="border-top:4px solid var(--accent);">
+          <div class="card-label">Prototipo VII.1 · Generalización precipitada (Jung, p. 33)</div>
+          <div class="card-body" style="font-size:0.93rem;">
+            De observar religiosidad en algunos pacientes neuróticos concluye universalmente que el alma humana es «religiosa por naturaleza». Unos cuantos casos no prueban necesidad universal.
+          </div>
+        </div>
+        <div class="card" style="border-top:4px solid var(--purple);">
+          <div class="card-label" style="color:var(--purple);">Prototipo VII.2 · Premisa de falsa universalidad (Jung, p. 33)</div>
+          <div class="card-body" style="font-size:0.93rem;">
+            Parte de afirmar como hecho universal que la idea de un ser divino omnipotente está en todas partes para concluir que la sabiduría consiste en reconocerla.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 5 — FALACIAS DE ATINENCIA -->
+  <div class="slide slide-scroll" data-sec="Bloque 2 · Atinencia (Copi § 3.2, Weston X)">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Catálogo · 28–42 min · Copi PDF pp. 125–148 · Weston pp. 123–134</div>
+    <div class="slide-title">Principales falacias de atinencia y descuidos frecuentes</div>
+    <div class="slide-subtitle">Las premisas no aportan pertinencia lógica para probar la conclusión (explicar el fallo, no solo memorizar latín)</div>
+    <table class="tbl mt1 mx-auto" style="max-width:1120px; font-size:0.86rem;">
+      <thead>
+        <tr><th>Falacia</th><th>Mecanismo central</th><th>Qué pregunta la desmonta</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Ad hominem</strong> (abusivo / circunstancial)</td><td>Ataca el carácter o interés del hablante en vez de sus razones.</td><td>¿Se refutaron los datos o se desacreditó a quien habla?</td></tr>
+        <tr><td><strong>Ad populum / Ad baculum</strong></td><td>Sustituye pruebas con «todos lo dicen» o con amenaza de castigo.</td><td>¿El rumor popular o la coacción demuestran la tesis?</td></tr>
+        <tr><td><strong>Ad misericordiam / Ad ignorantiam</strong></td><td>Invoca lástima o toma la falta de refutación como prueba positiva.</td><td>¿Compasión o ausencia de refutación equivalen a evidencia?</td></tr>
+        <tr><td><strong>Causa falsa (<em>post hoc</em>)</strong></td><td>Infere causalidad únicamente por sucesión temporal («antes → causa»).</td><td>¿Se controlaron otras variables o explicaciones alternativas?</td></tr>
+        <tr><td><strong>Petición de principio / Pregunta compleja</strong></td><td>Asume en las premisas (o dentro de una pregunta) lo mismo que debe probarse.</td><td>¿Hay respaldo independiente o presuposición encubierta?</td></tr>
+        <tr><td><strong>Falso dilema / Hombre de paja</strong></td><td>Reduce a dos extremos rígidos u omite alternativas; caricaturiza al rival.</td><td>¿Existen salidas intermedias y se describió fielmente al oponente?</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SLIDE 6 — AMBIGÜEDAD Y DEFINICIÓN PERSUASIVA -->
+  <div class="slide slide-scroll" data-sec="Bloque 3 · Ambigüedad y Definición">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Lenguaje · 42–56 min · Copi § 3.3 · Weston Apéndice</div>
+    <div class="slide-title">Ambigüedad y definiciones persuasivas</div>
+    <div class="slide-subtitle">Cuando una misma palabra cambia de sentido a mitad del razonamiento o define con carga emotiva encubierta</div>
+    <div class="two-cols mt1" style="max-width:1100px; align-items:start;">
+      <div class="card" style="border-top:4px solid var(--purple);">
+        <div class="card-label" style="color:var(--purple);">Falacias de ambigüedad (Copi § 3.3)</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          • <strong>Equívoco:</strong> deslizar dos sentidos de una palabra («<em>normal</em>» ético ↔ «<em>normal</em>» estadístico).<br>
+          • <strong>Composición:</strong> atribuir al todo un rasgo de las partes (capítulos breves → manual breve).<br>
+          • <strong>División:</strong> atribuir a cada miembro un rasgo del conjunto (promoción campeona → Carla campeona individual).<br>
+          • <strong>Anfibología y Énfasis:</strong> ambigüedad sintáctica o destaque engañoso de palabras.
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--green);">
+        <div class="card-label" style="color:var(--green);">Definición persuasiva vs. Regla D.1 (Weston)</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          • <strong>Definición persuasiva:</strong> aparenta neutralidad pero introduce carga emotiva («<em>evaluación crítica</em> es manía escéptica de desconfiar por capricho»).<br>
+          • <strong>Corrección (Weston D.1, pp. 136–138):</strong> definir con términos neutrales o <strong>criterios operacionales</strong> («verificar premisas, evidencias y alternativas antes de aceptar una tesis»).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 7 — CAP. VIII REPASO GENERAL Y SESGOS DE IA -->
+  <div class="slide slide-scroll" data-sec="Bloque 4 · Repaso y Sesgos IA (Cap. VIII)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Cap. VIII · 56–78 min · Libro pp. 36–38 · Weston Caps. VII–IX</div>
+    <div class="slide-title">Tres pilares del repaso, ensayo breve y control de IA</div>
+    <div class="slide-subtitle">Demostrar (defender con razones a favor) frente a refutar (rechazar con razones en contra) sin afirmar más de lo probado</div>
+    <div class="grid g3 mt1" style="max-width:1120px;">
+      <div class="card" style="border-top:4px solid var(--accent);">
+        <div class="card-label">1. Los tres pilares (§ 8.1)</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          1) Relación tesis/conclusión respaldada por premisas.<br>
+          2) Separar argumentos de <strong>probabilidad</strong> de los de <strong>necesidad</strong>.<br>
+          3) Distinguir argumento <strong>correcto</strong>, <strong>error de buena fe</strong> y <strong>engaño malicioso</strong>.
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--green);">
+        <div class="card-label" style="color:var(--green);">2. Orden y ensayo (Weston VII–IX)</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          • Reconocer ordenaciones <em>conclusión / premisas / conclusión</em> (Russell, p. 38) o doble ciclo.<br>
+          • Explorar alternativas, responder objeciones serias y no concluir más de lo respaldado.
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--pink);">
+        <div class="card-label" style="color:var(--pink);">3. Auditoría integral de IA</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          Vigilar chats que envuelven <strong>falso dilema</strong>, <strong>hombre de paja</strong> y <strong>definición persuasiva</strong> dentro de un párrafo sereno y aparentemente neutral.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 8 — DESCANSO -->
+  <div class="slide slide-break" data-sec="">
+    <div style="font-size:3rem; margin-bottom:16px;">☕</div>
+    <div class="cover-title" style="font-size:clamp(2.2rem,5vw,3.4rem);">Descanso · 10 minutos</div>
+    <p style="font-size:1.15rem; color:var(--text-secondary); margin-top:12px; max-width:600px;">
+      Al volver trabajaremos los <strong>92 minutos de práctica integradora</strong>: Tetratlón VII (Falacias), Pentatlón VIII (Repaso) y los 8 ejercicios críticos de cierre.
+    </p>
+    <div class="badge b-amber mt2">Cronómetro sugerido: 78–88 min</div>
+  </div>
+
+  <!-- SLIDE 9 — TALLER OVERVIEW -->
+  <div class="slide slide-scroll" data-sec="Taller · 88–180 min">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Taller · 88–180 min</div>
+    <div class="slide-title">Taller de cierre del libro base</div>
+    <div class="slide-subtitle">Tetratlón VII (pp. 33–35), Pentatlón VIII (pp. 37–38) y 8 ejercicios integradores (32 incisos)</div>
+    <div class="workshop-jump-bar">
+      <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+      <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+    </div>
+    <div class="taller-grid mt2 mx-auto">
+      <div class="tc-card" style="border-top:4px solid var(--pink); cursor:pointer;" onclick="goToSection('sec-tetratlon')">
+        <div class="tc-time">88–110 min · Clic para ir</div>
+        <div class="tc-title">Tetratlón VII — Errores (pp. 33–35)</div>
+        <div class="tc-body">Música clásica a fetos, Apocalipsis, Kant/Ferrater Mora y Jung sobre Freud (con aclaración editorial de erratas impresas).</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--accent); cursor:pointer;" onclick="goToSection('sec-pentatlon')">
+        <div class="tc-time">110–138 min · Clic para ir</div>
+        <div class="tc-title">Pentatlón VIII — Repaso (pp. 37–38)</div>
+        <div class="tc-body">Fromm, Ardila &amp; Bunge, Bunge, Russell y Jung (cotejo p. 38 vs. p. 30).</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--purple); cursor:pointer;" onclick="goToSection('sec-critico')">
+        <div class="tc-time">138–164 min · Ejercicios 1–7</div>
+        <div class="tc-title">Atinencia, ambigüedad e integración</div>
+        <div class="tc-body">Catálogo completo de falacias, definiciones operacionales y diagnóstico cruzado de inducción, analogía, deducción y falacia.</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--green); cursor:pointer;" onclick="goToSection('sec-critico')">
+        <div class="tc-time">164–175 min · Ejercicio 8</div>
+        <div class="tc-title">Auditoría retórica frente a IA</div>
+        <div class="tc-body">Desarmar falso dilema, hombre de paja y definición persuasiva ocultos bajo tono formal.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VII.1 — Diálogo música clásica a los fetos -->
+  <div id="sec-tetratlon" class="slide slide-scroll" data-sec="Tetratlón VII · 1/4 (Falacias)">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Tetratlón VII · Ejercicio 1 · pp. 33–34</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Diálogo sobre música clásica a los fetos</div>
+    <div class="slide-subtitle">Charla cotidiana analizada en <em>Pensamiento Lógico-5</em> (pp. 33–34)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>DIÁLOGO DEL LIBRO BASE</span><span style="color:var(--pink);">pp. 33–34</span></div>
+        <div class="ex-case-body" style="font-size:1.0rem; line-height:1.72;">
+          <p>— <span class="t-conclusion" data-tetra="t7_1">Hacer escuchar música clásica a los fetos estimula su inteligencia.</span></p>
+          <p>— ¿Qué pruebas tienes de ello?</p>
+          <p>— <span class="t-indicator" data-tetra="t7_1"><span class="t-premise" data-tetra="t7_1">Todos saben eso, todos dicen lo mismo.</span></span></p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t7_1')"><span>🎨</span> <span id="t7_1-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t7_1-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Tesis defendida</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Supuesta prueba inatinente</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Clave (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>OPCIONES DEL LIBRO Y ANÁLISIS</span><span>Ad populum</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--pink);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Opciones impresas (p. 34)</strong>
+            <div>a) Apoyándose en unos cuantos casos estudiados <em>(errata duplicada)</em></div>
+            <div>b) Apoyándose en unos cuantos casos estudiados <em>(duplicada en libro)</em></div>
+            <div>c) Apoyándose en el cariño que debe tenerse a los hijos</div>
+            <div><span class="t-choice-win" id="t7_1-g">d) Apoyándose simplemente en las opiniones de la mayoría ✓</span></div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.85rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Explicación lógica (Copi § 3.2 · Weston p. 128)</strong>
+            <span><strong>Falacia <em>ad populum</em>:</strong> invoca el rumor o parecer mayoritario («todos dicen lo mismo») como sustituto de estudios controlados.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VII.2 — Apocalipsis 22:18-19 -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VII · 2/4 (Falacias)">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Tetratlón VII · Ejercicio 2 · p. 34</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Apocalipsis 22: 18–19</div>
+    <div class="slide-subtitle">La Biblia · Cierre conminatorio analizado en <em>Pensamiento Lógico-5</em> (p. 34)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--pink);">p. 34 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.99rem; line-height:1.72;">
+          «Yo testifico a cada uno que oye las palabras de la profecía de este libro: <span class="t-indicator" data-tetra="t7_2">si alguno pusiere adición a ella, pondrá Dios, sobre él, las plagas que están escritas en este libro</span>: y <span class="t-premise" data-tetra="t7_2">si alguno quitare de las palabras de la profecía, quitará Dios su parte del libro de la vida, y de la ciudad santa, y de las cosas que están escritas en este libro</span>.»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t7_2')"><span>🎨</span> <span id="t7_2-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t7_2-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Amenaza 1</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Sanción coactiva 2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Clave (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>OPCIONES DEL LIBRO Y ANÁLISIS</span><span>Ad baculum</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--pink);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">¿En qué consiste la falacia?</strong>
+            <div>a) Atacar la moralidad de sus adversarios</div>
+            <div><span class="t-choice-win" id="t7_2-g">b) Amenazar con usar la fuerza para convencer de su tesis ✓</span></div>
+            <div>c) Repetir en los argumentos lo dicho en la tesis</div>
+            <div>d) Saltar desde unos cuantos casos a conclusión universal</div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.85rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Explicación lógica (Copi § 3.2)</strong>
+            <span><strong>Falacia <em>ad baculum</em> (apelación a la fuerza):</strong> anuncia castigos y plagas para disuadir cambios, en vez de justificar con razones la verdad o corrección del texto.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VII.3 — Kant / Ferrater Mora -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VII · 3/4 (Falacias)">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón VII · Ejercicio 3 · p. 34</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Kant: paralogismo de la psicología racional</div>
+    <div class="slide-subtitle">José Ferrater Mora · <em>Diccionario de filosofía</em> (1965, p. 369)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--purple);">p. 34 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.98rem; line-height:1.7;">
+          «En la segunda edición de la <em>Crítica de la razón pura</em>, Kant indica que el entero modo de proceder de la psicología racional se halla dominado por un paralogismo. Éste puede hacerse explícito mediante el silogismo siguiente: (a) <span class="t-premise" data-tetra="t7_3">Lo que no puede pensarse de otro modo que, como <span class="t-indicator" data-tetra="t7_3">sujeto</span>, no existe de otro modo que como <span class="t-indicator" data-tetra="t7_3">sujeto</span> y es, por tanto, substancia</span>; (b) <span class="t-premise" data-tetra="t7_3">Un ser pensante, considerado meramente como tal, no puede ser pensado de otro modo que como <span class="t-indicator" data-tetra="t7_3">sujeto</span></span>; (c) <span class="t-conclusion" data-tetra="t7_3">Por tanto, existe solamente como sujeto, es decir, como substancia.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t7_3')"><span>🎨</span> <span id="t7_3-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t7_3-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (a, b)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (c)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Término «sujeto» (equívoco)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>DOBLE PLANO DE CORRECCIÓN</span><span>Circularidad + Equívoco</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Respuesta en el libro base (p. 34)</strong>
+            <div>a) Atacar la moralidad de adversarios · b) Amenazar con la fuerza</div>
+            <div><span class="t-choice-win" id="t7_3-g">c) Repetir meramente en la conclusión lo ya dicho en las premisas ✓</span></div>
+            <div>d) Apoyarse en la autoridad de una gran personalidad</div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.85rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Matiz crítico imprescindible</strong>
+            <span><strong>Circularidad:</strong> (a) ya presupone «y es, por tanto, substancia». <strong>Equívoco kantiano (Copi § 3.3):</strong> además cambia el sentido de «sujeto» entre <em>substancia real</em> en (a) y mero <em>sujeto lógico del pensar</em> en (b).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VII.4 — Jung sobre Freud -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VII · 4/4 (Falacias)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón VII · Ejercicio 4 · pp. 34–35</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Jung: reducción freudiana de los sueños</div>
+    <div class="slide-subtitle">Carl Gustav Jung · <em>Energía psíquica y esencia del sueño</em> (1954, pp. 159–160)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--amber);">pp. 34–35</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.93rem; line-height:1.62;">
+          «<span class="t-conclusion" data-tetra="t7_4">La concepción de los sueños como satisfacciones de deseos infantiles o como arrangements de orientación finalista al servicio de una intención infantil de dominio, es demasiado estrecha para dar cuenta de la esencia del sueño.</span> <span class="t-premise" data-tetra="t7_4">El sueño, como todo elemento de la conexión psíquica, es una resultante de la totalidad de la psique... La vida humana en sí no se limita a tal o cual instinto fundamental, sino se construye sobre una multitud de instintos, apetencias, necesidades y condicionamientos tanto físicos como psíquicos; el sueño tampoco puede explicarse por tal o cual elemento, por seductora que parezca —en su simplicidad— tal explicación. Podemos estar seguros de que ésa es errónea, pues ninguna teoría simplista de los instintos podría jamás abarcar la amplitud del alma humana</span>...»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t7_4')"><span>🎨</span> <span id="t7_4-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t7_4-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Tesis de Jung</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Crítica a la simplificación</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Clave (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>OPCIONES DEL LIBRO Y ANÁLISIS</span><span>Reduccionismo causal</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">La falacia denunciada por Jung consiste en que:</strong>
+            <div>a) Complejiza innecesariamente · b) Evade investigar</div>
+            <div><span class="t-choice-win" id="t7_4-g">c) Freud simplifica innecesariamente los sueños poniendo un instinto ✓</span></div>
+            <div>[sin letra d) impresa]: Se apoya en la sabiduría de épocas primitivas</div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.85rem; border-radius:6px; border-left:3px solid var(--amber);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Explicación lógica (Weston R. 20–23 / Cap. X)</strong>
+            <span><strong>Simplificación excesiva / causa única:</strong> reducir una realidad multicausal (múltiples instintos y factores físicos/psíquicos) a un solo impulso unilateral.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENTATLÓN VIII.1 — Fromm -->
+  <div id="sec-pentatlon" class="slide slide-scroll" data-sec="Pentatlón VIII · 1/5 (Repaso)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Pentatlón VIII · Ejercicio 1 · p. 37</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Fromm: civilización, frustración y neurosis</div>
+    <div class="slide-subtitle">Erich Fromm · <em>Psicoanálisis de la sociedad contemporánea</em> (1964, p. 69)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 37 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.68;">
+          «<span class="t-premise" data-tetra="p8_1">Para Freud, la vida social y la civilización están en oposición esencial con las necesidades de la naturaleza humana tal como él la ve, y el hombre se halla ante la trágica alternativa entre la felicidad basada en la satisfacción ilimitada de sus instintos, y la seguridad y las realizaciones culturales basadas en la frustración de los instintos</span> y, <span class="t-indicator" data-tetra="p8_1">por lo tanto</span>, <span class="t-conclusion" data-tetra="p8_1">conducente a la neurosis y a todas las otras formas de enfermedad mental.</span> <span class="t-premise" data-tetra="p8_1">La civilización, para Freud, es el producto de la frustración de los instintos</span> y, <span class="t-indicator" data-tetra="p8_1">por lo tanto</span>, <span class="t-conclusion" data-tetra="p8_1">la causa de las enfermedades mentales.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('p8_1')"><span>🎨</span> <span id="p8_1-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="p8_1-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusiones (Rojo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conector (Amarillo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Selección (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL PENTATLÓN</span><span>Doble cierre P → C</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.64rem 0.85rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–c) Premisas, conclusión y conector «por lo tanto»</strong>
+            <span><strong>Tipo de conector:</strong> <span class="t-choice-win" data-tetra="p8_1">Conector que antecede a la conclusión ✓</span> (aparece dos veces).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.64rem 0.85rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Tipo de ordenación (aclaración docente transparente)</strong>
+            <span>En las 4 opciones fijas: <span class="t-choice-win" id="p8_1-g">premisas / conclusión / otra vez las premisas ✓</span> — explicando en aula que el párrafo completo ejecuta un ciclo doble: <em>P1 → C1 + P2 resumida → C2 final</em>.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENTATLÓN VIII.2 — Ardila y Bunge -->
+  <div class="slide slide-scroll" data-sec="Pentatlón VIII · 2/5 (Repaso)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Pentatlón VIII · Ejercicio 2 · p. 37</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Ardila y Bunge: irrefutabilidad de la represión</div>
+    <div class="slide-subtitle">Rubén Ardila &amp; Mario Bunge · <em>Filosofía de la psicología</em> (2002, p. 122)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 37 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.7;">
+          «Freud declaró que su teoría de la represión es irrefutable, y consideró esta característica como un mérito. <span class="t-conclusion" data-tetra="p8_2">En cierto sentido, tenía razón</span>, <span class="t-indicator" data-tetra="p8_2">dado que</span>, <span class="t-premise" data-tetra="p8_2">si un sujeto no manifiesta el complejo X, se declara que X ha sido reprimido antes que reconocer su inexistencia. Análogamente, si el contenido manifiesto de los sueños del paciente no es sexual, <span class="t-indicator" data-tetra="p8_2">por consiguiente</span>, se declara que sí lo es el contenido simbólico latente. Lo mismo sucede con la agresión: no es manifiesta, es latente <span class="t-indicator" data-tetra="p8_2">en consecuencia.</span></span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('p8_2')"><span>🎨</span> <span id="p8_2-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="p8_2-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión macro</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Respaldo (3 casos)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL PENTATLÓN</span><span>Macro + 3 ejemplos internos</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.65rem; font-size:0.9rem;">
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–c) Enlace principal y micro-conectores</strong>
+            <span>Conector macro «dado que»: <span class="t-choice-win" data-tetra="p8_2">Conector que antecede a las premisas ✓</span>. Dentro de los ejemplos 2 y 3 aparecen «por consiguiente» y «en consecuencia» ante micro-conclusiones.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Ordenación principal</strong>
+            <span><span class="t-choice-win" id="p8_2-g">Conclusión / premisas ✓</span> («tenía razón [en su irrefutabilidad], dado que...»).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.62rem 0.85rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">e) ¿Cuántos razonamientos existen?</strong>
+            <span><strong>3 inferencias paralelas ilustrativas</strong> (complejo X, sueño, agresión) subordinadas a <strong>1 argumento marco</strong> (= 4 si se suma el argumento global aparte).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENTATLÓN VIII.3 — Bunge -->
+  <div class="slide slide-scroll" data-sec="Pentatlón VIII · 3/5 (Repaso)">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Pentatlón VIII · Ejercicio 3 · pp. 37–38</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Bunge: positivismo y conductismo (encadenado)</div>
+    <div class="slide-subtitle">Mario Bunge · <em>Ser, saber, hacer</em> (2002, p. 96)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--purple);">pp. 37–38</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.68;">
+          «<span class="t-premise" data-tetra="p8_3">El positivismo es fenomenista, es decir, se circunscribe a la descripción del comportamiento aparente.</span> <span class="t-indicator" data-tetra="p8_3">Por consiguiente</span>, <span class="t-intermediate" data-tetra="p8_3">el conductismo [derivado de él] a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa.</span> <span class="t-indicator" data-tetra="p8_3">Por estos cuatro motivos</span>, <span class="t-conclusion" data-tetra="p8_3">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('p8_3')"><span>🎨</span> <span id="p8_3-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="p8_3-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisa 1</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(109,40,217,0.75); border-radius:2px;"></span> Conclusión puente (a–d)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión final</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>TIPO DE RAZONAMIENTO COMPLEJO</span><span>Cap. VI + VIII</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.92rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">¿A qué tipo pertenece el fragmento?</strong>
+            <div style="margin-top:0.35rem;"><span class="t-choice-win" id="p8_3-g">a) complejo encadenado ✓</span> &nbsp;·&nbsp; b) complejo no encadenado</div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Verificación de la cadena</strong>
+            <span>Los cuatro rasgos <em>a–d</em> son inferidos desde el fenomenismo positivista («Por consiguiente») y pasan a ser las cuatro premisas («Por estos cuatro motivos») de la conclusión final.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENTATLÓN VIII.4 — Bertrand Russell -->
+  <div class="slide slide-scroll" data-sec="Pentatlón VIII · 4/5 (Repaso)">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Pentatlón VIII · Ejercicio 4 · p. 38</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Russell: admiración, trabajo y narcisismo</div>
+    <div class="slide-subtitle">Bertrand Russell · <em>La conquista de la felicidad</em> (p. 16)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--green);">p. 38 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:1.0rem; line-height:1.72;">
+          «<span class="t-conclusion" data-tetra="p8_4">El hombre cuyo único interés en el mundo es que el mundo le admire tiene pocas posibilidades de alcanzar su objetivo.</span> <span class="t-indicator" data-tetra="p8_4">Puesto que</span> <span class="t-premise" data-tetra="p8_4">todo éxito verdadero en el trabajo depende del interés auténtico por el material relacionado con el trabajo. La tragedia de muchos políticos de éxito es que el narcisismo va sustituyendo poco a poco al interés por la comunidad y las medidas que defendía.</span> <span class="t-indicator" data-tetra="p8_4">Así</span>, <span class="t-conclusion" data-tetra="p8_4">el hombre que sólo está interesado en sí mismo no es admirable, y no se siente admirado.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('p8_4')"><span>🎨</span> <span id="p8_4-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="p8_4-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (inicio y cierre)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (al centro)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ORDENACIÓN DEL PASAJE</span><span>Cuatro opciones</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">¿Qué ordenación emplea el fragmento?</strong>
+            <div style="margin-top:0.35rem; line-height:1.65;">
+              • premisas / conclusión<br>
+              • conclusión / premisas<br>
+              • premisas / conclusión / otra vez las premisas<br>
+              <span class="t-choice-win" id="p8_4-g">• Conclusión / premisas / otra vez la conclusión ✓</span>
+            </div>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">¿Es simple o compuesto?</strong>
+            <span><strong>Razonamiento simple con tesis reiterada:</strong> abre con su conclusión sobre quien busca admiración, aporta premisas tras «Puesto que» y reafirma la misma tesis al final con «Así».</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENTATLÓN VIII.5 — Jung cierre -->
+  <div class="slide slide-scroll" data-sec="Pentatlón VIII · 5/5 (Repaso)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Pentatlón VIII · Ejercicio 5 · p. 38</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Jung: premisas en un compuesto yuxtapuesto</div>
+    <div class="slide-subtitle">C. G. Jung · <em>Recuerdos, sueños, pensamientos</em> (p. 325 · cotejo con p. 30)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO Y COTEJO EDITORIAL</span><span style="color:var(--amber);">p. 38 vs. p. 30</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.7;">
+          «<span class="t-premise" data-tetra="p8_5">El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza</span> y, <span class="t-indicator" data-tetra="p8_5">por consiguiente</span>, quiere alcanzar en la meditación el estado de indiferencia y de vacío. Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni recuerdos, …los hombres, ni de mí, ni de la naturaleza <em>[en p. 30: «No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza»]</em>, <span class="t-indicator" data-tetra="p8_5">ya que</span> <span class="t-premise" data-tetra="p8_5">todo ello constituye para mí prodigios indescriptibles.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('p8_5')"><span>🎨</span> <span id="p8_5-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="p8_5-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas R1 y R2 (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>CONSIGNA DEL PENTATLÓN</span><span>Premisas de ambos pasos</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Premisas del primer razonamiento (celeste)</strong>
+            <span>«El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza».</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Premisa del segundo razonamiento (celeste)</strong>
+            <span>«todo ello constituye para mí prodigios indescriptibles» (introducida después de «ya que», con orden conclusión → premisa).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--amber);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">Cuidado editorial</strong>
+            <span>En p. 38 se truncó «ni recuerdos, …los hombres»; al leer en aula, completar con la versión íntegra de p. 30 (Tetratlón VI, ej. 2).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 1 — Falacia, sofisma, paralogismo y retórica frente a validez -->
+  <div id="sec-critico" class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 1/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 1/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Falacia, sofisma, paralogismo y retórica frente a validez</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 1 · Falacia, sofisma, paralogismo y Hume (Cap. VII) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 1</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Revisa el sentido técnico de <em>falacia</em>, <em>sofisma</em> y <em>paralogismo</em> presentado en el capítulo VII del libro base (pp. 32–33) y Copi (§ 3.1) frente a dos breves intervenciones <strong>inventadas</strong> en un debate académico:</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Intervención I:</strong> «La nueva técnica de lectura guiada logra entusiasmar al público en cada presentación con metáforas brillantes y gran tono oratorio; luego sus hipótesis causales sobre la memoria quedaron lógicamente demostradas.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Intervención II:</strong> «El psicólogo evaluador cometió un error aritmético al sumar el puntaje total de una prueba diagnóstica real y escribió 74 en lugar de 78 en la hoja de registro.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Distingue si existe un salto defectuoso entre premisas y conclusión, si el pasaje confunde persuasión retórica con respaldo lógico o si solo se trata de un dato equivocado sin estructura inferencial engañosa.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e1-a" onclick="switchExTab(1, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e1-b" onclick="switchExTab(1, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e1-c" onclick="switchExTab(1, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e1-d" onclick="switchExTab(1, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e1-a">
+            <div class="ex-q-statement">Según el capítulo VII, ¿por qué resulta defectuosa la Intervención I?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque ninguna técnica de lectura puede emplear metáforas expositivas ni presentar ejemplos en público.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque un argumento sobre memoria exige citar definiciones latinas antes de formular conclusiones claras.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque confunde la persuasión retórica del habla con una relación lógica válida entre premisas y tesis.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque la palabra «sofisma» designa cualquier error numérico cometido al transcribir resultados en aula.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-a" onclick="toggleExSol(1, 'a')">
+              <span>💡</span> <span id="btn-lbl-e1-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Como destaca el capítulo VII (<em>Pensamiento Lógico-5</em>, p. 32), el entusiasmo o brillo oratorio (<em>sofística / retórica persuasiva</em>) no equivale a corrección lógica ni sustituye las pruebas causales sobre la memoria. A, B y D inventan prohibiciones o confusiones ausentes del texto.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-b">
+            <div class="ex-q-statement">En sentido lógico técnico (libro base, p. 32), ¿cómo se evalúa la Intervención II?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-b-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Constituye un error aritmético en un dato aislado, más que una falacia inferencial previa o engaño.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Representa una falacia formal clásica porque infringe directamente la regla de <em>Modus Tollens</em> deductivo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Es un paralogismo grave de ambigüedad que convierte una propiedad del todo en un rasgo de las partes.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Demuestra que todo error involuntario al corregir exámenes proviene de un engaño retórico malicioso.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-b" onclick="toggleExSol(1, 'b')">
+              <span>💡</span> <span id="btn-lbl-e1-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Sumar <span class="logic-inline">74</span> en vez de <span class="logic-inline">78</span> en una ficha aislada es un error fáctico/aritmético de registro, no una <strong>falacia argumentativa</strong>, pues la falacia reside en un enlace errado o tramposo entre premisas y conclusión (p. 32; Copi &amp; Cohen, § 3.1).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-c">
+            <div class="ex-q-statement">¿Qué diferencia señala el libro base (p. 32) entre falacias de forma y falacias de contenido?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Las de forma emplean oraciones muy largas; las de contenido utilizan preguntas breves en lengua extranjera.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Las de forma ocurren en debates orales; las de contenido aparecen en manuales impresos de estadística.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Las de forma aparecen en ciencias naturales; las de contenido se limitan a textos filosóficos antiguos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Las de forma violan reglas válidas de inferencia; las de contenido manipulan tema, lenguaje o atinencia.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-c" onclick="toggleExSol(1, 'c')">
+              <span>💡</span> <span id="btn-lbl-e1-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Las falacias de <strong>forma</strong> infringen reglas lógicas estructurales (como afirmación del consecuente o negación del antecedente), mientras que las de <strong>contenido</strong> manipulan el tema, el lenguaje o la pertinencia de las razones (p. 32).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-d">
+            <div class="ex-q-statement">¿Qué actitud metodológica recomienda David Hume en la apertura del capítulo VII (p. 32) ante razonamientos complejos?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Aceptar sin cuestionamiento la primera tesis compartida por la mayoría para evitar dudas improductivas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Acompañar toda investigación con un grado equilibrado de duda, cautela y modestia intelectual razonada.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Rechazar cualquier argumentación escrita que incluya ejemplos históricos o términos de origen filosófico.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Sustituir las pruebas empíricas de laboratorio por afirmaciones categóricas respaldadas en el estilo oral.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-d" onclick="toggleExSol(1, 'd')">
+              <span>💡</span> <span id="btn-lbl-e1-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El libro base cita a David Hume (<em>«un grado de duda, de cautela y modestia que... debe acompañar siempre al razonador cabal»</em>, p. 32) como antídoto frente a argumentos vistosos pero engañosos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 2 — Falacias de atinencia: persona, multitud, fuerza, ignorancia y piedad -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 2/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 2/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Falacias de atinencia: persona, multitud, fuerza, ignorancia y piedad</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 1 · Falacias de atinencia frecuentes (Copi § 3.2) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 2</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Examina los cuatro breves casos didácticos <strong>inventados</strong> abajo (inspirados en Copi, § 3.2, PDF pp. 125–148, y Weston, cap. X):</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Caso 1:</strong> «No tomes en cuenta los argumentos estadísticos que expuso el Lic. Paredes sobre el horario de estudio; el año pasado discutió acaloradamente en una asamblea estudiantil y además suele llegar tarde a las reuniones.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Caso 2:</strong> «Nadie ha presentado todavía una investigación definitiva que pruebe que ese suplemento de hierbas no acelera la concentración universitaria; por lo tanto, está probado que el suplemento mejora el rendimiento académico.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Caso 3:</strong> «Si el comité editorial no aprueba nuestra propuesta metodológica tal como fue redactada hoy, la coordinación retirará de inmediato el financiamiento a todos los proyectos futuros de ese equipo.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Caso 4:</strong> «Docente, aunque mis respuestas del examen único no alcanzan la nota mínima requerida, apruébeme la asignatura porque si repruebo perderé el apoyo económico de mi familia este semestre.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Identifica qué elemento psicológico o práctico pretende reemplazar la evidencia pertinente en cada caso antes de buscar la categoría técnica.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e2-a" onclick="switchExTab(2, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e2-b" onclick="switchExTab(2, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e2-c" onclick="switchExTab(2, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e2-d" onclick="switchExTab(2, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e2-a">
+            <div class="ex-q-statement">¿Qué falacia se comete en el Caso 1 y por qué falla lógicamente?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-a-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span><em>Ad hominem</em>, porque descalifica la conducta personal de Paredes en lugar de evaluar sus datos estadísticos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span><em>Ad populum</em>, porque apela al consenso entusiasta de la asamblea para sustituir la evidencia del informe.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span><em>Ad verecundiam</em>, porque cita el prestigio académico de Paredes en una especialidad ajena al estudio presentado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span><em>Ad baculum</em>, porque amenaza con excluir a Paredes de próximas asambleas si sostiene su hipótesis previa.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-a" onclick="toggleExSol(2, 'a')">
+              <span>💡</span> <span id="btn-lbl-e2-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Descalificar a Paredes por discusiones pasadas o impuntualidad en reuniones ataca a la persona en vez de examinar la validez y datos de su estudio estadístico (<strong>argumento <em>ad hominem</em> abusivo</strong>, Copi, § 3.2; Weston, cap. X).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-b">
+            <div class="ex-q-statement">¿Por qué el Caso 2 incurre en una falacia <em>ad ignorantiam</em> (apelación a la ignorancia)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque ataca la preparación académica de los investigadores que todavía estudian suplementos herbales.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque define la palabra «concentración» con carga emocional para ganar adhesión sin mostrar cifras.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque reduce el debate científico a dos opciones extremas omitiendo técnicas de descanso estudiantil.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque toma la ausencia actual de prueba en contra como demostración positiva de eficacia real.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-b" onclick="toggleExSol(2, 'b')">
+              <span>💡</span> <span id="btn-lbl-e2-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Concluir que el suplemento mejora el rendimiento solo porque nadie ha publicado todavía un estudio que lo refute comete <strong>apelación a la ignorancia (<em>ad ignorantiam</em>)</strong> (Weston, p. 127; Copi, § 3.2).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-c">
+            <div class="ex-q-statement">¿Qué recurso sustituye a las razones metodológicas dentro del Caso 3?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>La analogía estructural, al comparar propuestas pasadas del equipo con proyectos futuros del comité.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>La apelación a la fuerza (<em>ad baculum</em>), al imponer una sanción punitiva en vez de razones.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>La petición de principio, al repetir en la conclusión que toda propuesta metodológica debe aprobarse hoy.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>La generalización precipitada, al juzgar el trabajo completo del equipo desde una sola reunión breve.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-c" onclick="toggleExSol(2, 'c')">
+              <span>💡</span> <span id="btn-lbl-e2-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Amenazar con retirar financiamiento futuro si el comité no aprueba la propuesta reemplaza la evaluación metodológica por coerción (<strong>apelación a la fuerza / <em>ad baculum</strong></em>).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-d">
+            <div class="ex-q-statement">En términos de Copi (§ 3.2) y Weston (p. 127), ¿por qué el Caso 4 ejemplifica un argumento <em>ad misericordiam</em> inválido para evaluar un examen?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque demuestra que el alumno domina el contenido lógico gracias a su esfuerzo familiar previo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque emplea el término «examen único» con dos definiciones técnicas incompatibles en un mismo párrafo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque busca despertar lástima para obtener una nota aprobatoria que exige acreditar conocimiento pertinente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque presupone dentro de una pregunta acusatoria que el estudiante ya cometió plagio durante el semestre.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-d" onclick="toggleExSol(2, 'd')">
+              <span>💡</span> <span id="btn-lbl-e2-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Invocar consecuencias familiares penosas para obtener una nota aprobatoria sin acreditar el desempeño académico exigido constituye un uso improcedente de la <strong>apelación a la piedad (<em>ad misericordiam</em>)</strong> en un contexto de evaluación objetiva (Weston, pp. 127 y 129).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 3 — Causa falsa, petición de principio, pregunta compleja y falso dilema -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 3/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 3/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Causa falsa, petición de principio, pregunta compleja y falso dilema</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 1 · Causa falsa, circularidad, pregunta y dilema · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 3</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Analiza estos cuatro enunciados didácticos (<strong>inventados</strong> con fines ilustrativos):</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Enunciado P:</strong> «Comencé a usar una aplicación de música binaural el lunes y el jueves obtuve mejor nota que la semana anterior; queda claro entonces que la aplicación causó directamente el aumento de mi puntaje.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Enunciado Q:</strong> «El programa de tutoría nocturna es indispensable porque ninguna tutoría nocturna de este tipo puede considerarse prescindible para los estudiantes.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Enunciado R:</strong> «¿Desde cuándo decidiste dejar de inventar fuentes falsas cuando redactas tus reseñas psicológicas?»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Enunciado S:</strong> «O eliminamos por completo todas las lecturas impresas del preuniversitario, o aceptamos seguir estancados en el siglo pasado sin innovación educativa.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Pregunta en hoja aparte qué factores omitidos, suposiciones circulares, presuposiciones ocultas o alternativas intermedias desmontan cada enunciado.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e3-a" onclick="switchExTab(3, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e3-b" onclick="switchExTab(3, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e3-c" onclick="switchExTab(3, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e3-d" onclick="switchExTab(3, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e3-a">
+            <div class="ex-q-statement">¿Qué error causal comete el Enunciado P (Weston, cap. X y Copi, § 3.2)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Generalización estadística válida basada en un seguimiento longitudinal de varios semestres completos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Falacia de división, al trasladar el éxito de un estudiante particular al conjunto de la facultad.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Falacia <em>ad baculum</em>, al imponer el uso obligatorio de audio binaural antes de cada examen parcial.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Causa falsa (<em>post hoc</em>), infiriendo causalidad por mera sucesión temporal entre hechos.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-a" onclick="toggleExSol(3, 'a')">
+              <span>💡</span> <span id="btn-lbl-e3-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Suponer que la aplicación causó el aumento de nota solo porque precedió en el calendario (<em>lunes → jueves</em>) comete la falacia de <strong>causa falsa (<em>post hoc ergo propter hoc</em>)</strong>, ignorando estudio previo, dificultad distinta de exámenes o regresión casual (Copi, § 3.2; Weston, p. 129).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-b">
+            <div class="ex-q-statement">¿Por qué el Enunciado Q incurre en <em>petición de principio</em> (argumento circular)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque cita una fuente anónima sin formación en tutorías universitarias para defender el programa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque «no puede considerarse prescindible» solo parafrasea en negativa la tesis inicial.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque presenta un dilema exhaustivo que excluye el horario diurno de las tutorías académicas previas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque deduce válidamente por <em>Modus Tollens</em> que las tutorías nocturnas duplican el promedio general.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-b" onclick="toggleExSol(3, 'b')">
+              <span>💡</span> <span id="btn-lbl-e3-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Decir que una tutoría «no puede considerarse prescindible» equivale semánticamente a decir que «es indispensable»; la premisa simplemente repite la tesis en forma negativa (<strong>petición de principio / argumento circular</strong>, Weston, p. 129; Copi, § 3.2).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-c">
+            <div class="ex-q-statement">¿En qué consiste la trampa del Enunciado R (<em>pregunta compleja</em>)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>En utilizar un cuantificador universal contradictorio junto con una tabla de verdad incompleta.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>En invocar el consenso de la mayoría como criterio definitivo para calificar reseñas académicas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>En encerrar la acusación previa no demostrada de que el interlocutor inventaba fuentes falsas antes.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>En demostrar mediante analogía lógica que todas las reseñas psicológicas carecen de bibliografía sólida.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-c" onclick="toggleExSol(3, 'c')">
+              <span>💡</span> <span id="btn-lbl-e3-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Preguntar <em>«¿Desde cuándo decidiste dejar de inventar fuentes falsas...?»</em> presupone ilícitamente como hecho probado que antes sí inventaba fuentes falsas (<strong>falacia de pregunta compleja</strong>, Copi, § 3.2).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-d">
+            <div class="ex-q-statement">¿Qué característica convierte al Enunciado S en un <em>falso dilema</em> (Weston, segunda gran falacia, pp. 125–126)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-d-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Fuerza una elección entre dos extremos rígidos ocultando combinaciones graduadas entre lectura impresa y digital.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Repite la conclusión exacta del enunciado P sin añadir indicadores conclusivos al final del texto.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Demuestra de forma necesaria por <em>Silogismo Disyuntivo</em> inclusivo que ambas opciones son simultáneamente verdaderas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Emplea lenguaje estrictamente neutral y definiciones operacionales acordadas por ambas partes.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-d" onclick="toggleExSol(3, 'd')">
+              <span>💡</span> <span id="btn-lbl-e3-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Presentar solo «eliminar por completo toda lectura impresa» frente a «seguir estancados sin innovación» omite combinar libros impresos con recursos digitales interactivos (<strong>falso dilema / olvido de alternativas</strong>, Weston, segunda gran falacia, pp. 125–126 y 130).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 4 — Falacias de ambigüedad y definiciones persuasivas (Copi § 3.3; Weston Apéndice) -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 4/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 4/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Falacias de ambigüedad y definiciones persuasivas (Copi § 3.3; Weston Apéndice)</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 2 · Ambigüedad y definiciones persuasivas (Copi § 3.3) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 4</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Lee los cuatro breves fragmentos <strong>inventados</strong> abajo prestando atención al cambio de sentido de las palabras o de las propiedades atribuidas al conjunto frente a las partes:</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Texto 1:</strong> «Todo comportamiento <em>normal</em> resulta éticamente deseable. En este estudio descriptivo, sentir nervios moderados antes de un examen resultó estadísticamente <em>normal</em> entre los postulantes. Por lo tanto, sentir nervios antes del examen es éticamente deseable.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Texto 2:</strong> «Cada capítulo de este manual introductorio resulta sumamente breve; por consiguiente, el manual completo de veinte capítulos tiene que ser un libro sumamente breve.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Texto 3:</strong> «La promoción de Psicología alcanzó el primer puesto en el torneo interfacultativo; Carla estudia en esa promoción; luego Carla alcanzó por sí sola el primer puesto individual.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Texto 4:</strong> «Definamos <em>evaluación crítica</em> como la manía escéptica de desconfiar por capricho de toda enseñanza docente; resulta obvio entonces que ningún estudiante serio debería fomentar la evaluación crítica.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Subraya en hoja aparte qué término cambia de acepción entre las premisas, dónde se atribuye al todo lo de las partes (o viceversa) y qué definición introduce carga emotiva encubierta.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e4-a" onclick="switchExTab(4, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e4-b" onclick="switchExTab(4, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e4-c" onclick="switchExTab(4, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e4-d" onclick="switchExTab(4, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e4-a">
+            <div class="ex-q-statement">¿Qué falacia comete el Texto 1 y en qué palabra se apoya el salto?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Falacia de anfibología, provocada por colocar mal una coma explicativa dentro de la conclusión final.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Falacia de <em>equívoco</em>, deslizando «normal» de ideal ético a frecuencia estadística común.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Falacia de composición, al suponer que muchos estudiantes nerviosos forman un curso entero calmado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Falacia <em>ad ignorantiam</em>, al concluir sin encuesta previa que el nerviosismo mejora la ética universitaria.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-a" onclick="toggleExSol(4, 'a')">
+              <span>💡</span> <span id="btn-lbl-e4-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El argumento desliza el término <strong>«normal»</strong> desde «deseable según una norma ética ideal» en la primera premisa hacia «estadísticamente frecuente» en la segunda (<strong>falacia de equívoco / palabras equívocas</strong>, Copi, § 3.3, PDF p. 150; Weston, p. 131).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-b">
+            <div class="ex-q-statement">¿Qué pareja de falacias de ambigüedad distingue correctamente el error del Texto 2 respecto al Texto 3 (Copi, § 3.3)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>El Texto 2 comete <em>ad hominem</em> abusivo y el Texto 3 comete <em>causa falsa</em> cronológica.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>El Texto 2 comete <em>división</em> (del todo a las partes) y el Texto 3 comete <em>composición</em> (de las partes al todo).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>El Texto 2 comete <em>composición</em> (propiedad de capítulos al libro entero) y el Texto 3 comete <em>división</em>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Ambos textos cometen <em>reductio ad absurdum</em> válida al aplicar <em>Modus Tollens</em> sobre conjuntos enteros.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-b" onclick="toggleExSol(4, 'b')">
+              <span>💡</span> <span id="btn-lbl-e4-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Texto 2 transfiere una propiedad de cada parte (<em>capítulo breve</em>) al todo (<em>manual breve</em>): <strong>falacia de composición</strong>. El Texto 3 transfiere una propiedad del conjunto (<em>promoción campeona en torneo</em>) a un miembro individual (<em>Carla campeona individual</em>): <strong>falacia de división</strong> (Copi, § 3.3).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-c">
+            <div class="ex-q-statement">¿Qué defecto lógico-lingüístico presenta el Texto 4 según Weston (cap. X y Apéndice, reglas D.1–D.3)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-c-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Emplea una <em>definición persuasiva</em> con carga emotiva negativa para dar por resuelto el debate sin argumentar.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Construye una <em>definición operacional</em> objetiva con criterios observables aplicables en cualquier asignatura.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Aplica el criterio <em>ad populum</em> citando estadísticas de encuestas universitarias sobre docencia crítica.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Presenta un argumento deductivo sólido cuyas dos premisas describen un experimento replicado.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-c" onclick="toggleExSol(4, 'c')">
+              <span>💡</span> <span id="btn-lbl-e4-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Definir «evaluación crítica» como «manía escéptica de desconfiar por capricho» introduce carga emotiva negativa disfrazada de definición para zanjar la cuestión sin pruebas (<strong>definición persuasiva</strong>, Weston, cap. X y Apéndice, pp. 129 y 137–138).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-d">
+            <div class="ex-q-statement">¿Cuál de las siguientes propuestas corrige el Texto 4 aplicando la regla D.1 de Weston (claridad neutral u operacional)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>«Llamaremos <em>evaluación crítica</em> al vicio retórico de oponerse a cualquier explicación presentada en clase.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>«Queda claro que evaluar críticamente significa rechazar todo libro universitario escrito antes del siglo actual.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>«Definimos <em>evaluación crítica</em> como la virtud indiscutible de quienes aprueban todas las materias sin dudas.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>«Entenderemos por <em>evaluación crítica</em> verificar premisas, evidencias y alternativas antes de aceptar una tesis.»</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-d" onclick="toggleExSol(4, 'd')">
+              <span>💡</span> <span id="btn-lbl-e4-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Especificar criterios observables y valorativamente neutrales (<em>verificar premisas, evidencias y alternativas antes de aceptar una tesis</em>) cumple las reglas de claridad y neutralidad del Apéndice de Weston (regla D.1, pp. 136–138).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 5 — Tres pilares del repaso general y demostrar frente a refutar (Cap. VIII, § 8.1) -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 5/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 5/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Tres pilares del repaso general y demostrar frente a refutar (Cap. VIII, § 8.1)</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 3 · Tres pilares y demostrar vs. refutar (Cap. VIII) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 5</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">El capítulo VIII de <em>Pensamiento Lógico-5</em> (p. 36) resume el recorrido completo del curso en tres ejes de síntesis y dos operaciones fundamentales (<em>demostrar</em> y <em>refutar</em>).</p>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Relaciona los tres pilares de la p. 36 con los siete capítulos previos antes de contestar cada inciso.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e5-a" onclick="switchExTab(5, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e5-b" onclick="switchExTab(5, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e5-c" onclick="switchExTab(5, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e5-d" onclick="switchExTab(5, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e5-a">
+            <div class="ex-q-statement">¿Qué diferencia esencial establece el apartado 8.1 del libro base entre <em>demostrar</em> y <em>refutar</em>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Demostrar recurre a estadísticas recientes; refutar emplea solo metáforas retóricas literarias.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Demostrar defiende una tesis con argumentos a favor; refutar la rechaza con razones en contra.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Demostrar ocurre solo en matemáticas puras; refutar pertenece solo a discursos periodísticos breves.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Demostrar exige premisas verdaderas garantizadas; refutar permite emplear amenazas cuando faltan pruebas.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-a" onclick="toggleExSol(5, 'a')">
+              <span>💡</span> <span id="btn-lbl-e5-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El apartado 8.1 (p. 36) define literalmente <em>demostrar</em> como defender una tesis mediante argumentos a favor y <em>refutar</em> como rechazar una tesis mediante argumentos en contra.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-b">
+            <div class="ex-q-statement">Frente a cualquier argumentación de defensa o refutación, ¿qué tres posibilidades distingue el capítulo VIII (p. 36)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Opinión poética, resumen breve o definición de diccionario consultada sin verificar el contexto histórico.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Silogismo categórico, tabla de verdad completa o analogía estructural entre dos disciplinas vecinas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Error tipográfico en el título, falta de ortografía o extensión insuficiente del párrafo analizado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Argumentar con acierto, incurrir en error de buena fe o intentar engañar con clara malicia al otro.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-b" onclick="toggleExSol(5, 'b')">
+              <span>💡</span> <span id="btn-lbl-e5-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Ante toda demostración o refutación se abren tres alternativas posibles: argumentar <strong>correctamente</strong>, <strong>errar de buena fe</strong> o <strong>engañar maliciosamente</strong> (p. 36).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-c">
+            <div class="ex-q-statement">Una estudiante lee la cita escéptica de William James en el Epílogo (p. 38) —donde declara renunciar a la lógica— y concluye que ya no importa distinguir premisas de conclusiones. ¿Qué señala el propio capítulo VIII frente a esa lectura?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-c-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Que incluso evaluar o criticar una disciplina supone identificar qué tesis se defiende y con qué razones se la apoya.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Que William James demostró deductivamente por <em>Modus Ponens</em> que toda argumentación escrita carece de estructura.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Que la lógica estudia reglas gramaticales aplicables solamente a novelas históricas del siglo XIX.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Que cualquier cita de un psicólogo famoso constituye prueba definitiva sin examinar sus fundamentos lógicos.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-c" onclick="toggleExSol(5, 'c')">
+              <span>💡</span> <span id="btn-lbl-e5-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Incluso examinar o discutir la cita mordaz de William James en el Epílogo (p. 38) obliga a identificar su tesis (<em>prefiere denominar a la realidad no racional en su estructura</em>) y analizar si sus razones la respaldan o presentan polémica filosófica; dudar con rigor no anula la estructura tesis–premisas.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-d">
+            <div class="ex-q-statement">Según el segundo pilar del repaso general (p. 36), ¿qué pregunta debe hacerse el lector antes de exigir certeza absoluta a una conclusión?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Si el autor empleó conectores elegantes al final de cada párrafo sin repetir palabras técnicas iguales.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Si las premisas contienen citas literales de autores clásicos posteriores al año dos mil.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Si el argumento analizado ofrece apoyo probable (inducción/analogía) o necesidad.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Si la tesis ocupa la primera línea del párrafo o aparece escrita después de un punto y aparte.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-d" onclick="toggleExSol(5, 'd')">
+              <span>💡</span> <span id="btn-lbl-e5-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El segundo aspecto esencial del repaso (p. 36) insiste en distinguir entre razonamientos de <strong>probabilidad</strong> (inducción y analogía) y razonamientos de <strong>necesidad</strong> (deducción), para no exigir ni atribuir certezas improcedentes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 6 — Estructura de pasajes complejos y ensayo argumentativo (Cap. VIII y Weston VII–IX) -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 6/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 6/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Estructura de pasajes complejos y ensayo argumentativo (Cap. VIII y Weston VII–IX)</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 3 · Pasajes complejos y ensayo breve (Weston VII–IX) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 6</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Considera el siguiente pasaje didáctico (<strong>inventado</strong> sobre hábitos de lectura) en paralelo con el análisis estructural del Pentatlón VIII y las reglas A.1–C.6 de Weston (pp. 98–121):</p>
+          <blockquote style="margin:0.45rem 0 0.65rem 0;">
+          «Subrayar frases sueltas sin hacerse preguntas críticas apenas mejora la comprensión profunda de un capítulo. Dado que la retención duradera requiere relacionar la tesis central con las objeciones posibles y poner a prueba el propio recuerdo sin mirar el texto, el aprendizaje se debilita cuando el estudiante solo repite visualmente palabras aisladas. Así pues, subrayar de forma pasiva ofrece escasa ayuda para comprender a fondo un capítulo.»
+          </blockquote>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Delimita la tesis inicial, el indicador que introduce las premisas, la reiteración final y el alcance permitido según Weston (caps. VII–IX).</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e6-a" onclick="switchExTab(6, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e6-b" onclick="switchExTab(6, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e6-c" onclick="switchExTab(6, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e6-d" onclick="switchExTab(6, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e6-a">
+            <div class="ex-q-statement">¿Qué ordenación estructural adopta este pasaje (en paralelo con el fragmento de Russell del Pentatlón VIII, p. 38)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Premisas iniciales detalladas / conclusión única al cierre sin reiteración previa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Dos argumentos yuxtapuestos independientes con conclusiones contradictorias sobre lectura.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Premisas / conclusión intermedia / nuevas premisas para probar una segunda tesis distinta.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Conclusión inicial / premisas tras «Dado que» / reiteración al cierre final del párrafo.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-a" onclick="toggleExSol(6, 'a')">
+              <span>💡</span> <span id="btn-lbl-e6-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El pasaje abre con su conclusión (<em>subrayar sin preguntas críticas apenas mejora la comprensión</em>), presenta sus premisas tras <strong>«Dado que»</strong> (<em>la retención duradera requiere relacionar tesis, objeciones y recuerdo sin mirar el texto...</em>) y reitera la misma conclusión al cierre tras <strong>«Así pues»</strong>, reproduciendo el patrón exacto de Bertrand Russell en el Pentatlón VIII (p. 38).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-b">
+            <div class="ex-q-statement">En el pasaje anterior, ¿qué clase de conector inferencial representa la expresión «Dado que»?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-b-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Un conector que antecede a las premisas justificatorias de la tesis adelantada al inicio.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Un conector que antecede a una conclusión deductiva necesaria ya demostrada previamente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Un nexo adversativo que anula todas las razones expuestas en las dos oraciones precedentes.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Un indicador de falacia <em>ad populum</em> basado en hábitos repetidos por la mayoría de lectores.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-b" onclick="toggleExSol(6, 'b')">
+              <span>💡</span> <span id="btn-lbl-e6-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«Dado que» funciona como <strong>conector que antecede a las premisas</strong> justificatorias de la tesis adelantada al inicio.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-c">
+            <div class="ex-q-statement">Según las reglas de Weston (caps. VII–IX, pp. 98–121) para componer un ensayo argumentativo sólido a partir de este pasaje, ¿qué exigencia conviene cumplir?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Suprimir cualquier mención a posibles objeciones para mostrar máxima seguridad frente al lector.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Redefinir «comprensión» como memorización literal para asegurar que ninguna excepción afecte la tesis.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Explorar alternativas, responder objeciones serias y evitar afirmar más de lo probado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Convertir el resultado probable del estudio en una ley universal deductiva mediante definiciones emotivas.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-c" onclick="toggleExSol(6, 'c')">
+              <span>💡</span> <span id="btn-lbl-e6-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Siguiendo las reglas A.1–C.6 de Weston (caps. VII–IX, pp. 98–121), un ensayo sólido explora estrategias alternativas, responde objeciones pertinentes (p. ej., combinar subrayado selectivo con preguntas de recuerdo) y ajusta el alcance de la conclusión estrictamente a las pruebas disponibles.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-d">
+            <div class="ex-q-statement">Si quisiéramos <strong>refutar</strong> la postura contraria («basta subrayar mucho para comprender cualquier libro»), ¿qué paso cumple mejor el estándar del curso?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Atacar la disciplina académica de quien defiende el subrayado pasivo sin revisar sus investigaciones.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Mostrar argumentos y evidencia comparativa en contra, aclarando el alcance real sin exagerar la conclusión.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Declarar que nadie ha demostrado la utilidad del subrayado en astronomía y concluir que es inútil en Psicología.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Repetir con mayor énfasis retórico al comienzo y al final que subrayar resulta una pérdida total de tiempo.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-d" onclick="toggleExSol(6, 'd')">
+              <span>💡</span> <span id="btn-lbl-e6-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Refutar con rigor implica ofrecer razones y evidencia empírica o comparativa en contra manteniendo proporcionalidad y evitando ataques personales, apelaciones a la ignorancia o exageraciones retóricas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 7 — Diagnóstico integral del curso: cuatro razonamientos sobre un mismo caso -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 7/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 7/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Diagnóstico integral del curso: cuatro razonamientos sobre un mismo caso</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 3 · Diagnóstico integral de los cuatro capítulos · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 7</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">En un seminario de Psicología Educativa se analizan cuatro argumentos didácticos (<strong>inventados</strong> con fines integradores) en torno a sesiones breves de práctica de recuperación:</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Argumento 1:</strong> «En una muestra aleatoria diversa de 180 estudiantes de primer año de tres facultades, 146 mejoraron su puntaje al usar autoevaluaciones breves; por lo tanto, probablemente una amplia mayoría del estudiantado ingresante mejora su desempeño con ese método.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Argumento 2:</strong> «Si un estudiante responde correctamente el cuestionario final de este taller (<span class="logic-inline">f</span>), entonces asistió al menos a cuatro prácticas (<span class="logic-inline">a</span>). Matías asistió a cuatro prácticas (<span class="logic-inline">a</span>). Luego, Matías responderá correctamente el cuestionario final (<span class="logic-inline">f</span>).»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Argumento 3:</strong> «El grupo A (turno mañana) y el grupo B (turno tarde) comparten edad promedio, docente, temario y práctica semanal de recuerdo. El grupo A obtuvo 81/100 de promedio; luego el grupo B probablemente rondará un puntaje similar si mantiene esas condiciones.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Argumento 4:</strong> «Cualquier psicólogo que cuestione nuestra guía de hábitos solo busca que los postulantes fracasen en su admisión para cobrar tutorías privadas; por lo tanto, sus observaciones metodológicas sobre el diseño de la encuesta son falsas.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Clasifica cada argumento en hoja aparte según todo el temario (clases 3, 5, 6, 7 y 8): tipo de inferencia (inductiva, analógica, deductiva o falacia informal), validez o fuerza, y error específico si existe.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e7-a" onclick="switchExTab(7, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e7-b" onclick="switchExTab(7, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e7-c" onclick="switchExTab(7, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e7-d" onclick="switchExTab(7, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e7-a">
+            <div class="ex-q-statement">¿Cómo se diagnostica con precisión cada uno de los cuatro argumentos?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-a-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>1: inducción probable; 2: afirmación del consecuente; 3: analogía probable; 4: <em>ad hominem</em> circunstancial.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>1: analogía probable; 2: <em>Modus Ponens</em> válido y sólido; 3: deducción categórica necesaria; 4: falacia de anfibología gramatical.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>1: deducción necesaria; 2: <em>Modus Tollens</em> válido; 3: generalización hacia una muestra; 4: falacia <em>ad baculum</em> por amenaza directa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>1: falacia de composición; 2: negación del antecedente; 3: inducción estadística censal; 4: petición de principio circular.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-a" onclick="toggleExSol(7, 'a')">
+              <span>💡</span> <span id="btn-lbl-e7-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Argumento 1 infiere de una muestra aleatoria diversa de 180 casos hacia la población ingresante con carácter probable (<strong>generalización inductiva</strong>); el 2 tiene la forma <span class="logic-inline">f → a, a ∴ f</span> (<strong>afirmación del consecuente</strong>, inválida); el 3 traslada el resultado de A hacia un caso semejante B (<strong>analogía probable</strong>); y el 4 atribuye intereses ocultos en lugar de revisar la encuesta (<strong>falacia <em>ad hominem</em> circunstancial</strong>).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-b">
+            <div class="ex-q-statement">Si quisiéramos convertir el Argumento 2 en un contraejemplo por <em>analogía lógica</em> (clase 7) para mostrar a alguien por qué es inválido, ¿qué criterio debe cumplir dicho contraejemplo?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Buscar una escuela psicológica distinta donde más del ochenta por ciento del grupo estudie por la mañana.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Añadir una premisa emotiva sobre el esfuerzo de Matías durante sus cuatro prácticas semanales previas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Construir otro argumento de exacta forma <span class="logic-inline">p → q, q ∴ p</span> con premisas notoriamente verdaderas y conclusión falsa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Demostrar mediante encuesta piloto que la mayoría de estudiantes prefiere estudiar de tarde y no de mañana.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-b" onclick="toggleExSol(7, 'b')">
+              <span>💡</span> <span id="btn-lbl-e7-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La refutación por <strong>analogía lógica</strong> (Copi, § 8.4) exige construir otro argumento de <strong>idéntica forma</strong> (<span class="logic-inline">p → q, q ∴ p</span>) con premisas evidentemente verdaderas y conclusión evidentemente falsa (p. ej., <em>Si nació en La Paz, nació en Bolivia; nació en Bolivia [en Sucre]; luego nació en La Paz</em>).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-c">
+            <div class="ex-q-statement">¿Qué modificación concreta haría el <strong>Argumento 1</strong> más sólido inductivamente y qué diferencia pertinente debilitaría el <strong>Argumento 3</strong>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>1 se fortalece duplicando el énfasis retórico; 3 se debilita si el grupo B usa cuadernos de diferente tamaño.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>1 se fortalece ampliando diversidad de contextos e incluyendo controles; 3 se debilita si B no realiza la práctica de recuerdo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>1 se fortalece sustituyendo porcentajes por metáforas; 3 se debilita si cambian el día martes por el día miércoles.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>1 se fortalece afirmando certeza deductiva absoluta; 3 se debilita al citar el nombre de los libros utilizados.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-c" onclick="toggleExSol(7, 'c')">
+              <span>💡</span> <span id="btn-lbl-e7-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una inducción gana fuerza con mayor diversidad contextual y grupos de comparación adecuados (Weston, caps. I–II; Copi, § 11.2), mientras que suprimir la práctica de recuerdo en el grupo B destruye la semejanza funcional pertinente de la analogía (clase 6).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-d">
+            <div class="ex-q-statement">En el Argumento 4, ¿qué sería necesario hacer para responder lógicamente al crítico sin caer en falacia?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Demostrar primero que el crítico obtuvo menos del cincuenta por ciento de aciertos en un debate anterior.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Apelar al orgullo de los organizadores del seminario recordando el prestigio acumulado durante varios años.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Pedir que la mayoría de los estudiantes asistentes vote a mano alzada si aprueba o no el diseño de la encuesta.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Evaluar directamente las objeciones sobre el diseño de la encuesta revisando sesgos, ítems o muestreo real.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-d" onclick="toggleExSol(7, 'd')">
+              <span>💡</span> <span id="btn-lbl-e7-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Frente a una crítica metodológica, el procedimiento lógico consiste en examinar directamente las objeciones sobre sesgos, redacción de ítems o muestreo de la encuesta, sin apelar a mayorías, prestigio ni ataques al autor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 8 — Audita a una IA que combina sesgos retóricos con apariencia neutral -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 8/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 8/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Audita a una IA que combina sesgos retóricos con apariencia neutral</div>
+    <div class="slide-subtitle">Clase 8 · Bloque 4 · Auditoría retórica integral de una IA · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 8</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Un estudiante pregunta a un chat de IA qué postura tomar sobre el uso de resúmenes propios frente a guías impresas en el ingreso universitario (caso <strong>inventado</strong>). El chat contesta con tono pausado y formal:</p>
+          <div class="ex-chat-box" style="margin-top:0.45rem;"><strong>Respuesta del chat de IA:</strong><br>
+          «El debate actual deja dos caminos incompatibles: o adoptamos guías estandarizadas rígidas de memorización, o promovemos la autonomía estudiantil total sin ningún criterio de evaluación común. Quienes defienden guías estructuradas de estudio buscan robotizar la mente de los jóvenes convirtiéndolos en repetidores pasivos sin pensamiento propio. Además, entendamos por <em>autonomía estudiantil</em> la libertad absoluta de omitir toda lectura obligatoria que no despierte entusiasmo inmediato. Como nadie querría robotizar a los estudiantes, está probado de forma concluyente que debemos suprimir toda guía estructurada.»
+          </div>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Desarma el párrafo frase por frase identificando qué falacias de atinencia y definición encubre el tono calmado de la IA y qué eslabón inventado sostiene el cierre.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e8-a" onclick="switchExTab(8, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e8-b" onclick="switchExTab(8, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e8-c" onclick="switchExTab(8, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e8-d" onclick="switchExTab(8, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e8-a">
+            <div class="ex-q-statement">¿Qué dos falacias de Weston (cap. X) articula el chat en las dos primeras oraciones?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Petición de principio en la primera oración y apelación estadística <em>ad verecundiam</em> en la segunda oración.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Falacia de composición en la primera oración y <em>reductio ad absurdum</em> formalmente válida en la segunda.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Falso dilema al excluir alternativas intermedias y hombre de paja al caricaturizar guías de estudio.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Negación del antecedente en la primera oración y silogismo disyuntivo inclusivo válido en la segunda oración.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-a" onclick="toggleExSol(8, 'a')">
+              <span>💡</span> <span id="btn-lbl-e8-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El chat fuerza dos extremos falsos («guías rígidas de memorización» frente a «autonomía total sin criterio alguno»: <strong>falso dilema</strong>) y caricaturiza la posición favorable a las guías como querer «robotizar la mente convirtiéndolos en repetidores pasivos» (<strong>hombre de paja</strong>, Weston, cap. X, pp. 129–130).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-b">
+            <div class="ex-q-statement">¿Qué maniobra comete la tercera oración al proponer su definición de «autonomía estudiantil»?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Formula una definición operacional verificable aceptada de antemano por todas las cátedras del curso.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Introduce una definición persuasiva y restrictiva que distorsiona el concepto para blindar su propia conclusión.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Aplica el análisis de palabras equívocas aclarando con ejemplos neutrales los sentidos históricos del término.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Ofrece una inducción enumerativa suficiente sobre las preferencias de lectura de varias generaciones previas.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-b" onclick="toggleExSol(8, 'b')">
+              <span>💡</span> <span id="btn-lbl-e8-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Redefinir «autonomía estudiantil» como «libertad absoluta de omitir toda lectura obligatoria que no despierte entusiasmo inmediato» introduce una <strong>definición persuasiva</strong> sesgada para manipular la conclusión del debate (Weston, Apéndice, reglas D.1–D.3).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-c">
+            <div class="ex-q-statement">¿Por qué falla el cierre del chat («Como nadie querría robotizar..., está probado que debemos suprimir toda guía estructurada»)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque aplica correctamente la regla de <em>Adición</em> sin señalar la fuente bibliográfica del diccionario empleado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque comete una <em>anfibología</em> al invertir el orden de las comas dentro de la última cláusula descriptiva.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque cita al psicólogo William James fuera de su obra sobre epistemología y pragmatismo estadounidense.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque apoya su conclusión en la caricatura previa y en el falso dilema, sin demostrar que toda guía robotice.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-c" onclick="toggleExSol(8, 'c')">
+              <span>💡</span> <span id="btn-lbl-e8-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Aunque suene calmado y conclusivo (<em>«está probado de forma concluyente»</em>), el cierre descansa por completo en la dicotomía artificial y la caricatura previas; nunca prueba que toda guía estructurada robotice ni descarta alternativas intermedias.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-d">
+            <div class="ex-q-statement">¿Cómo reformularías el análisis del problema cumpliendo los criterios del curso (capítulos VII y VIII y Weston VII–IX)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-d-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Examinar combinaciones entre guías bien diseñadas y práctica autónoma activa, evaluando evidencias sin caricaturizar posturas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Prohibir todas las guías estructuradas y encuestas de evaluación para garantizar de inmediato la creatividad espontánea.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Aceptar la respuesta de la IA porque evita insultos directos y emplea vocabulario académico comprensible y ordenado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Aplicar una encuesta de opinión rápida sobre cuál término suena más positivo y adoptar la definición preferida por mayoría.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-d" onclick="toggleExSol(8, 'd')">
+              <span>💡</span> <span id="btn-lbl-e8-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Una respuesta rigurosa analiza puntos intermedios (guías estructuradas combinadas con preguntas activas y evaluación autónoma), define términos con neutralidad operacional y evalúa ventajas con evidencia pertinente sin distorsionar las posturas rivales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE FINAL — RESUMEN Y PROYECCIÓN CLASE 9 -->
+  <div class="slide" data-sec="">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Resumen de la clase 8</div>
+    <div class="slide-title">Panorama completo de Pensamiento Lógico (Caps. I–VIII)</div>
+    <div class="sum-grid mt2">
+      <div class="sc">
+        <div class="sc-icon">🚫</div>
+        <div class="sc-title">Errores y Falacias (Cap. VII)</div>
+        <div class="sc-body">Separar forma de contenido, desmontar atinencia, causa falsa, ambigüedad y definiciones persuasivas con cautela racional.</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">🏛️</div>
+        <div class="sc-title">Tres Pilares (Cap. VIII)</div>
+        <div class="sc-body">Tesis respaldadas por premisas, distinguir probabilidad frente a necesidad y detectar error de buena fe frente a engaño.</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">🧩</div>
+        <div class="sc-title">Textos Múltiples y Pentatlón</div>
+        <div class="sc-body">Dominar ordenaciones invertidas o reiteradas, cadenas y yuxtaposiciones desde el libro base, Copi y Weston.</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">🤖</div>
+        <div class="sc-title">Pensamiento Crítico ante IA</div>
+        <div class="sc-body">Auditar muestras sesgadas, analogías cosméticas, inversión de cadenas, falsos dilemas y hombres de paja en cualquier chat.</div>
+      </div>
+    </div>
+    <div class="bq mt3 mx-auto" style="max-width:960px; border-left-color:var(--accent);">
+      🎓 <strong>Hacia la Clase 9 (Consolidación y examen único):</strong> Repasa tus esquemas escritos y los 96 incisos críticos de las sesiones 6–8 como preparación integral antes de rendir el único examen del curso.
+    </div>
+  </div>
+</div><!-- /presentation -->
+
+<div id="controls">
+  <a class="cbtn" href="index.html" title="Volver al índice del curso" style="text-decoration:none; color:inherit; display:inline-flex; align-items:center; justify-content:center; font-size:16px;">⌂</a>
+  <button class="cbtn" id="btn-first" onclick="goTo(0)" title="Primera diapositiva">⟨⟨</button>
+  <button class="cbtn" id="btn-prev"  onclick="prevSlide()"  title="Anterior">‹</button>
+  <span id="counter">1 / 27</span>
+  <button class="cbtn" id="btn-next"  onclick="nextSlide()"  title="Siguiente">›</button>
+  <button class="cbtn" id="btn-last"  onclick="goTo(totalSlides-1)" title="Última diapositiva">⟩⟩</button>
+  <button class="cbtn" id="btn-fs"    onclick="toggleFS()"   title="Pantalla completa">⛶</button>
+</div>
+
+<div id="kb-hint">← → para navegar</div>
+
+<script src="js/theme.js"></script>
+<script src="js/clase-08.js"></script>
+<script src="js/course-nav.js"></script>
+</body>
+</html>

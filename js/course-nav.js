@@ -11,7 +11,9 @@
     { num: '03', file: 'clase-03.html', title: 'Inducción', ready: true },
     { num: '04', file: 'clase-04.html', title: 'Integración de contenidos', ready: true },
     { num: '05', file: 'clase-05.html', title: 'Proposición, validez, simbolización y reglas de inferencia', ready: true },
-    { num: '06', file: 'clase-06.html', title: 'Razonamiento por analogía y deducción', ready: true }
+    { num: '06', file: 'clase-06.html', title: 'Razonamiento por analogía', ready: true },
+    { num: '07', file: 'clase-07.html', title: 'Deducción y argumentaciones múltiples', ready: true },
+    { num: '08', file: 'clase-08.html', title: 'Errores en la argumentación y repaso general', ready: true }
   ];
 
   // Detectar archivo actual (compatible con URLs con o sin .html)

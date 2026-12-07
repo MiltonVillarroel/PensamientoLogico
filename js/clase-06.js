@@ -67,18 +67,20 @@ function toggleCC(id) {
 
 /* ── INTERACTIVE TETRATLÓN HIGHLIGHTS ── */
 function toggleTetraMark(prefix) {
-  const p = document.getElementById(prefix + '-p');
-  const c = document.getElementById(prefix + '-c');
-  const ind = document.getElementById(prefix + '-i');
-  const grn = document.getElementById(prefix + '-g');
+  const targets = [];
+  ['-p', '-c', '-i', '-g'].forEach(suf => {
+    const el = document.getElementById(prefix + suf);
+    if (el) targets.push(el);
+  });
+  document.querySelectorAll(`[data-tetra="${prefix}"]`).forEach(el => {
+    if (!targets.includes(el)) targets.push(el);
+  });
   const leg = document.getElementById(prefix + '-legend');
   const btnTxt = document.getElementById(prefix + '-btn-text');
 
-  const anchor = p || c;
-  if (!anchor) return;
-  const isHigh = anchor.classList.contains('highlighted');
-  [p, c, ind, grn].forEach(el => {
-    if (!el) return;
+  if (!targets.length) return;
+  const isHigh = targets.some(el => el.classList.contains('highlighted'));
+  targets.forEach(el => {
     if (isHigh) el.classList.remove('highlighted');
     else el.classList.add('highlighted');
   });

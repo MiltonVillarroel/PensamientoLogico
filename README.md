@@ -27,18 +27,20 @@ El proyecto se organiza dentro de la carpeta `sitio/`:
 
 ```
 sitio/
-├── index.html                      # Portal institucional (Sesiones 01–06 visibles y disponibles; 07–09 ocultas)
+├── index.html                      # Portal institucional (Sesiones 01–08 visibles y disponibles; 09 oculta)
 ├── clase-01.html                   # Diapositivas interactivas de la Clase 1 (44 slides)
 ├── clase-02.html                   # Diapositivas interactivas de la Clase 2 (33 slides)
 ├── clase-03.html                   # Diapositivas interactivas de la Clase 3 · Inducción (18 slides)
 ├── clase-04.html                   # Diapositivas interactivas de la Clase 4 · Integración de contenidos (16 slides)
 ├── clase-05.html                   # Diapositivas interactivas de la Clase 5 · Proposición, validez, simbolización y reglas (12 slides)
-├── clase-06.html                   # Diapositivas interactivas de la Clase 6 · Analogía y Deducción Caps. IV y V (30 slides)
+├── clase-06.html                   # Diapositivas interactivas de la Clase 6 · Analogía Cap. IV (21 slides)
+├── clase-07.html                   # Diapositivas interactivas de la Clase 7 · Deducción y Argumentaciones múltiples Caps. V–VI (27 slides)
+├── clase-08.html                   # Diapositivas interactivas de la Clase 8 · Falacias y Repaso general Caps. VII–VIII (27 slides)
 ├── assets/
 │   ├── qr.svg                      # Código QR de acceso móvil al sitio
 │   └── slides/                     # Láminas lamina-01.webp a lamina-26.webp extraídas de presentacion.pdf
-├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-06)
-├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-06)
+├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-08)
+├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-08)
 ├── pendientes/
 │   └── clase-03-pendiente.html     # Material pendiente de Clase 3 (Cap. IV Analogía, Tetratlón IV y Ejercicios 4–7 y 9)
 └── README.md                       # Documentación técnica y pedagógica (este archivo)
@@ -278,3 +280,15 @@ Al comenzar la maquetación de una nueva clase (ej. `clase-02.html`):
   - `clase-06.html` (**30 diapositivas**), `css/clase-06.css` y `js/clase-06.js`: portada con autores y botones directos (`Tetratlón` y `Ejercicios para desarrollar el pensamiento crítico`), bloque teórico interactivo (recuperando validez vs. solidez y la duda de *Modus Ponens* con premisas falsas), **Tetratlón IV** completo (Darwin, Gardner, Jung y Bandura con ficha verificada de 1961), **Tetratlón V** completo (Piaget × 2, Jung y Skinner con orden invertido y conector `«porque»`), y **9 ejercicios críticos (36 incisos)** sincronizados con el banco canónico.
   - `index.html` y `js/course-nav.js`: habilitan la **Sesión 06 · Disponible** junto con las sesiones 01–05, manteniendo ocultas las sesiones **07 a 09**.
 - **Auditoría y verificación:** claves distribuidas uniformemente (`9 A, 9 B, 9 C, 9 D`), longitud equilibrada (razón máxima `1.27`), cero marcadores absolutos delatores, verificación veritativa de pruebas/contramodelos y comprobación interactiva en navegador local sin errores de consola ni peticiones fallidas.
+
+---
+
+## 10. Reordenamiento académico de las sesiones 6 a 8 (6 de diciembre de 2026)
+
+- **Ajuste en `Avance/`:** tras respaldar la versión previa en `Documentos/Respaldo - antes reordenar clases 6 a 8 - 2026-12-06.zip`, se reordenaron los capítulos finales de *Pensamiento Lógico-5* en los documentos y PDFs normativos (`propuesta pendiente de revisión`):
+  - **Clase 6:** dedicada exclusivamente al **capítulo IV (Razonamiento por analogía, pp. 20–23)**, con Tetratlón IV y 8 ejercicios (32 incisos).
+  - **Clase 7:** integra los capítulos **V (Deducción, pp. 24–27)** y **VI (Argumentaciones múltiples, pp. 28–31)**, con Tetratlones V y VI completos, reglas de reemplazo básicas (`D.N., De M., Trans., Impl.`) y 8 ejercicios (32 incisos).
+  - **Clase 8:** integra los capítulos restantes **VII (Errores en la argumentación, pp. 32–35)** y **VIII (Repaso general y Pentatlón, pp. 36–38)**, con Tetratlón VII, Pentatlón VIII y 8 ejercicios integradores (32 incisos).
+- **Implementación en `sitio/`:**
+  - `clase-06.html` (**21 diapositivas**), `clase-07.html` (**27 diapositivas**) y `clase-08.html` (**27 diapositivas**), junto con `css/clase-07.css`, `css/clase-08.css`, `js/clase-06.js` a `js/clase-08.js`, sincronizan todos los fragmentos interactivos (soportando resaltados múltiples por atributo `data-tetra` en cadenas y compuestos) y los **96 incisos críticos** con los bancos canónicos de `Avance/`.
+  - `index.html` y `js/course-nav.js`: publican las sesiones **01 a 08** como **Disponible** y conservan oculta únicamente la **Sesión 09 (Consolidación y práctica integradora)**.

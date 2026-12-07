@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clase 7 — Deducción y argumentaciones múltiples · Pensamiento Lógico Preuniversitario</title>
+  <meta name="description" content="Clase 7: Deducción (Cap. V) y argumentaciones múltiples (Cap. VI), Tetratlones V y VI, validez vs. solidez, reglas de inferencia y reemplazo, y auditoría de IA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/clase-07.css">
+</head>
+<body>
+
+<div id="top-bar"><div id="progress-bar"></div></div>
+<div id="slide-label">01 / 27</div>
+<div id="section-label"></div>
+<button id="theme-toggle" title="Cambiar tema">🌙</button>
+
+<div id="presentation">
+  <!-- SLIDE 1 — PORTADA -->
+  <div class="slide slide-cover active" data-sec="">
+    <div style="text-align:center; max-width:920px;">
+      <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:.18em;
+                  text-transform:uppercase; color:var(--text-muted); margin-bottom:10px;">
+        Pensamiento Lógico · Carrera de Psicología · UMSA
+      </div>
+      <div style="font-family:var(--font-sans); font-size:0.88rem; color:var(--text-secondary); margin-bottom:20px;">
+        Autores: <strong>Lic. Milton Alejandro Villarroel Garvizu</strong> y <strong>M. Sc. Claudio Vargas Ticona</strong>
+      </div>
+      <div class="cover-title">Clase 7</div>
+      <div class="cover-sub">Deducción y argumentaciones múltiples<br><span style="font-size:0.72em; opacity:0.85;">Capítulos V y VI · pp. 24–31</span></div>
+      <div style="width:74px; height:3px; background:var(--grad-accent); border-radius:2px; margin:24px auto;"></div>
+      <div class="cover-meta">
+        <span class="badge b-blue">📚 Caps. V y VI · Libro base</span>
+        <span class="badge b-amber">⏱ 180 minutos</span>
+        <span class="badge b-purple">🎓 Nivel Preuniversitario</span>
+      </div>
+      <div style="margin-top:32px; font-size:.95rem; color:var(--text-muted); line-height:1.7;">
+        Fuentes: <em>Pensamiento Lógico-5</em> (pp. 24–31) · Copi &amp; Cohen (2007, §§ 1.5–1.7, 7.6–7.7, 8.4, 9.1–9.2) · Weston (2006, Cap. VI)
+      </div>
+      <div class="workshop-jump-bar">
+        <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+        <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 — PROPÓSITO -->
+  <div class="slide" data-sec="">
+    <div class="sbadge"><span class="dot"></span>Propósito de la clase</div>
+    <div class="slide-title">¿Qué vas a lograr hoy?</div>
+    <div class="slide-subtitle">Unimos el bloque deductivo (Cap. V) tras las láminas 16–26 con el análisis de textos multiargumentales (Cap. VI):</div>
+    <ul class="nlist mx-auto" style="max-width:880px;">
+      <li>
+        <span class="n">01</span>
+        <span>Superar «general → particular» y definir la deducción por la <span class="hi-g">necesidad lógica</span> de la conclusión respecto de las premisas (Cap. V, pp. 24–25).</span>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <span>Diferenciar con exactitud <strong>validez formal</strong>, <strong>verdad material</strong> y <strong>solidez</strong> (resolviendo la duda clásica sobre <em>Modus Ponens</em> con premisas falsas).</span>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <span>Aplicar <strong>MP, MT, SH, SD, Simp., Conj., Ad., Dilema y Reductio</strong>, refutar con <strong>analogía lógica</strong> (Copi § 8.4) y destrabar cadenas con <strong>reglas de reemplazo</strong> (Copi § 9.2).</span>
+      </li>
+      <li>
+        <span class="n">04</span>
+        <span>Distinguir razonamiento simple con tesis repetida de compuesto <strong>en cadena</strong> o <strong>yuxtapuesto</strong> (Cap. VI), resolver ambos Tetratlones y auditar cadenas en IA.</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SLIDE 3 — RECUPERACIÓN -->
+  <div class="slide slide-scroll" data-sec="Bloque 1 · Recuperación (0–12 min)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Activación · 0–12 min · Clases 5 y 6</div>
+    <div class="slide-title">Tres dudas críticas antes de empezar</div>
+    <div class="slide-subtitle">Haz clic en cada tarjeta para comprobar si distingues validez formal, verdad factual y compuestos</div>
+    <div class="click-cards">
+      <div class="cc" id="cc7-r1" onclick="toggleCC('cc7-r1')">
+        <div class="cc-q">1. Si un Modus Ponens tiene una premisa falsa, ¿sigue siendo válido?</div>
+        <div class="cc-a">
+          <span class="badge b-green">Sí, sigue siendo válido</span>
+          <div style="margin-top:8px;">
+            La validez juzga si <em>suponiendo verdaderas las premisas</em>, la conclusión sería forzosa. Por tener premisa falsa pierde <strong>solidez</strong>, pero su forma <span class="logic-inline">p → q, p ∴ q</span> sigue siendo válida.
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+      <div class="cc" id="cc7-r2" onclick="toggleCC('cc7-r2')">
+        <div class="cc-q">2. Si todas las proposiciones de un argumento son verdaderas, ¿es válido?</div>
+        <div class="cc-a">
+          <span class="badge b-pink">No necesariamente</span>
+          <div style="margin-top:8px;">
+            «Si Oruro está en el altiplano boliviano (V), está en Sudamérica (V); está en Sudamérica (V); ∴ está en el altiplano (V)» comete <strong>afirmación del consecuente</strong> (<span class="logic-inline">a → b, b ∴ a</span>).
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+      <div class="cc" id="cc7-r3" onclick="toggleCC('cc7-r3')">
+        <div class="cc-q">3. Si un párrafo repite la conclusión al principio y al final, ¿hay 2 argumentos?</div>
+        <div class="cc-a">
+          <span class="badge b-purple">No · Es simple</span>
+          <div style="margin-top:8px;">
+            Como aclara el Cap. VI (p. 28), solo hay <strong>compuesto argumentativo</strong> cuando se defienden <strong>dos o más conclusiones distintas</strong>, no al reiterar la misma tesis.
+          </div>
+        </div>
+        <div class="cc-hint">👆 Haz clic para revelar</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 — CAP. V NECESIDAD Y PROTOTIPOS -->
+  <div class="slide slide-scroll" data-sec="Bloque 2 · Deducción (Cap. V)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Cap. V · 12–30 min · Libro pp. 24–25</div>
+    <div class="slide-title">Deducción: necesidad inferencial y prototipos</div>
+    <div class="slide-subtitle">Lo definitorio es que sea imposible tener premisas verdaderas y conclusión falsa</div>
+    <div class="two-cols mt1" style="max-width:1100px; align-items:start;">
+      <div>
+        <table class="tbl" style="font-size:0.93rem;">
+          <thead><tr><th>Tipo</th><th>Dirección habitual</th><th>Garantía</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Inducción (Cap. III)</strong></td><td>Muestra → población</td><td>Apoyo <strong>probable</strong></td></tr>
+            <tr><td><strong>Analogía (Cap. IV)</strong></td><td>Caso origen → caso destino</td><td>Apoyo <strong>probable</strong></td></tr>
+            <tr><td><strong>Deducción (Cap. V)</strong></td><td>General → particular, particular → particular, o general → general</td><td>Derivación <strong>necesaria</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="bq mt1" style="border-left-color:var(--amber); font-size:0.9rem;">
+          «Hay tres cosas que nunca podemos aspirar a lograr con el razonamiento: la certeza absoluta, la precisión absoluta, la universalidad absoluta.» — <em>Charles S. Peirce</em> (citado en Salazar, p. 24).
+        </div>
+      </div>
+      <div class="one-col">
+        <div class="card" style="border-top:4px solid var(--accent);">
+          <div class="card-label">Prototipo V.1 · Freud (p. 25)</div>
+          <div class="card-body" style="font-size:0.93rem;">
+            Parte de una premisa universal sobre la agresividad instintiva en todo ser humano («<em>Homo homini lupus</em>») para concluir <em>por consiguiente</em> que el prójimo representa también tentación agresiva.
+          </div>
+        </div>
+        <div class="card" style="border-top:4px solid var(--purple);">
+          <div class="card-label" style="color:var(--purple);">Prototipo V.2 · Fromm (p. 25)</div>
+          <div class="card-body" style="font-size:0.93rem;">
+            Parte de la tendencia inherente a todos hombres y mujeres hacia el vínculo maternizante para concluir <em>(en consecuencia)</em> que la tesis de Freud sobre tendencias incestuosas infantiles es correcta.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 5 — VALIDEZ VS SOLIDEZ + INDICADORES -->
+  <div class="slide slide-scroll" data-sec="Bloque 2 · Validez y Solidez">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Cap. V · Copi §§ 1.6–1.7 · Láminas 20–22</div>
+    <div class="slide-title">Validez formal, verdad material y solidez</div>
+    <div class="slide-subtitle">Solo es sólido un argumento que combina <strong>forma válida</strong> + <strong>todas sus premisas verdaderas</strong></div>
+    <table class="tbl mt1 mx-auto" style="max-width:1080px; font-size:0.94rem;">
+      <thead>
+        <tr><th>Forma</th><th>Premisas</th><th>Conclusión</th><th>¿Válido?</th><th>¿Sólido?</th><th>Ejemplo didáctico</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Válida (MP)</strong></td><td>Verdaderas</td><td>Verdadera</td><td><span class="badge b-green">Sí</span></td><td><span class="badge b-green">Sí</span></td>
+          <td>Si 15 &gt; 10, entonces 15 &gt; 5. 15 &gt; 10. ∴ 15 &gt; 5.</td>
+        </tr>
+        <tr>
+          <td><strong>Válida (MP)</strong></td><td>Alguna falsa</td><td>Verdadera</td><td><span class="badge b-green">Sí</span></td><td><span class="badge b-amber">No</span></td>
+          <td>Si la Luna fuera de queso (F), orbitaría la Tierra (V). Es de queso (F). ∴ Orbita la Tierra (V).</td>
+        </tr>
+        <tr>
+          <td><strong>Válida (MP)</strong></td><td>Alguna falsa</td><td>Falsa</td><td><span class="badge b-green">Sí</span></td><td><span class="badge b-amber">No</span></td>
+          <td>Si todo psicólogo leyera la mente (F), nadie usaría entrevistas (F). La lee (F). ∴ Nadie usa entrevistas (F).</td>
+        </tr>
+        <tr>
+          <td><strong>Inválida (AC)</strong></td><td>Verdaderas</td><td>Verdadera</td><td><span class="badge b-pink">No</span></td><td><span class="badge b-pink">No</span></td>
+          <td>Si la UMSA está en La Paz (V), está en Bolivia (V). Está en Bolivia (V). ∴ Está en La Paz (V).</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="two-cols mt1" style="max-width:1080px;">
+      <div class="bq" style="border-left-color:var(--red); font-size:0.93rem;">
+        🟨 <strong>Anteceden a la conclusión:</strong> <em>por lo tanto, por consiguiente, en consecuencia, en resumen, de ahí que, luego</em>.
+      </div>
+      <div class="bq" style="border-left-color:var(--accent); font-size:0.93rem;">
+        🟨 <strong>Anteceden a las premisas:</strong> <em>porque, puesto que, dado que, ya que, pues</em>. (¡Atención en Skinner y Jung!).
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 6 — REGLAS DEDUCTIVAS Y ANALOGÍA LÓGICA -->
+  <div class="slide slide-scroll" data-sec="Bloque 3 · Reglas y Refutación">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Reglas · 30–55 min · Copi §§ 7.6, 8.4, 9.1 · Weston R. 24–29</div>
+    <div class="slide-title">Reglas deductivas, dilema, reductio y analogía lógica</div>
+    <div class="slide-subtitle">Combinar pasos válidos frente a afirmación del consecuente (<span class="logic-inline">p → q, q ∴ p</span>) y negación del antecedente (<span class="logic-inline">p → q, ¬p ∴ ¬q</span>)</div>
+    <div class="two-cols mt1" style="max-width:1120px; align-items:start;">
+      <div>
+        <table class="tbl" style="font-size:0.87rem;">
+          <thead><tr><th>Regla</th><th>Esquema</th><th>Precaución</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Modus Ponens / Tollens</strong></td><td><span class="logic-inline">p→q, p ∴ q</span> · <span class="logic-inline">p→q, ¬q ∴ ¬p</span></td><td><em>MT</em> sostiene la <em>reductio ad absurdum</em>.</td></tr>
+            <tr><td><strong>Silogismo Hipotético (SH)</strong></td><td><span class="logic-inline">p → q, q → r ∴ p → r</span></td><td>Concluye un condicional, no <span class="logic-inline">r</span> suelto.</td></tr>
+            <tr><td><strong>Silogismo Disyuntivo (SD)</strong></td><td><span class="logic-inline">p ∨ q, ¬p ∴ q</span></td><td>Con «o» inclusiva, tener <span class="logic-inline">p</span> no da <span class="logic-inline">¬q</span>.</td></tr>
+            <tr><td><strong>Simp. / Conj. / Adición</strong></td><td><span class="logic-inline">p ∧ q ∴ p</span> · <span class="logic-inline">p ∴ p ∨ q</span></td><td>Simp. requiere <span class="logic-inline">∧</span> como conector principal.</td></tr>
+            <tr><td><strong>Dilema constructivo</strong></td><td><span class="logic-inline">p∨q, p→r, q→s ∴ r∨s</span></td><td>Su validez no depende de si <span class="logic-inline">r, s</span> gustan.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="one-col">
+        <div class="card" style="border-top:4px solid var(--pink);">
+          <div class="card-label" style="color:var(--pink);">Analogía lógica refutatoria (Copi § 8.4)</div>
+          <div class="card-body" style="font-size:0.92rem;">
+            Refuta una <strong>forma inválida</strong> creando otro argumento con idéntica estructura, <strong>premisas verdaderas</strong> y <strong>conclusión falsa</strong>:<br>
+            «Si Luis nació en Oruro, nació en Bolivia; nació en Tarija y no en Oruro; ∴ no nació en Bolivia» (refuta <span class="logic-inline">p → q, ¬p ∴ ¬q</span>).
+          </div>
+        </div>
+        <div class="card" style="border-top:4px solid var(--green);">
+          <div class="card-label" style="color:var(--green);">Reductio ad absurdum (Weston R. 29)</div>
+          <div class="card-body" style="font-size:0.92rem;">
+            Para probar <span class="logic-inline">p</span>: asume <span class="logic-inline">¬p</span>, deriva <span class="logic-inline">q</span>, muestra <span class="logic-inline">¬q</span> y concluye <span class="logic-inline">p</span> por <em>Modus Tollens</em>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 7 — CAP. VI ARGUMENTACIONES MÚLTIPLES -->
+  <div class="slide slide-scroll" data-sec="Bloque 4 · Argumentaciones Múltiples">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Cap. VI · 55–72 min · Libro pp. 28–30 · Copi § 1.5</div>
+    <div class="slide-title">Compuestos argumentativos: en cadena frente a yuxtapuestos</div>
+    <div class="slide-subtitle">Cuenta cuántas conclusiones distintas se defienden y si alguna sirve como premisa de la siguiente</div>
+    <div class="grid g3 mt1" style="max-width:1120px;">
+      <div class="card" style="border-top:4px solid var(--accent);">
+        <div class="card-label">1. Simple con tesis reiterada</div>
+        <div class="card-title">Una sola conclusión</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          «Conclusión → Premisas → Nuevamente la conclusión» o «Premisas → Conclusión → Otras premisas» cuentan como <strong>1 argumento simple</strong> (p. 28).
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--purple);">
+        <div class="card-label" style="color:var(--purple);">2. Compuesto en cadena</div>
+        <div class="card-title">Conclusión intermedia</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          La conclusión del 1.º argumento actúa como premisa del 2.º.<br>
+          <em>Prototipo Bunge (p. 29):</em> 1.º orden invertido («intersección... puesto que conceptos de ambas»); 2.º «Por consiguiente, requiere ambas».
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--amber);">
+        <div class="card-label" style="color:var(--amber);">3. Compuesto yuxtapuesto</div>
+        <div class="card-title">Lado a lado en paralelo</div>
+        <div class="card-body" style="font-size:0.93rem;">
+          Dos o más argumentos corren paralelos sobre un mismo tema sin que una conclusión fundamente a la otra.<br>
+          <em>Prototipo Gardner (pp. 29–30):</em> dos mitos opuestos sobre el niño y la TV.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 8 — REGLAS DE REEMPLAZO Y SESGOS DE IA -->
+  <div class="slide slide-scroll" data-sec="Bloque 4 · Reemplazo y Sesgos IA">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Copi § 9.2 · 72–80 min · Equivalencias en cadena</div>
+    <div class="slide-title">Reglas de reemplazo y auditoría de cadenas en IA</div>
+    <div class="slide-subtitle">A diferencia de las reglas de inferencia (línea entera), el reemplazo sustituye <strong>subfórmulas</strong> equivalentes</div>
+    <div class="two-cols mt1" style="max-width:1120px; align-items:start;">
+      <div>
+        <table class="tbl" style="font-size:0.88rem;">
+          <thead><tr><th>Regla</th><th>Equivalencia</th><th>Ejemplo rápido</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Doble Negación (D.N.)</strong></td><td><span class="logic-inline">p ≡ ¬¬p</span></td><td>Destraba <span class="logic-inline">¬¬b → ¬c</span> hacia <span class="logic-inline">b → ¬c</span>.</td></tr>
+            <tr><td><strong>De Morgan (De M.)</strong></td><td><span class="logic-inline">¬(p∨q) ≡ ¬p∧¬q</span></td><td>Transforma <span class="logic-inline">¬(a∨c)→¬d</span> en <span class="logic-inline">(¬a∧¬c)→¬d</span>.</td></tr>
+            <tr><td><strong>Transposición (Trans.)</strong></td><td><span class="logic-inline">(p→q) ≡ (¬q→¬p)</span></td><td>Une <span class="logic-inline">a→b</span> y <span class="logic-inline">c→¬b</span> para lograr <span class="logic-inline">a→¬c</span>.</td></tr>
+            <tr><td><strong>Implicación (Impl.)</strong></td><td><span class="logic-inline">(p→q) ≡ (¬p∨q)</span></td><td>Traduce «no a o b» como condicional.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="one-col">
+        <div class="card" style="border-top:4px solid var(--pink);">
+          <div class="card-label" style="color:var(--pink);">Sesgos de IA en cadenas múltiples</div>
+          <div class="card-body" style="font-size:0.93rem;">
+            • <strong>Inversión en cadena:</strong> teniendo <span class="logic-inline">t → r → m</span> y el dato <span class="logic-inline">m</span>, afirma <span class="logic-inline">t</span>.<br>
+            • <strong>Eslabón inventado:</strong> desliza un término externo (<span class="logic-inline">r → c</span>) como si fuera consecuencia del texto.<br>
+            • <strong>Etiqueta falsa:</strong> llama «yuxtapuestos» a pasos encadenados por <span class="logic-inline">r</span>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 9 — DESCANSO -->
+  <div class="slide slide-break" data-sec="">
+    <div style="font-size:3rem; margin-bottom:16px;">☕</div>
+    <div class="cover-title" style="font-size:clamp(2.2rem,5vw,3.4rem);">Descanso · 10 minutos</div>
+    <p style="font-size:1.15rem; color:var(--text-secondary); margin-top:12px; max-width:600px;">
+      Al volver trabajaremos los <strong>90 minutos protegidos de práctica</strong>: Tetratlón V (Deducción), Tetratlón VI (Argumentaciones múltiples) y los 8 ejercicios críticos.
+    </p>
+    <div class="badge b-amber mt2">Cronómetro sugerido: 80–90 min</div>
+  </div>
+
+  <!-- SLIDE 10 — TALLER OVERVIEW -->
+  <div class="slide slide-scroll" data-sec="Taller · 90–180 min">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Taller · 90–180 min</div>
+    <div class="slide-title">Taller de ejercicios</div>
+    <div class="slide-subtitle">Tetratlones V y VI (pp. 25–27 y 30–31) y 8 ejercicios para desarrollar el pensamiento crítico</div>
+    <div class="workshop-jump-bar">
+      <button type="button" class="wjump-btn wjump-tetra" onclick="goToSection('sec-tetratlon')">📝 Tetratlón</button>
+      <button type="button" class="wjump-btn wjump-crit" onclick="goToSection('sec-critico')">🧠 Ejercicios para desarrollar el pensamiento crítico</button>
+    </div>
+    <div class="taller-grid mt2 mx-auto">
+      <div class="tc-card" style="border-top:4px solid var(--accent); cursor:pointer;" onclick="goToSection('sec-tetratlon')">
+        <div class="tc-time">90–110 min · Clic para ir</div>
+        <div class="tc-title">Tetratlón V — Deducción (pp. 25–27)</div>
+        <div class="tc-body">Piaget (1), Jung, Piaget (2) y Skinner (¡conector «porque» antes de premisa!).</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--purple); cursor:pointer;" onclick="goToSection('sec-tetratlon-vi')">
+        <div class="tc-time">110–132 min · Clic para ir</div>
+        <div class="tc-title">Tetratlón VI — Múltiples (pp. 30–31)</div>
+        <div class="tc-body">Ferrater Mora, Jung, Bunge y Fromm. Cadena frente a yuxtaposición y conteo de inferencias.</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--green); cursor:pointer;" onclick="goToSection('sec-critico')">
+        <div class="tc-time">132–162 min · Ejercicios 1–7</div>
+        <div class="tc-title">Reglas, cadenas y reemplazos</div>
+        <div class="tc-body">Solidez, MP/MT, SH/SD/Ad., analogía lógica refutatoria, simple vs. compuesto y De Morgan / Transposición.</div>
+      </div>
+      <div class="tc-card" style="border-top:4px solid var(--pink); cursor:pointer;" onclick="goToSection('sec-critico')">
+        <div class="tc-time">162–175 min · Ejercicio 8</div>
+        <div class="tc-title">Auditoría crítica de cadenas en IA</div>
+        <div class="tc-body">Identificar afirmación del consecuente en cadena, eslabones agregados y mala clasificación estructural.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN V.1 — Piaget (Psicología y epistemología) -->
+  <div id="sec-tetratlon" class="slide slide-scroll" data-sec="Tetratlón V · 1/4 (Deducción)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Tetratlón V · Ejercicio 1 · pp. 25–26</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Piaget: experiencia, transitividad lógica y deducción</div>
+    <div class="slide-subtitle">Jean Piaget · <em>Psicología y epistemología</em> (1975, pp. 41–42)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">pp. 25–26 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.96rem; line-height:1.66;">
+          «<span class="t-premise" id="t5_1-p">No hay duda de que todo conocimiento supone una intervención de la experiencia y parece innegable que, sin una manipulación de los objetos, el niño no llegaría a construir las correspondencias de uno por uno que le sirven para elaborar el número entero ni a descubrir que la suma de unos cuantos objetos es siempre la misma, cualquiera que sea su orden de enumeración, etc. Incluso una verdad como 2+2 = 4 y sobre todo la operación inversa 4 - 2 = 2 exige echar mano de la experiencia; y esto es también válido para la transitividad lógica elemental A = B, B = C, por tanto, A = C, que no se impone en absoluto de manera necesaria antes de los seis o siete años en el caso de las longitudes, etc., ni tampoco antes de los nueve años en el caso de los pesos. [...]</span> <span class="t-indicator" id="t5_1-i">En resumen</span>, <span class="t-conclusion" id="t5_1-c">podemos conceder a los partidarios de la experiencia que incluso las verdades lógicas y aritméticas más simples y generales se construyen con ayuda de aquélla, antes de dar lugar a una manipulación operatoria puramente deductiva.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t5_1')"><span>🎨</span> <span id="t5_1-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t5_1-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conector (Amarillo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Tipo (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (DEDUCCIÓN)</span><span>Cuatro consignas</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–b) Premisas (celeste), conclusión (rojo) y conector (amarillo)</strong>
+            <span><strong>Marcador macro:</strong> «En resumen» antecede a la tesis final sobre construcción con experiencia previa. <em>Nota:</em> «por tanto» aparece dentro del sub-ejemplo citado <span class="logic-inline">A = B, B = C ∴ A = C</span>.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Tipo de conector inferencial (resaltar con verde)</strong>
+            <span>• Conector que antecede a las premisas &nbsp;·&nbsp; <span class="t-choice-win" id="t5_1-g">Conector que antecede a la conclusión ✓</span></span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) ¿Por qué la conclusión sería necesaria y no sólo probable?</strong>
+            <span><em>En Salazar:</em> Parte del principio universal inicial («todo conocimiento supone experiencia») y subsume las verdades lógicas y aritméticas elementales bajo esa condición constructiva. <em>Matiz Copi:</em> sin esa regla universal previa, los casos infantiles parecerían inducción; el ejemplo citado <span class="logic-inline">A=B, B=C ∴ A=C</span> sí posee necesidad formal pura.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN V.2 — Jung (Exageración e instinto) -->
+  <div class="slide slide-scroll" data-sec="Tetratlón V · 2/4 (Deducción)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Tetratlón V · Ejercicio 2 · p. 26</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Jung: la exageración universal y el instinto</div>
+    <div class="slide-subtitle">Carl Gustav Jung · <em>Energía psíquica y esencia del sueño</em> (1954, pp. 191–192)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">p. 26 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.68;">
+          «<span class="t-premise" id="t5_2-p">La exageración es una peculiaridad humana extendida universalmente. Aun cuando cada uno con el mayor cuidado fundamente su reacción racionalmente, para lo cual siempre encontrará pretextos, el hecho de la exageración quedará en pie. (...) justamente en él se produce un proceso inconsciente, que transcurre sin intervención de la razón, y (...) no cumple la norma de la motivación razonable, o la sobrepuja. Ese fenómeno es tan uniforme y regular, que sólo cabe designarlo como instinto, si bien nadie querría reconocer como instintiva su manera de obrar en el caso respectivo.</span> Creo <span class="t-indicator" id="t5_2-i">por lo tanto</span> <span class="t-conclusion" id="t5_2-c">que el obrar humano está influido por el instinto en grado mucho más alto de lo que por lo general se supone, y que a este respecto estamos sujetos a múltiples engaños del juicio, como consecuencia de la exageración instintiva del punto de vista racional.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t5_2')"><span>🎨</span> <span id="t5_2-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t5_2-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conector (Amarillo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Tipo (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (DEDUCCIÓN)</span><span>Cuatro consignas</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–b) Premisas (celeste), conclusión (rojo) y conector (amarillo)</strong>
+            <span><strong>Premisas:</strong> universalidad de la exageración, origen inconsciente y designación como instinto. <strong>Conector:</strong> «por lo tanto» (tras el matiz autoral «Creo»). <strong>Conclusión:</strong> mayor influencia del instinto y engaños del juicio.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Tipo de conector inferencial (resaltar con verde)</strong>
+            <span>• Conector que antecede a las premisas &nbsp;·&nbsp; <span class="t-choice-win" id="t5_2-g">Conector que antecede a la conclusión ✓</span></span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) ¿Por qué la conclusión sería necesaria y no sólo probable?</strong>
+            <span><em>En Salazar:</em> Si todo ser humano exagera inconscientemente y tal fenómeno «sólo cabe designarlo como instinto», el obrar humano queda necesariamente sometido a esa influencia instintiva. <em>Matiz Copi:</em> la necesidad asume el paso definicional («instinto») y la premisa comparativa implícita sobre lo que «por lo general se supone».</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN V.3 — Piaget (Seis estudios de psicología) -->
+  <div class="slide slide-scroll" data-sec="Tetratlón V · 3/4 (Deducción)">
+    <div class="sbadge"><span class="dot" style="background:var(--accent)"></span>Tetratlón V · Ejercicio 3 · pp. 26–27</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Piaget: pensamiento hipotético-deductivo</div>
+    <div class="slide-subtitle">Jean Piaget · <em>Seis estudios de psicología</em> (1973, pp. 96–97)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--accent);">pp. 26–27 del libro</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.96rem; line-height:1.66;">
+          «<span class="t-premise" id="t5_3-p">Después de los once o doce años, el pensamiento formal se hace justamente posible, es decir, que las operaciones lógicas comienzan a ser transpuestas del plano de la manipulación concreta al plano de las meras ideas, expresadas en un lenguaje cualquiera (el lenguaje de las palabras o el de los símbolos matemáticos, etc.), pero sin el apoyo de la percepción, ni la experiencia, ni siquiera la creencia. Cuando decimos, en el ejemplo que acabamos de citar: «Edith tiene los cabellos más oscuros que Lili, etc.», presentamos, en abstracto, efectivamente, a tres personajes ficticios, que no son más que simples hipótesis para el pensamiento, y sobre estas hipótesis pedimos al niño que razone.</span> <span class="t-conclusion" id="t5_3-c">El pensamiento formal es, <span class="t-indicator" id="t5_3-i">por lo tanto</span>, «hipotético-deductivo», es decir, que es capaz de deducir las conclusiones que hay que sacar de puras hipótesis, y no sólo de una observación real. Sus conclusiones son válidas aun independientemente de su verdad de hecho</span>, y es por ello por lo que esa forma de pensamiento representa una dificultad y un trabajo mental mucho más grande que el pensamiento concreto.»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t5_3')"><span>🎨</span> <span id="t5_3-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t5_3-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión (Rojo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conector (Amarillo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Tipo (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (DEDUCCIÓN)</span><span>Cuatro consignas</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–b) Premisas (celeste), conclusión (rojo) y conector (amarillo)</strong>
+            <span><strong>Premisas:</strong> transposición de operaciones lógicas al plano de ideas puras e hipótesis ficticias («Edith... Lili»). <strong>Conector:</strong> «por lo tanto». <strong>Conclusión:</strong> carácter «hipotético-deductivo» y validez independiente de la verdad de hecho.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Tipo de conector inferencial (resaltar con verde)</strong>
+            <span>• Conector que antecede a las premisas &nbsp;·&nbsp; <span class="t-choice-win" id="t5_3-g">Conector que antecede a la conclusión ✓</span></span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) ¿Por qué la conclusión sería necesaria y no sólo probable?</strong>
+            <span>Deriva por <strong>necesidad definicional y conceptual</strong>: operar lógicamente sobre enunciados asumidos como simples hipótesis sin apoyo perceptual define justamente el pensamiento hipotético-deductivo, cuyas conclusiones son válidas con independencia de la verdad factual (Copi § 1.7).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN V.4 — Skinner -->
+  <div class="slide slide-scroll" data-sec="Tetratlón V · 4/4 (Deducción)">
+    <div class="sbadge"><span class="dot" style="background:var(--pink)"></span>Tetratlón V · Ejercicio 4 · p. 27 · ¡Orden invertido!</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Skinner: conciencia y contingencias verbales</div>
+    <div class="slide-subtitle">B. F. Skinner · <em>Sobre el Conductismo</em> (1977, p. 38)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--pink);">Orden invertido · p. 27</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:1.03rem; line-height:1.72;">
+          «<span class="t-conclusion" id="t5_4-c">La psicología moderna puede proclamar que está más allá de Platón cuando controla los ambientes de los cuales se dice que las personas son conscientes, pero no ha mejorado mucho su acceso a la conciencia misma</span>, <span class="t-indicator" id="t5_4-i">porque</span> <span class="t-premise" id="t5_4-p">no ha podido mejorar las contingencias verbales bajo las cuales se describen y conocen los sentimientos y estados de la mente.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t5_4')"><span>🎨</span> <span id="t5_4-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t5_4-legend" style="display:none; gap:0.8rem; font-size:0.78rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión primero (Rojo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conector (Amarillo)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisa después (Celeste)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(4,120,87,0.8); border-radius:2px;"></span> Tipo (Verde)</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN (DEDUCCIÓN)</span><span>¡Cuidado con la inercia!</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.72rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a–b) Conclusión (rojo), premisa (celeste) y conector (amarillo)</strong>
+            <span><strong>¡Orden invertido!</strong> La tesis evaluativa va primero («...no ha mejorado mucho su acceso a la conciencia misma»); después de «<strong>porque</strong>» aparece la premisa explicativa sobre las contingencias verbales.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Tipo de conector inferencial (resaltar con verde)</strong>
+            <span><span class="t-choice-win" id="t5_4-g">Conector que antecede a las premisas ✓</span> &nbsp;·&nbsp; Conector que antecede a la conclusión</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.7rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) ¿Por qué la conclusión sería necesaria y no sólo probable?</strong>
+            <span><em>En Salazar:</em> Bajo el principio conductista de que el acceso a los estados mentales depende de las contingencias verbales, al no mejorar estas se sigue necesariamente la conclusión. <em>Matiz Copi:</em> la oración deja implícita esa regla condicional puente (entimema); explicitándola adopta forma <em>Modus Ponens</em>.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VI.1 — Ferrater Mora -->
+  <div id="sec-tetratlon-vi" class="slide slide-scroll" data-sec="Tetratlón VI · 1/4 (Múltiples)">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón VI · Ejercicio 1 · p. 30</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Ferrater Mora: psicología autónoma y experimentación</div>
+    <div class="slide-subtitle">José Ferrater Mora · <em>Diccionario de filosofía</em> (p. 506)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--purple);">Cadena · p. 30</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.99rem; line-height:1.72;">
+          «(C) En realidad, <span class="t-premise" data-tetra="t6_1">casi todas las tendencias coinciden actualmente en la necesidad de constituir la psicología en ciencia independiente y autónoma</span> y, <span class="t-indicator" data-tetra="t6_1">por lo tanto</span>, <span class="t-intermediate" data-tetra="t6_1">en la necesidad de atenerse a los hechos psíquicos, a diferencia de los procesos fisiológicos y de los objetos metafísicos</span>. <span class="t-indicator" data-tetra="t6_1">De ahí que</span>, <span class="t-conclusion" data-tetra="t6_1">en general, la experimentación que representó anteriormente una dirección de la psicología opuesta a la absorción de lo psíquico en lo metafísico sea defendida hoy por todas las escuelas psicológicas.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t6_1')"><span>🎨</span> <span id="t6_1-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t6_1-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisa 1</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(109,40,217,0.75); border-radius:2px;"></span> Conclusión puente (C1=P2)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión 2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN VI</span><span>Cuatro consignas</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿En cadena o yuxtapuesto?</strong>
+            <span><strong>En cadena.</strong> La conclusión del primer paso (atenerse a hechos psíquicos) sirve enseguida como base del segundo paso tras «De ahí que».</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos razonamientos simples lo componen?</strong>
+            <span><strong>Dos (2) razonamientos simples</strong> enlazados por conclusión intermedia.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisa del primer razonamiento</strong>
+            <span>«casi todas las tendencias coinciden actualmente en la necesidad de constituir la psicología en ciencia independiente y autónoma».</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión del segundo razonamiento</strong>
+            <span>Que «en general, la experimentación... sea defendida hoy por todas las escuelas psicológicas».</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VI.2 — Jung -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VI · 2/4 (Múltiples)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón VI · Ejercicio 2 · p. 30</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Jung: vía del nirvana frente a naturaleza</div>
+    <div class="slide-subtitle">C. G. Jung · <em>Recuerdos, sueños, pensamientos</em> (p. 325)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--amber);">Yuxtapuesto · p. 30</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.99rem; line-height:1.72;">
+          «<span class="t-premise" data-tetra="t6_2">El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza</span> y, <span class="t-indicator" data-tetra="t6_2">por consiguiente</span>, <span class="t-conclusion" data-tetra="t6_2">quiere alcanzar en la meditación el estado de indiferencia y de vacío.</span> <span class="t-conclusion" data-tetra="t6_2">Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza</span>, <span class="t-indicator" data-tetra="t6_2">pues</span> <span class="t-premise" data-tetra="t6_2">todo ello constituye para mí prodigios indescriptibles. La naturaleza, el alma y la vida se me muestran como la divinidad manifestándose.</span>»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t6_2')"><span>🎨</span> <span id="t6_2-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t6_2-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas R1 y R2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusiones C1 y C2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN VI</span><span>¡Orden invertido en R2!</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--amber);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿En cadena o yuxtapuesto?</strong>
+            <span><strong>Yuxtapuesto.</strong> Contrasta en paralelo («Yo, por el contrario») dos posturas independientes; C1 no es premisa de R2.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos razonamientos simples lo componen?</strong>
+            <span><strong>Dos (2) razonamientos simples</strong> contrastados (confirmado por el Pentatlón VIII, ej. 5, p. 38).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisa del primer razonamiento</strong>
+            <span>«El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza».</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión del segundo razonamiento</strong>
+            <span>Va <strong>antes</strong> de «pues»: perseverar en la concepción viva de la naturaleza e imágenes psíquicas y no querer liberarse de hombres, sí mismo ni naturaleza.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VI.3 — Bunge -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VI · 3/4 (Múltiples)">
+    <div class="sbadge"><span class="dot" style="background:var(--purple)"></span>Tetratlón VI · Ejercicio 3 · p. 31</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Bunge: positivismo y conductismo oscurantista</div>
+    <div class="slide-subtitle">Mario Bunge · <em>Ser, saber, hacer</em> (2002, p. 96)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--purple);">Cadena · p. 31</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.93rem; line-height:1.64;">
+          «Otro claro ejemplo de interacción entre psicología y filosofía es el conductismo. En efecto, <span class="t-premise" data-tetra="t6_3">la filosofía inherente a esta escuela es el positivismo clásico de Comte, Mill y Mach. El positivismo es fenomenista, es decir, se circunscribe a la descripción del comportamiento aparente.</span> <span class="t-indicator" data-tetra="t6_3">Por consiguiente</span>, <span class="t-intermediate" data-tetra="t6_3">el conductismo a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa.</span> <span class="t-indicator" data-tetra="t6_3">Por estos cuatro motivos</span>, <span class="t-conclusion" data-tetra="t6_3">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo.</span> Sin embargo, estos defectos no les impidieron a Watson, Skinner y otros hacer importantes descubrimientos en el campo de la memoria y del aprendizaje, así como mejorar el rigor en la experimentación psicológica e inaugurar la terapia del comportamiento, que, aunque limitada, es exitosa.»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t6_3')"><span>🎨</span> <span id="t6_3-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t6_3-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisa R1</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(109,40,217,0.75); border-radius:2px;"></span> Conclusión puente (a–d)</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusión 2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN VI</span><span>Salvedad «Sin embargo»</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--purple);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿En cadena o yuxtapuesto?</strong>
+            <span><strong>En cadena.</strong> Fenomenismo → 4 rasgos a–d («Por consiguiente») → conductismo oscurantista («Por estos cuatro motivos»). Confirmado en Pentatlón VIII, ej. 3.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos razonamientos simples lo componen?</strong>
+            <span><strong>Dos (2) eslabones principales</strong> encadenados (precedidos de un encuadre temático y cerrados con una concesión histórica con «Sin embargo»).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisa del primer razonamiento</strong>
+            <span>La filosofía inherente al conductismo es el positivismo clásico fenomenista limitado al comportamiento aparente.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión del segundo razonamiento</strong>
+            <span>«el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo».</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TETRATLÓN VI.4 — Fromm -->
+  <div class="slide slide-scroll" data-sec="Tetratlón VI · 4/4 (Múltiples)">
+    <div class="sbadge"><span class="dot" style="background:var(--amber)"></span>Tetratlón VI · Ejercicio 4 · p. 31</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem);">Fromm: libertad, agresión y prejuicio</div>
+    <div class="slide-subtitle">Erich Fromm · <em>Anatomía de la destructividad humana</em> (1998, p. 195)</div>
+    <div class="ex-container">
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>FRAGMENTO ORIGINAL</span><span style="color:var(--amber);">Yuxtapuesto · p. 31</span></div>
+        <div class="ex-case-body" style="font-style:italic; font-size:0.97rem; line-height:1.7;">
+          «<span class="t-premise" data-tetra="t6_4">Siendo condición del desarrollo integral del organismo humano, la libertad es un interés biológico capital del hombre, y las amenazas a su libertad suscitan la agresión defensiva al igual que todas las demás amenazas a sus intereses vitales.</span> <span class="t-conclusion" data-tetra="t6_4">¿Es sorprendente <span class="t-indicator" data-tetra="t6_4">entonces</span> que la agresión y la violencia sigan produciéndose en un mundo donde la mayoría está privada de libertad, sobre todo en los países llamados subdesarrollados?</span> Los que están en el poder -o sea los blancos- tal vez se mostraran menos sorprendidos e indignados si no estuvieran acostumbrados a considerar que <span class="t-premise" data-tetra="t6_4">los amarillos, los morenos y los negros no son personas</span> y <span class="t-indicator" data-tetra="t6_4">por lo tanto</span> <span class="t-conclusion" data-tetra="t6_4">no deberían reaccionar como personas</span>.»
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:auto; padding-top:0.8rem; border-top:1px solid var(--border);">
+          <button class="ex-sol-btn" onclick="toggleTetraMark('t6_4')"><span>🎨</span> <span id="t6_4-btn-text">Mostrar Marcación Analítica</span></button>
+        </div>
+        <div id="t6_4-legend" style="display:none; gap:0.75rem; font-size:0.76rem; font-family:var(--font-mono); flex-wrap:wrap;">
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(37,99,235,0.7); border-radius:2px;"></span> Premisas R1 y R2</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(220,38,38,0.7); border-radius:2px;"></span> Conclusiones</span>
+          <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; background:rgba(245,158,11,0.8); border-radius:2px;"></span> Conectores</span>
+        </div>
+      </div>
+      <div class="ex-panel">
+        <div class="ex-source-header"><span>ANÁLISIS DEL TETRATLÓN VI</span><span>Pregunta retórica + sub-inferencia</span></div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem; font-size:0.91rem;">
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--amber);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">a) ¿En cadena o yuxtapuesto?</strong>
+            <span><strong>Yuxtapuesto.</strong> R1 explica por qué surge violencia ante la falta de libertad; R2 analiza psicológicamente la inferencia racista atribuida a quienes gobiernan. C1 no entra como premisa de R2.</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--accent);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">b) ¿Cuántos razonamientos simples lo componen?</strong>
+            <span><strong>Dos (2) razonamientos simples.</strong></span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--green);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">c) Premisa del primer razonamiento</strong>
+            <span>La libertad es interés biológico capital y toda amenaza a ella suscita agresión defensiva (más el dato de privación en países subdesarrollados).</span>
+          </div>
+          <div style="background:var(--bg-subtle); padding:0.68rem 0.9rem; border-radius:6px; border-left:3px solid var(--red);">
+            <strong style="display:block; font-family:var(--font-mono); font-size:0.78rem;">d) Conclusión del segundo razonamiento</strong>
+            <span>«no deberían reaccionar como personas» (conclusión interna del prejuicio analizado por Fromm tras «por lo tanto»).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 1 — Necesidad lógica, verdad material y solidez -->
+  <div id="sec-critico" class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 1/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 1/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Necesidad lógica, verdad material y solidez</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 1 · Necesidad, verdad y solidez (Cap. V) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 1</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Examina atentamente estos dos argumentos breves y las distinciones trabajadas entre la clase 5 y el capítulo V del libro base (pp. 24–25):</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Argumento I:</strong> «Si la Luna estuviera hecha de mármol (<span class="logic-inline">p</span>), entonces orbitaría alrededor de la Tierra (<span class="logic-inline">q</span>). La Luna está hecha de mármol (<span class="logic-inline">p</span>). Por lo tanto, la Luna orbita alrededor de la Tierra (<span class="logic-inline">q</span>).» <em>(Dato fáctico: <span class="logic-inline">p</span> es falsa y <span class="logic-inline">q</span> es verdadera; en la implicación material, <span class="logic-inline">F → V</span> es verdadera).</em></li>
+          <li style="margin-bottom:0.3rem;"><strong>Argumento II:</strong> «Si Oruro se encuentra en el altiplano boliviano (<span class="logic-inline">a</span>), entonces Oruro se encuentra en Sudamérica (<span class="logic-inline">b</span>). Oruro se encuentra en Sudamérica (<span class="logic-inline">b</span>). Por lo tanto, Oruro se encuentra en el altiplano boliviano (<span class="logic-inline">a</span>).» <em>(Dato fáctico: <span class="logic-inline">a</span>, <span class="logic-inline">b</span> y <span class="logic-inline">a → b</span> son todas proposiciones verdaderas).</em></li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Evalúa por separado si la forma garantiza que de premisas verdaderas no pueda salir una conclusión falsa (validez) y si las premisas son además verdaderas en la realidad (solidez).</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e1-a" onclick="switchExTab(1, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e1-b" onclick="switchExTab(1, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e1-c" onclick="switchExTab(1, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e1-d" onclick="switchExTab(1, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e1-a">
+            <div class="ex-q-statement">¿Cómo se evalúa lógicamente el Argumento I?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Es formalmente inválido, porque utiliza como segunda premisa un enunciado astronómico claramente falso.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Es formalmente válido por <em>Modus Ponens</em>, aunque no es sólido porque su segunda premisa es falsa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Es formalmente válido y además sólido, porque aplica <em>Modus Ponens</em> y llega a una conclusión verdadera.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Es un argumento analógico débil, pues compara un supuesto imaginario con un movimiento orbital real.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-a" onclick="toggleExSol(1, 'a')">
+              <span>💡</span> <span id="btn-lbl-e1-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Argumento I tiene la forma <strong>válida</strong> <em>Modus Ponens</em> (<span class="logic-inline">p → q</span>, <span class="logic-inline">p</span> ∴ <span class="logic-inline">q</span>), por lo que si sus premisas fuesen verdaderas la conclusión sería forzosa; sin embargo, <strong>no es sólido</strong> porque la premisa <span class="logic-inline">p</span> («la Luna está hecha de mármol») es falsa en la realidad (Copi &amp; Cohen, § 1.7, pp. 74–78). A confunde validez formal con verdad material; C supone solidez pese a la premisa falsa; D lo clasifica erróneamente como analogía.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-b">
+            <div class="ex-q-statement">¿Cómo se evalúa lógicamente el Argumento II?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Es deductivamente válido, porque todas las proposiciones particulares que contiene son verdaderas en los hechos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Es válido y sólido a la vez, ya que tanto sus dos premisas como la conclusión describen datos ciertos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Es formalmente inválido por afirmar el consecuente, aunque sus tres proposiciones resulten verdaderas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Es válido por <em>Modus Tollens</em>, porque la segunda premisa confirma geográficamente el alcance de la primera.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-b" onclick="toggleExSol(1, 'b')">
+              <span>💡</span> <span id="btn-lbl-e1-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Argumento II comete <strong>afirmación del consecuente</strong> (<span class="logic-inline">a → b</span>, <span class="logic-inline">b</span> ∴ <span class="logic-inline">a</span>), forma deductiva <strong>inválida</strong> aunque todas sus proposiciones aisladas resulten verdaderas en los hechos. Un argumento inválido nunca es sólido. A, B y D confunden proposiciones verdaderas con forma válida.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-c">
+            <div class="ex-q-statement">¿Por qué el capítulo V de <em>Pensamiento Lógico-5</em> considera insuficiente definir la deducción solo como «ir de lo general a lo particular»?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-c-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque existen deducciones con otros niveles de generalidad y lo decisivo es la derivación necesaria.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque un argumento deductivo típico requiere partir de una muestra estadística ya verificada.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque la deducción exige que la conclusión tenga menor extensión verbal que sus premisas iniciales.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque la definición tradicional confunde los ejemplos retóricos con el diseño experimental de campo.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-c" onclick="toggleExSol(1, 'c')">
+              <span>💡</span> <span id="btn-lbl-e1-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El capítulo V (<em>Pensamiento Lógico-5</em>, pp. 24–25) precisa que existen deducciones válidas de particular a particular o entre universales; lo definitorio de la deducción es la <strong>necesidad lógica</strong> de la derivación y no el mero descenso de generalidad. B, C y D describen criterios improcedentes.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e1-d">
+            <div class="ex-q-statement">¿En cuál de las siguientes oraciones la expresión resaltada es un conector que antecede a las premisas?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e1-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>«El estudiante omitió un requisito formal; <strong>por lo tanto</strong>, su argumento debe revisarse desde el inicio.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>«El grupo compartió la práctica de recuperación; <strong>en consecuencia</strong>, el pronóstico sigue siendo probable.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>«Todas las premisas encadenadas se cumplieron; <strong>por consiguiente</strong>, la conclusión queda justificada con rigor.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e1-d-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>«La conclusión deductiva no queda asegurada, <strong>porque</strong> la segunda premisa carece de respaldo suficiente.»</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e1-d" onclick="toggleExSol(1, 'd')">
+              <span>💡</span> <span id="btn-lbl-e1-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e1-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«Porque» introduce la premisa (<em>la segunda premisa carece de respaldo suficiente</em>) después de enunciar la conclusión (<em>la conclusión deductiva no queda asegurada</em>), igual que en el ejercicio 4 del Tetratlón V (Skinner, p. 27). «Por lo tanto», «en consecuencia» y «por consiguiente» anteceden a la conclusión.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 2 — Simbolizar y distinguir MP, MT y las dos trampas del condicional -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 2/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 2/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Simbolizar y distinguir MP, MT y las dos trampas del condicional</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 1 · MP, MT y trampas condicionales · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 2</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Un taller preuniversitario fija esta regla de funcionamiento explícita mediante el siguiente diccionario:</p>
+          <p style="margin-bottom:0.55rem;"><span class="logic-inline">p</span>: «el estudiante entrega la guía diagnóstica en el plazo fijado» · <span class="logic-inline">q</span>: «el estudiante recibe retroalimentación escrita el viernes».</p>
+          <p style="margin-bottom:0.55rem;">Se acepta como premisa conocida la <strong>Regla 1:</strong> «Si el estudiante entrega la guía diagnóstica en el plazo fijado, entonces recibe retroalimentación escrita el viernes» (<span class="logic-inline">p → q</span>).</p>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Antes de responder cada inciso, escribe el esquema simbólico de la premisa observada junto a <span class="logic-inline">p → q</span> y verifica si coincide con una regla válida o con una forma inválida.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e2-a" onclick="switchExTab(2, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e2-b" onclick="switchExTab(2, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e2-c" onclick="switchExTab(2, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e2-d" onclick="switchExTab(2, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e2-a">
+            <div class="ex-q-statement">Si sabemos además que <span class="logic-inline">p</span> («Camila entregó la guía diagnóstica en el plazo fijado»), ¿qué se sigue necesariamente desde la Regla 1 y qué principio lo justifica?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Se sigue <span class="logic-inline">¬q</span> mediante <em>Modus Tollens</em>, porque el dato <span class="logic-inline">p</span> cancela cualquier revisión posterior.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Se sigue <span class="logic-inline">q → p</span> mediante <em>Silogismo Hipotético</em>, invirtiendo la dirección original del condicional dado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Se sigue <span class="logic-inline">q</span> mediante <em>Modus Ponens</em>, aplicando directamente la Regla 1 al dato sobre Camila.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Se sigue <span class="logic-inline">p ∧ ¬q</span> mediante <em>Conjunción</em>, al unir el cumplimiento de Camila con el calendario.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-a" onclick="toggleExSol(2, 'a')">
+              <span>💡</span> <span id="btn-lbl-e2-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Premisas: <span class="logic-inline">p → q</span> y <span class="logic-inline">p</span>. Por <em>Modus Ponens</em> (MP) se deduce necesariamente <span class="logic-inline">q</span> (Weston, regla 24, pp. 80–82; Copi &amp; Cohen, § 9.1). A aplica mal MT; B invierte el condicional; D conjuga una negación injustificada.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-b">
+            <div class="ex-q-statement">Si observamos <span class="logic-inline">q</span> («Diego recibió retroalimentación escrita el viernes», lo cual también ocurre cuando alguien asiste a tutoría presencial) y alguien concluye <span class="logic-inline">p</span> a partir únicamente de <span class="logic-inline">p → q</span> y <span class="logic-inline">q</span>, ¿cómo se evalúa ese paso?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-b-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Incurre en afirmación del consecuente (<span class="logic-inline">p → q</span>, <span class="logic-inline">q</span> ∴ <span class="logic-inline">p</span>), forma inválida aunque <span class="logic-inline">q</span> sea cierto.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Realiza un <em>Modus Ponens</em> válido, pues confirmar el consecuente permite remontarse al antecedente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Ejecuta un <em>Modus Tollens</em> indirecto, ya que compara la recepción de notas con el plazo fijado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Refuta la Regla 1 mostrando que la condición <span class="logic-inline">p</span> es incompatible con recibir notas ese día viernes.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-b" onclick="toggleExSol(2, 'b')">
+              <span>💡</span> <span id="btn-lbl-e2-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">De <span class="logic-inline">p → q</span> y <span class="logic-inline">q</span> no se sigue <span class="logic-inline">p</span>: Diego pudo recibir retroalimentación por otra vía (la tutoría presencial mencionada). Concluir <span class="logic-inline">p</span> comete <strong>afirmación del consecuente</strong> (Copi &amp; Cohen, § 8.4, pp. 348–350). B confunde consecuente con antecedente; C invoca MT sin tener <span class="logic-inline">¬q</span>; D deduce falsedad sin base.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-c">
+            <div class="ex-q-statement">Si observamos <span class="logic-inline">¬q</span> («Mateo no recibió retroalimentación escrita el viernes»), ¿qué conclusión es deductivamente necesaria a partir de <span class="logic-inline">p → q</span> y <span class="logic-inline">¬q</span>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>«Mateo recibió ayuda oral» (<span class="logic-inline">q ∨ ¬q</span>), obtenido por <em>Adición</em> sin emplear la primera premisa del caso.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>«Mateo decidió abandonar la materia» (<span class="logic-inline">¬p ∧ ¬q</span>), inferido por <em>Simplificación</em> de la regla dada.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>«Si Mateo entrega tarde, aprobará» (<span class="logic-inline">¬p → q</span>), derivado por <em>Silogismo Disyuntivo</em> directo del texto.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-c-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>«Mateo no entregó la guía diagnóstica en el plazo fijado» (<span class="logic-inline">¬p</span>), por <em>Modus Tollens</em>.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-c" onclick="toggleExSol(2, 'c')">
+              <span>💡</span> <span id="btn-lbl-e2-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Premisas: <span class="logic-inline">p → q</span> y <span class="logic-inline">¬q</span>. Negar el consecuente obliga a negar el antecedente: <span class="logic-inline">¬p</span> por <em>Modus Tollens</em> (Weston, regla 25, pp. 82–84). A, B y C inventan conectivas o proposiciones ajenas al diccionario y a las premisas.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e2-d">
+            <div class="ex-q-statement">Si alguien deduce <span class="logic-inline">¬q</span> a partir de <span class="logic-inline">p → q</span> y <span class="logic-inline">¬p</span> («Sofía no entregó la guía en el plazo fijado»), ¿qué valuación de verdad exhibe el contramodelo que prueba la invalidez de su razonamiento?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e2-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span><span class="logic-inline">p = V</span> y <span class="logic-inline">q = V</span>, porque vuelve verdaderas ambas premisas mientras anula la forma condicional.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span><span class="logic-inline">p = F</span> y <span class="logic-inline">q = V</span>, porque hace verdaderas <span class="logic-inline">p → q</span> y <span class="logic-inline">¬p</span>, pero vuelve falsa la conclusión <span class="logic-inline">¬q</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span><span class="logic-inline">p = V</span> y <span class="logic-inline">q = F</span>, porque vuelve falsa la Regla 1 junto con la segunda premisa observada en Sofía.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e2-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span><span class="logic-inline">p = F</span> y <span class="logic-inline">q = F</span>, porque hace verdaderas tanto las premisas como la conclusión final sobre Sofía.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e2-d" onclick="toggleExSol(2, 'd')">
+              <span>💡</span> <span id="btn-lbl-e2-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e2-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La inferencia comete <strong>negación del antecedente</strong> (<span class="logic-inline">p → q</span>, <span class="logic-inline">¬p</span> ∴ <span class="logic-inline">¬q</span>). Con <span class="logic-inline">p = F</span> y <span class="logic-inline">q = V</span>, ambas premisas son verdaderas (<span class="logic-inline">p → q</span> es <span class="logic-inline">F → V = V</span> y <span class="logic-inline">¬p</span> es <span class="logic-inline">V</span>), mientras la conclusión <span class="logic-inline">¬q</span> resulta falsa (<span class="logic-inline">F</span>). Las demás valuaciones no exhiben <span class="logic-inline">premisas V / conclusión F</span>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 3 — Cadenas deductivas y prueba en pocos pasos -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 3/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 3/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Cadenas deductivas y prueba en pocos pasos</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 2 · Pruebas en varios pasos · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 3</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Una práctica supervisada en Psicología define las siguientes proposiciones (con <span class="logic-inline">∨</span> inclusiva):</p>
+          <p style="margin-bottom:0.55rem;"><span class="logic-inline">a</span>: «el protocolo aprueba revisión ética» · <span class="logic-inline">b</span>: «se habilita el piloto» · <span class="logic-inline">c</span>: «se recogen registros anónimos» · <span class="logic-inline">d</span>: «hay docente de guardia» · <span class="logic-inline">e</span>: «la toma de datos se reprograma».</p>
+          <p style="margin-bottom:0.55rem;">Se asumen estas cuatro premisas:</p>
+          <ol style="margin:0.4rem 0 0.65rem 1.35rem; line-height:1.55;">
+          <li><span class="logic-inline">a → b</span></li>
+          <li><span class="logic-inline">b → c</span></li>
+          <li><span class="logic-inline">¬c ∧ d</span></li>
+          <li><span class="logic-inline">a ∨ e</span></li>
+          </ol>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Numera los pasos nuevos a partir de la línea 5, anotando a la derecha qué líneas anteriores usaste y con qué regla elemental.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e3-a" onclick="switchExTab(3, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e3-b" onclick="switchExTab(3, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e3-c" onclick="switchExTab(3, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e3-d" onclick="switchExTab(3, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e3-a">
+            <div class="ex-q-statement">Al combinar las líneas 1 y 2 (<span class="logic-inline">a → b</span> y <span class="logic-inline">b → c</span>), ¿qué línea se deduce y con qué regla?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Se deduce <span class="logic-inline">a ∧ b</span> por <em>Conjunción</em> al integrar el inicio de la primera regla con <span class="logic-inline">b</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Se deduce <span class="logic-inline">c</span> por <em>Modus Ponens</em> tras eliminar el término medio compartido <span class="logic-inline">b</span> entre premisas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Se deduce <span class="logic-inline">b ∨ c</span> por <em>Silogismo Disyuntivo</em> al reunir los dos consecuentes disponibles en lista.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-a-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Se deduce <span class="logic-inline">a → c</span> por <em>Silogismo Hipotético</em> al enlazar los condicionales mediante <span class="logic-inline">b</span>.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-a" onclick="toggleExSol(3, 'a')">
+              <span>💡</span> <span id="btn-lbl-e3-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">De <span class="logic-inline">a → b</span> y <span class="logic-inline">b → c</span> se sigue <span class="logic-inline">a → c</span> por <strong>Silogismo Hipotético (SH)</strong> (Weston, regla 26, pp. 84–86; Copi &amp; Cohen, § 9.1). B afirma <span class="logic-inline">c</span> sin tener <span class="logic-inline">a</span>; A y C alteran la conectiva a conjunción o disyunción.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-b">
+            <div class="ex-q-statement">¿Qué secuencia completa correctamente una prueba formal válida desde las premisas 1–4 hasta concluir <span class="logic-inline">e</span>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>5. <span class="logic-inline">a → c</span> (SH 1,2); 6. <span class="logic-inline">d</span> (Simp 3); 7. <span class="logic-inline">¬a</span> (MT 5,6); 8. <span class="logic-inline">e</span> (SD 4,7).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>5. <span class="logic-inline">a → c</span> (SH 1,2); 6. <span class="logic-inline">¬c</span> (Simp 3); 7. <span class="logic-inline">¬a</span> (MT 5,6); 8. <span class="logic-inline">e</span> (SD 4,7).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>5. <span class="logic-inline">b ∧ c</span> (Conj 1,2); 6. <span class="logic-inline">¬c</span> (Simp 3); 7. <span class="logic-inline">¬b</span> (SD 5,6); 8. <span class="logic-inline">e</span> (Ad 7).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>5. <span class="logic-inline">a → c</span> (SH 1,2); 6. <span class="logic-inline">¬c</span> (Simp 3); 7. <span class="logic-inline">a</span> (MP 5,6); 8. <span class="logic-inline">e</span> (Conj 4,7).</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-b" onclick="toggleExSol(3, 'b')">
+              <span>💡</span> <span id="btn-lbl-e3-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Secuencia exacta y válida: (5) <span class="logic-inline">a → c</span> por SH (1, 2); (6) <span class="logic-inline">¬c</span> por Simplificación (3); (7) <span class="logic-inline">¬a</span> por <em>Modus Tollens</em> (5, 6); (8) <span class="logic-inline">e</span> por <em>Silogismo Disyuntivo</em> (4, 7). A toma <span class="logic-inline">d</span> en el paso 6 y bloquea <em>MT</em>; C inventa <span class="logic-inline">b ∧ c</span>; D afirma <span class="logic-inline">a</span> desde <span class="logic-inline">¬c</span> violando <span class="logic-inline">MT</span>.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-c">
+            <div class="ex-q-statement">Supón otro escenario independiente donde solo conoces <span class="logic-inline">a ∨ e</span> (con «o» inclusiva) y el hecho <span class="logic-inline">a</span> («el protocolo aprueba revisión ética»). ¿Qué permite afirmar el <em>Silogismo Disyuntivo</em> respecto a <span class="logic-inline">e</span>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Que <span class="logic-inline">¬a</span> se sigue por <em>Adición</em> cuando las dos alternativas de la premisa son compatibles.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Que <span class="logic-inline">¬e</span> queda demostrado de manera necesaria apenas se confirma el primer miembro <span class="logic-inline">a</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Nada sobre <span class="logic-inline">e</span>, porque la disyunción inclusiva admite ambos términos verdaderos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Que la toma de datos se reprogramó (<span class="logic-inline">e</span>) y al mismo tiempo quedó prohibida la revisión ética.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-c" onclick="toggleExSol(3, 'c')">
+              <span>💡</span> <span id="btn-lbl-e3-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Con disyunción <strong>inclusiva</strong> (<span class="logic-inline">a ∨ e</span>), saber <span class="logic-inline">a</span> ya hace verdadera toda la disyunción sin importar si <span class="logic-inline">e</span> es verdadera o falsa (Weston, regla 27, pp. 86–87). Nada puede concluirse sobre <span class="logic-inline">e</span> ni sobre <span class="logic-inline">¬e</span>.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e3-d">
+            <div class="ex-q-statement">A partir de haber demostrado únicamente <span class="logic-inline">d</span> («hay docente de guardia»), ¿qué inferencia aplica válidamente la regla de <em>Adición</em> (<span class="logic-inline">Ad.</span>)?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e3-d-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Inferir <span class="logic-inline">d ∨ e</span>, porque si <span class="logic-inline">d</span> es verdadero, su disyunción inclusiva completa también resulta cierta.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Inferir <span class="logic-inline">¬e</span>, porque la presencia del docente en sala hace innecesario reprogramar la sesión.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Inferir <span class="logic-inline">d ∧ b</span>, ya que ambos requisitos forman parte de la organización general del taller.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e3-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Inferir <span class="logic-inline">a ∧ ¬c</span>, combinando la supervisión en sala con los datos anónimos todavía ausentes.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e3-d" onclick="toggleExSol(3, 'd')">
+              <span>💡</span> <span id="btn-lbl-e3-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e3-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La regla de <strong>Adición (<span class="logic-inline">Ad.</span>)</strong> permite derivar <span class="logic-inline">d ∨ e</span> a partir de <span class="logic-inline">d</span> (Copi &amp; Cohen, § 9.1, p. 374), porque una disyunción inclusiva es verdadera cuando al menos una de sus ramas es verdadera. B, C y D agregan afirmaciones o negaciones sin premisa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 4 — Analogía lógica refutatoria, *reductio* y dilema -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 4/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 4/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Analogía lógica refutatoria, <em>reductio</em> y dilema</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 2 · Analogía lógica, reductio y dilema · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 4</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Considera este razonamiento <strong>R</strong> y los procedimientos deductivos expuestos en Copi y Cohen (§ 8.4, pp. 346–351) y Weston (cap. VI, reglas 28–29, pp. 88–91):</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Razonamiento R:</strong> «Si un estudiante domina las tablas de verdad (<span class="logic-inline">m</span>), entonces reconoce con facilidad una tautología (<span class="logic-inline">t</span>). Lucía no domina las tablas de verdad (<span class="logic-inline">¬m</span>). Por lo tanto, Lucía no reconoce con facilidad una tautología (<span class="logic-inline">¬t</span>).»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Separa la analogía probable entre fenómenos (capítulo IV) de la <em>analogía lógica</em> usada en deducción para refutar una forma inválida (construir otro argumento de idéntica forma con premisas verdaderas y conclusión falsa).</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e4-a" onclick="switchExTab(4, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e4-b" onclick="switchExTab(4, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e4-c" onclick="switchExTab(4, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e4-d" onclick="switchExTab(4, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e4-a">
+            <div class="ex-q-statement">¿Qué argumento refuta a R correctamente mediante una analogía lógica?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-a-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>«Si Luis nació en Oruro, nació en Bolivia; nació en Tarija y no en Oruro; luego no nació en Bolivia.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>«Si Lucía domina tablas, reconoce tautologías; las reconoce; por lo tanto, domina las tablas.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>«Si un texto es cuento, tiene narrador; este texto no es cuento; luego probablemente es ensayo.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>«Otra estudiante parecida a Lucía practicó tres guías y mejoró; luego Lucía mejorará pronto.»</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-a" onclick="toggleExSol(4, 'a')">
+              <span>💡</span> <span id="btn-lbl-e4-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La forma de R es <span class="logic-inline">m → t, ¬m ∴ ¬t</span>. Una refutación por <strong>analogía lógica</strong> (Copi &amp; Cohen, § 8.4, pp. 346–348) exhibe un argumento de <strong>idéntica forma</strong> con premisas verdaderas (<span class="logic-inline">Si Luis nació en Oruro, nació en Bolivia</span> = <span class="logic-inline">V</span>; <span class="logic-inline">nació en Tarija y no en Oruro</span> = <span class="logic-inline">V</span>) y conclusión falsa (<span class="logic-inline">no nació en Bolivia</span> = <span class="logic-inline">F</span>). B cambia la forma; C introduce «probablemente»; D describe una analogía empírica.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-b">
+            <div class="ex-q-statement">En contraste con las analogías del capítulo IV, ¿qué establece la analogía lógica del inciso anterior?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Que las notas de Lucía serán probablemente bajas al comparar su curso con otra cohorte previa similar.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Que una regla condicional pierde su fuerza lógica cuando la segunda premisa contiene una expresión negativa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Que Oruro y las tablas de verdad poseen atributos materiales semejantes en la experiencia cotidiana real.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-b-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Que la forma de R (<span class="logic-inline">m → t, ¬m ∴ ¬t</span>) es <strong>inválida</strong>, pues admite premisas V con conclusión F.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-b" onclick="toggleExSol(4, 'b')">
+              <span>💡</span> <span id="btn-lbl-e4-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">A diferencia de las analogías inductivas del capítulo IV, la analogía lógica establece de modo concluyente que la forma compartida es <strong>inválida</strong> al exhibir un contraejemplo con premisas verdaderas y conclusión falsa.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-c">
+            <div class="ex-q-statement">Weston (regla 29) describe la <em>reductio ad absurdum</em>: para probar <span class="logic-inline">p</span>, asumimos <span class="logic-inline">¬p</span>, derivamos <span class="logic-inline">q</span>, mostramos que <span class="logic-inline">q</span> es falso o contradictorio (<span class="logic-inline">¬q</span>) y concluimos <span class="logic-inline">p</span>. ¿Por qué resulta deductivamente válida?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque compara el caso desconocido con un ejemplo histórico famoso de resultado altamente probable.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque aplica un <em>Modus Tollens</em> al enlace condicional asumido (<span class="logic-inline">¬p → q</span> y <span class="logic-inline">¬q</span> implican el enunciado <span class="logic-inline">p</span>).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque acepta <span class="logic-inline">p</span> de inmediato cuando ninguna de las personas consultadas ofrece ejemplos contrarios.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque convierte cualquier disyunción inclusiva ordinaria en una prohibición lógica de ambos miembros.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-c" onclick="toggleExSol(4, 'c')">
+              <span>💡</span> <span id="btn-lbl-e4-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Como muestra Weston (regla 29, pp. 89–91), asumir <span class="logic-inline">¬p</span>, derivar <span class="logic-inline">q</span> (<span class="logic-inline">¬p → q</span>) y comprobar <span class="logic-inline">¬q</span> aplica exactamente <em>Modus Tollens</em> para obtener <span class="logic-inline">¬¬p</span>, esto es, <span class="logic-inline">p</span>. A, C y D confunden deducción con probabilidad, consenso o disyunción.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e4-d">
+            <div class="ex-q-statement">En un <em>Dilema</em> válido (<span class="logic-inline">p ∨ q</span>, <span class="logic-inline">p → r</span>, <span class="logic-inline">q → s</span> ∴ <span class="logic-inline">r ∨ s</span>), una persona acepta todas las premisas, pero objeta: «El argumento es inválido porque tanto <span class="logic-inline">r</span> como <span class="logic-inline">s</span> me parecen consecuencias indeseables». ¿Qué confunde esa objeción?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e4-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Confunde una disyunción exclusiva de dos hechos con una metáfora retórica sin alcance argumentativo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Aplica correctamente el <em>Silogismo Disyuntivo</em> al descartar las consecuencias negativas del argumento dado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Confunde la validez formal de la inferencia con el carácter indeseable de sus alternativas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e4-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Sostiene que un dilema necesita consecuencias favorables para conservar su validez lógica deductiva.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e4-d" onclick="toggleExSol(4, 'd')">
+              <span>💡</span> <span id="btn-lbl-e4-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e4-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La validez de un <strong>dilema</strong> (<span class="logic-inline">p ∨ q, p → r, q → s ∴ r ∨ s</span>) depende de su forma inferencial, nunca de que <span class="logic-inline">r</span> o <span class="logic-inline">s</span> resulten agradables para quien escucha (Weston, regla 28, pp. 88–89).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 5 — Argumento simple con tesis reiterada frente a compuesto argumentativo -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 5/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 5/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Argumento simple con tesis reiterada frente a compuesto argumentativo</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 3 · Simple reiterado vs. compuesto (Cap. VI) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 5</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Lee con atención estos dos pasajes didácticos <strong>inventados</strong> sobre metodología psicológica:</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Pasaje X:</strong> «Las entrevistas iniciales deben realizarse en un espacio reservado y sin interrupciones frecuentes. Quien coordina la entrevista está obligado a resguardar la confidencialidad, porque el ruido externo distorsiona el relato clínico y la presencia de terceros inhibe respuestas sinceras. En consecuencia, resulta indispensable garantizar privacidad durante la entrevista inicial.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Pasaje Y:</strong> «Los cuestionarios de ansiedad escolar miden frecuencia de síntomas durante el último mes, puesto que su manual fija un período de referencia de cuatro semanas. Por lo tanto, dichos cuestionarios no bastan por sí solos para diagnosticar un trastorno crónico de varios años.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Subraya en hoja aparte qué enunciado cumple el papel de tesis o conclusión en cada pasaje y verifica si alguna conclusión sirve luego de premisa para una segunda inferencia (libro base, p. 28).</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e5-a" onclick="switchExTab(5, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e5-b" onclick="switchExTab(5, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e5-c" onclick="switchExTab(5, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e5-d" onclick="switchExTab(5, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e5-a">
+            <div class="ex-q-statement">Según el capítulo VI de <em>Pensamiento Lógico-5</em>, ¿por qué el Pasaje X es un razonamiento simple y no un compuesto argumentativo?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque contiene dos oraciones cortas sin ningún indicador conclusivo explícito entre las frases.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque todas sus afirmaciones describen hechos experimentales medidos sin formular tesis normativa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque presenta dos conclusiones independientes colocadas lado a lado sobre el mismo tema clínico.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-a-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque sus razones sostienen una sola conclusión central reiterada al comienzo y al final del texto.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-a" onclick="toggleExSol(5, 'a')">
+              <span>💡</span> <span id="btn-lbl-e5-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Pasaje X sigue exactamente el esquema simple descrito en el capítulo VI (Salazar et al., s. f., p. 28): <strong>conclusión</strong> (<em>garantizar privacidad</em>) → <strong>premisas</strong> tras <span class="logic-inline">porque</span> (<em>ruido distorsiona y presencia de terceros inhibe</em>) → <strong>nuevamente la misma conclusión</strong> (<em>En consecuencia, garantizar privacidad</em>). Hay una sola conclusión reiterada, no dos inferencias enlazadas.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-b">
+            <div class="ex-q-statement">¿Cómo está ordenado el primer razonamiento dentro del Pasaje Y?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-b-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Formula primero su tesis parcial y luego introduce el respaldo con el conector «puesto que».</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Enumera tres premisas sucesivas antes de introducir su única conclusión con «en consecuencia».</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Expone una metáfora introductoria sin ningún indicador de premisa ni de derivación posterior.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Reúne dos reglas condicionales paralelas cuya conclusión común queda implícita al cierre final.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-b" onclick="toggleExSol(5, 'b')">
+              <span>💡</span> <span id="btn-lbl-e5-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El primer razonamiento del Pasaje Y abre con su tesis parcial (<em>los cuestionarios miden frecuencia de síntomas del último mes</em>) y enseguida introduce su premisa mediante el indicador <strong>«puesto que»</strong> (orden conclusión–premisa, paralelo al prototipo de Bunge, p. 29).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-c">
+            <div class="ex-q-statement">En el Pasaje Y, ¿qué enunciado cumple el doble papel de conclusión intermedia y premisa siguiente?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Que el diagnóstico clínico exige entrevistar a familiares durante cuatro años consecutivos de seguimiento.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Que los cuestionarios de ansiedad escolar miden frecuencia de síntomas durante el último mes.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Que el manual del cuestionario describe reglas administrativas para aplicar la prueba grupalmente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Que las escuelas deben suprimir toda encuesta escrita antes de concluir el primer trimestre lectivo.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-c" onclick="toggleExSol(5, 'c')">
+              <span>💡</span> <span id="btn-lbl-e5-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">«Los cuestionarios de ansiedad escolar miden frecuencia de síntomas durante el último mes» es primero conclusión de la apertura (tras «puesto que su manual...») y luego premisa que respalda la segunda conclusión («Por lo tanto, dichos cuestionarios no bastan por sí solos para diagnosticar un trastorno crónico...»).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e5-d">
+            <div class="ex-q-statement">Un estudiante cuenta cuatro indicadores textuales entre X y Y y afirma que ambos pasajes tienen la misma complejidad inferencial. ¿Qué criterio del capítulo VI corrige ese conteo?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e5-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Contar cuántos sustantivos técnicos de Psicología aparecen repetidos dentro de cada párrafo analizado.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Verificar si las oraciones utilizan conectores causales antes o después de citar autores conocidos.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Identificar cuántas conclusiones distintas se defienden y si alguna funciona como premisa posterior.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e5-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Medir si la longitud total de palabras del texto supera una extensión mínima establecida de antemano.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e5-d" onclick="toggleExSol(5, 'd')">
+              <span>💡</span> <span id="btn-lbl-e5-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e5-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Contar palabras o indicadores sueltos engaña cuando hay premisas acumuladas o una tesis repetida (p. 28). El criterio lógico decisivo es identificar cuántas <strong>conclusiones distintas</strong> se defienden y si una funge como premisa posterior.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 6 — Argumentación en cadena frente a yuxtaposición y salvedades -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 6/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 6/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Argumentación en cadena frente a yuxtaposición y salvedades</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 3 · Cadena vs. yuxtaposición · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 6</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Compara la estructura lógica de los siguientes pasajes didácticos (<strong>inventados</strong> con fines formativos):</p>
+          <ul style="margin:0.45rem 0 0.65rem 1.2rem; line-height:1.55;">
+          <li style="margin-bottom:0.3rem;"><strong>Pasaje M:</strong> «Cuando un grupo de primer año lee textos científicos resumiendo cada apartado con palabras propias, distingue con mayor precisión las premisas de la conclusión. Quien distingue con mayor precisión las premisas de la conclusión detecta antes los saltos sin respaldo en un artículo.»</li>
+          <li style="margin-bottom:0.3rem;"><strong>Pasaje N:</strong> «Los enfoques conductuales centran su análisis en respuestas observables y, por consiguiente, formulan sus metas terapéuticas mediante conductas medibles. Por el contrario, las corrientes psicodinámicas se enfocan en conflictos inconscientes y, en consecuencia, privilegian la interpretación de asociaciones libres y sueños.»</li>
+          </ul>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Traza en hoja aparte un diagrama con flechas para <strong>M</strong> y otro para <strong>N</strong>, anotando si una flecha continúa a la anterior o si corren paralelas (libro base, pp. 28–30; Copi, § 1.5).</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e6-a" onclick="switchExTab(6, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e6-b" onclick="switchExTab(6, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e6-c" onclick="switchExTab(6, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e6-d" onclick="switchExTab(6, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e6-a">
+            <div class="ex-q-statement">¿Qué diferencia estructural separa al Pasaje M del Pasaje N?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-a-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>El Pasaje M encadena una conclusión intermedia como premisa siguiente; el N yuxtapone dos inferencias paralelas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>El Pasaje M compara dos escuelas rivales incompatibles; el N reúne varias pruebas para una única tesis.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>El Pasaje M utiliza premisas falsas de orden histórico; el N emplea definiciones matemáticas necesarias.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>El Pasaje M repite la misma conclusión tres veces; el N carece de todo nexo derivativo entre oraciones.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-a" onclick="toggleExSol(6, 'a')">
+              <span>💡</span> <span id="btn-lbl-e6-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El Pasaje M encadena dos pasos mediante una conclusión intermedia (<em>distinguir premisas → detectar saltos</em>), mientras que el Pasaje N presenta lado a lado dos enfoques y sus consecuencias metodológicas independientes (argumentación <strong>yuxtapuesta</strong>, comparable al prototipo de Gardner en las pp. 29–30).</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-b">
+            <div class="ex-q-statement">En el Pasaje M, ¿qué enunciado funciona como eslabón puente entre los dos condicionales?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>«Un grupo de primer año lee textos científicos solo durante la semana previa al examen.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>«Todos los artículos científicos incluyen resumen metodológico y bibliografía verificada.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>«El estudiante distingue con mayor precisión las premisas de la conclusión en los textos leídos.»</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>«Cada escuela psicológica interpreta los resultados según su marco conceptual específico de partida.»</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-b" onclick="toggleExSol(6, 'b')">
+              <span>💡</span> <span id="btn-lbl-e6-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El enunciado puente es «el estudiante distingue con mayor precisión las premisas de la conclusión»: aparece primero como consecuente/resultado del resumen propio y después como antecedente/premisa para detectar antes los saltos sin respaldo.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-c">
+            <div class="ex-q-statement">¿Por qué los dos razonamientos del Pasaje N constituyen una argumentación yuxtapuesta?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque la conclusión del enfoque conductual funciona directamente como premisa para la terapia psicodinámica.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque el pasaje concluye que ambos métodos terapéuticos son idénticos si se aplican durante un semestre.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque el texto inicia exponiendo una regla universal matemática y deduce después un ejemplo histórico.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-c-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque corren en paralelo sobre dos enfoques distintos sin que una conclusión sirva de premisa a la otra.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-c" onclick="toggleExSol(6, 'c')">
+              <span>💡</span> <span id="btn-lbl-e6-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">En el Pasaje N ningún razonamiento toma como premisa la conclusión del enfoque contrario; ambos discurren en paralelo bajo el contraste <em>«Por el contrario»</em>.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e6-d">
+            <div class="ex-q-statement">Si al final del Pasaje M se añadiera la oración: <em>«Sin embargo, resumir un texto no reemplaza verificar las citas originales en biblioteca»</em>, ¿se transformaría M en una argumentación yuxtapuesta?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e6-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Sí, porque todo conector adversativo introduce necesariamente una segunda cadena deductiva independiente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>No; añade una salvedad que acota el alcance del argumento sin construir otra inferencia paralela nueva.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Sí, porque invalida el primer condicional dejando sin conexión lógica las dos premisas iniciales dadas.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e6-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>No, porque el conector «sin embargo» transforma inmediatamente cualquier deducción en analogía probable.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e6-d" onclick="toggleExSol(6, 'd')">
+              <span>💡</span> <span id="btn-lbl-e6-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e6-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Como en el cierre del fragmento de Bunge sobre el conductismo (Tetratlón VI, ej. 3, p. 31), una cláusula introducida con «Sin embargo» restringe o matiza el alcance de la tesis; no genera por sí sola otra argumentación paralela ni invalida el enlace previo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 7 — Reglas de reemplazo para destrabar cadenas deductivas (Copi § 9.2) -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 7/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 7/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Reglas de reemplazo para destrabar cadenas deductivas (Copi § 9.2)</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 3 · Reglas de reemplazo (Copi § 9.2) · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 7</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">En la planificación de prácticas de Psicología se trabaja con este diccionario (con <span class="logic-inline">∨</span> inclusiva):</p>
+          <p style="margin-bottom:0.55rem;"><span class="logic-inline">a</span>: «el estudio evalúa datos clínicos sensibles» · <span class="logic-inline">b</span>: «el protocolo pasa por comité de ética» · <span class="logic-inline">c</span>: «el proyecto aplica solo una encuesta anónima breve» · <span class="logic-inline">d</span>: «el tutor autoriza el inicio».</p>
+          <p style="margin-bottom:0.55rem;">Se asumen estas tres premisas:</p>
+          <ol style="margin:0.4rem 0 0.65rem 1.35rem; line-height:1.55;">
+          <li><span class="logic-inline">a → b</span></li>
+          <li><span class="logic-inline">c → ¬b</span></li>
+          <li><span class="logic-inline">¬(a ∨ c) → ¬d</span></li>
+          </ol>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Aplica las cuatro equivalencias de la sección 5 del material (<em>D.N.</em>, <em>De M.</em>, <em>Trans.</em> e <em>Impl.</em> según Copi, § 9.2, pp. 381–387) y distingue qué reglas operan sobre subfórmulas y cuáles solo sobre líneas completas.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e7-a" onclick="switchExTab(7, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e7-b" onclick="switchExTab(7, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e7-c" onclick="switchExTab(7, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e7-d" onclick="switchExTab(7, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e7-a">
+            <div class="ex-q-statement">Ninguna regla elemental conecta directamente <span class="logic-inline">a → b</span> con <span class="logic-inline">c → ¬b</span>. ¿Qué pasos válidos combinan <em>Transposición</em>, <em>Doble Negación</em> y <em>Silogismo Hipotético</em> para demostrar <span class="logic-inline">a → ¬c</span>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Convertir la línea 1 por <em>Adición</em> en <span class="logic-inline">a → (b ∨ c)</span> y aplicar <em>Simplificación</em> directa sobre <span class="logic-inline">c</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Aplicar <em>Transposición</em> a 2 (<span class="logic-inline">¬¬b → ¬c</span>), reducir a <span class="logic-inline">b → ¬c</span> por <em>Doble Negación</em> y encadenar con 1 vía <em>SH</em>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Invertir la línea 1 como <span class="logic-inline">b → a</span> por simetría y concluir <span class="logic-inline">¬c → ¬a</span> mediante <em>Modus Ponens</em> directo.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Unir 1 y 2 mediante <em>Conjunción</em> y eliminar la variable <span class="logic-inline">b</span> usando <em>Silogismo Disyuntivo</em>.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-a" onclick="toggleExSol(7, 'a')">
+              <span>💡</span> <span id="btn-lbl-e7-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Este ejemplo reproduce la estructura de Copi y Cohen (§ 9.2, p. 381 / PDF p. 375): a partir de <span class="logic-inline">a → b</span> (1) y <span class="logic-inline">c → ¬b</span> (2), <strong>Transposición</strong> convierte (2) en <span class="logic-inline">¬¬b → ¬c</span>; <strong>Doble Negación (<span class="logic-inline">D.N.</span>)</strong> simplifica a <span class="logic-inline">b → ¬c</span>; finalmente <strong>Silogismo Hipotético (<span class="logic-inline">SH</span>)</strong> enlaza (1) con <span class="logic-inline">b → ¬c</span> para concluir <span class="logic-inline">a → ¬c</span>. A, C y D aplican reglas inválidas sobre subfórmulas o invierten condicionales.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-b">
+            <div class="ex-q-statement">Al aplicar una ley de <em>De Morgan</em> (<span class="logic-inline">De M.</span>) dentro del antecedente <span class="logic-inline">¬(a ∨ c)</span> de la línea 3, ¿qué fórmula equivalente resulta?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Resulta <span class="logic-inline">(¬a ∨ ¬c) → ¬d</span>, conservando la disyunción original después de distribuir la negación externa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Resulta <span class="logic-inline">(a ∧ c) → ¬d</span>, suprimiendo el signo negativo de ambos términos por doble cancelación simple.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Resulta <span class="logic-inline">¬(a ∧ c) → d</span>, invirtiendo al mismo tiempo la conectiva interna y la negación del consecuente.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-b-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Resulta <span class="logic-inline">(¬a ∧ ¬c) → ¬d</span>, sustituyendo la negación de la disyunción por la conjunción de las negaciones.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-b" onclick="toggleExSol(7, 'b')">
+              <span>💡</span> <span id="btn-lbl-e7-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Por las leyes de <strong>De Morgan (<span class="logic-inline">De M.</span>)</strong>, negar una disyunción equivale a conjuntar las negaciones: <span class="logic-inline">¬(a ∨ c) ≡ (¬a ∧ ¬c)</span>. Sustituir dentro del antecedente de la línea 3 entrega <span class="logic-inline">(¬a ∧ ¬c) → ¬d</span>. A conserva la disyunción de manera incorrecta; B suprime negaciones sin equivalencia; C altera el consecuente.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-c">
+            <div class="ex-q-statement">Alguien reescribe la premisa 1 (<span class="logic-inline">a → b</span>) como <span class="logic-inline">¬a ∨ b</span> («o bien no evalúa datos clínicos sensibles, o bien pasa por comité de ética»). ¿Qué regla valida esa equivalencia?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-c-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>La regla de <em>Conjunción</em>, porque obliga a que ambas situaciones ocurran al mismo tiempo en la facultad.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>La regla de <em>Simplificación</em>, porque separa el antecedente del consecuente dentro del mismo argumento.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>La regla de <em>Implicación Material</em> (<span class="logic-inline">Impl.</span>), pues <span class="logic-inline">(a → b)</span> y <span class="logic-inline">(¬a ∨ b)</span> comparten idéntica tabla de verdad.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>La analogía lógica refutatoria, porque exhibe una instancia con premisas verdaderas y conclusión falsa.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-c" onclick="toggleExSol(7, 'c')">
+              <span>💡</span> <span id="btn-lbl-e7-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">La regla de <strong>Implicación Material (<span class="logic-inline">Impl.</span>)</strong> establece que <span class="logic-inline">(p → q) ≡ (¬p ∨ q)</span>: ambos enunciados solo resultan falsos cuando <span class="logic-inline">a = V</span> y <span class="logic-inline">b = F</span> simultáneamente y son verdaderos en los tres casos restantes.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e7-d">
+            <div class="ex-q-statement">¿Por qué se permite reemplazar <span class="logic-inline">¬(a ∨ c)</span> por <span class="logic-inline">(¬a ∧ ¬c)</span> <strong>dentro</strong> del antecedente de la línea 3, mientras que <em>Simplificación</em> no puede extraer <span class="logic-inline">a</span> desde <span class="logic-inline">(a ∧ d) → b</span>?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e7-d-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque las equivalencias de reemplazo preservan la verdad en subfórmulas; las reglas de inferencia piden línea entera.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque la regla de <em>Simplificación</em> solo funciona cuando las proposiciones incluyen cuantificadores universales.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque los signos condicionales prohíben aplicar cualquier regla lógica antes de construir una tabla completa.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e7-d-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque la negación externa del antecedente transforma la línea en una premisa probabilística de tipo inductivo.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e7-d" onclick="toggleExSol(7, 'd')">
+              <span>💡</span> <span id="btn-lbl-e7-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e7-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Toda <strong>regla de reemplazo</strong> sustituye una expresión por otra lógicamente equivalente en cualquier subfórmula sin alterar el valor de verdad del enunciado completo; en cambio, las <strong>reglas de inferencia</strong> (como <em>Simplificación</em>) exigen aplicarse sobre líneas completas cuyo conector principal sea el indicado por la regla (Copi &amp; Cohen, § 9.2, PDF p. 375).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 8 — Audita a una IA que manipula una cadena argumental -->
+  <div class="slide slide-scroll" data-sec="Ejercicios para desarrollar el pensamiento crítico · 8/8">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Ejercicios para desarrollar el pensamiento crítico · 8/8</div>
+    <div class="slide-title" style="font-size:clamp(1.85rem,3.3vw,2.7rem);">Audita a una IA que manipula una cadena argumental</div>
+    <div class="slide-subtitle">Clase 7 · Bloque 4 · Auditoría de cadena en IA · Una opción por inciso</div>
+
+    <div class="ex-container">
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>CASO DE ESTUDIO</span>
+          <span style="color:var(--accent);">Ejercicio 8</span>
+        </div>
+        <div class="ex-case-body">
+          <p style="margin-bottom:0.55rem;">Un estudiante entrega exactamente estas dos reglas al chat de una IA (escenario <strong>inventado</strong>):</p>
+          <blockquote style="margin:0.45rem 0 0.65rem 0;">
+          «Cuando un lector identifica primero la tesis central (<span class="logic-inline">t</span>), resume mejor el capítulo (<span class="logic-inline">r</span>). Si resume mejor el capítulo (<span class="logic-inline">r</span>), recuerda más tiempo los argumentos principales (<span class="logic-inline">m</span>).»
+          </blockquote>
+          <p style="margin-bottom:0.55rem;">El chat responde con estilo fluido y seguro:</p>
+          <div class="ex-chat-box" style="margin-top:0.45rem;"><strong>Respuesta del chat de IA:</strong><br>
+          «Del pasaje se derivan con total certeza tres conclusiones: primero, todo buen resumen garantiza comprensión conceptual profunda (<span class="logic-inline">r → c</span>); segundo, como Sofía recuerda hoy los argumentos principales (<span class="logic-inline">m</span>), queda probado que identificó primero la tesis central (<span class="logic-inline">t</span>); y tercero, las dos reglas originales constituyen razonamientos yuxtapuestos independientes entre sí.»
+          </div>
+        </div>
+
+        <div class="ex-proc-box">
+          <div class="ex-proc-title">Procedimiento escrito (Guía de razonamiento)</div>
+          <ol style="margin-left:1.15rem; font-size:0.9rem; line-height:1.48;">
+            <li style="margin-bottom:0.3rem;">Simboliza las dos premisas entregadas (<span class="logic-inline">t → r</span>, <span class="logic-inline">r → m</span>) y contrasta cada afirmación del chat contra el esquema válido antes de responder.</li>
+            <li><strong>Selección múltiple.</strong> Marca una sola opción por inciso en tu hoja aparte (sin entrega obligatoria).</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ex-panel" style="max-height:calc(100vh - 210px); overflow-y:auto;">
+        <div class="ex-source-header">
+          <span>PREGUNTAS DE OPCIÓN MÚLTIPLE</span>
+          <span>4 incisos</span>
+        </div>
+        <div class="ex-tabs-bar">
+          <button class="ex-tab-btn active" id="tab-btn-e8-a" onclick="switchExTab(8, 'a')">Inciso a)</button><button class="ex-tab-btn" id="tab-btn-e8-b" onclick="switchExTab(8, 'b')">Inciso b)</button><button class="ex-tab-btn" id="tab-btn-e8-c" onclick="switchExTab(8, 'c')">Inciso c)</button><button class="ex-tab-btn" id="tab-btn-e8-d" onclick="switchExTab(8, 'd')">Inciso d)</button>
+        </div>
+        <div style="display:flex; flex-direction:column; flex:1;">
+          <div class="ex-inciso-pane active" id="pane-e8-a">
+            <div class="ex-q-statement">¿Qué error formal comete el chat al concluir <span class="logic-inline">t</span> a partir de <span class="logic-inline">t → r</span>, <span class="logic-inline">r → m</span> y el dato <span class="logic-inline">m</span> sobre Sofía?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-a-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Emplea una analogía cosmética basada en semejanzas superficiales sin medir la conducta real.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Aplica legítimamente la ley de <em>Transposición</em> invirtiendo las premisas sin alterar las negaciones.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-C" data-correct="true">
+                <span class="ex-opt-letter">C.</span>
+                <span>Invierte la cadena válida <span class="logic-inline">t → m</span> al cometer afirmación del consecuente desde el dato <span class="logic-inline">m</span> hacia <span class="logic-inline">t</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-a-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Aplica correctamente <em>Modus Tollens</em> al suponer que <span class="logic-inline">m</span> garantiza el cumplimiento del punto de partida <span class="logic-inline">t</span>.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-a" onclick="toggleExSol(8, 'a')">
+              <span>💡</span> <span id="btn-lbl-e8-a">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-a">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: C</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">De <span class="logic-inline">t → r</span> y <span class="logic-inline">r → m</span> se sigue <span class="logic-inline">t → m</span> (<em>SH</em>). Concluir <span class="logic-inline">t</span> al observar <span class="logic-inline">m</span> invierte el sentido de la cadena y comete <strong>afirmación del consecuente</strong> (<span class="logic-inline">t → m, m ∴ t</span>), forma inválida aunque <span class="logic-inline">m</span> sea verdadero en el caso de Sofía.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-b">
+            <div class="ex-q-statement">¿Por qué falla el chat cuando clasifica <span class="logic-inline">t → r</span> y <span class="logic-inline">r → m</span> como «razonamientos yuxtapuestos independientes entre sí»?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-b-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Porque ninguna oración que incluya el verbo recordar puede formar parte de una argumentación lógica.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-B" data-correct="true">
+                <span class="ex-opt-letter">B.</span>
+                <span>Porque la conclusión intermedia <span class="logic-inline">r</span> enlaza ambas reglas en una cadena continua que deriva <span class="logic-inline">t → m</span>.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Porque ambos enunciados repiten la misma proposición cambiando apenas el orden gramatical.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-b-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Porque una yuxtaposición exige al menos cuatro conclusiones distintas separadas por punto y aparte.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-b" onclick="toggleExSol(8, 'b')">
+              <span>💡</span> <span id="btn-lbl-e8-b">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-b">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: B</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Precisamente porque el consecuente de la primera regla (<span class="logic-inline">r</span>) coincide con el antecedente de la segunda (<span class="logic-inline">r</span>), ambos pasos conforman un <strong>encadenamiento</strong> con conclusión puente (<span class="logic-inline">t → m</span>), no dos argumentaciones yuxtapuestas aisladas.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-c">
+            <div class="ex-q-statement">¿Qué falta de rigor introduce el chat al presentar <span class="logic-inline">r → c</span> («todo buen resumen garantiza comprensión conceptual profunda») como si derivara del pasaje?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-c-A" data-correct="true">
+                <span class="ex-opt-letter">A.</span>
+                <span>Introduce un término nuevo <span class="logic-inline">c</span> ausente en las premisas dadas y lo presenta como derivación necesaria.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Aplica la regla de <em>Adición</em> correctamente, pero omite indicar qué línea anterior la fundamenta.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Traduce el condicional <span class="logic-inline">t → r</span> mediante <em>Implicación Material</em> respetando sus valores de verdad.</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-c-D">
+                <span class="ex-opt-letter">D.</span>
+                <span>Señala una salvedad metodológica prudente para evitar generalizar más allá de los casos leídos.</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-c" onclick="toggleExSol(8, 'c')">
+              <span>💡</span> <span id="btn-lbl-e8-c">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-c">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: A</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">El diccionario del pasaje solo contiene <span class="logic-inline">t</span>, <span class="logic-inline">r</span> y <span class="logic-inline">m</span>. Introducir <span class="logic-inline">r → c</span> («comprensión conceptual profunda») añade una premisa externa no autorizada disfrazada de consecuencia deductiva necesaria.</p>
+            </div>
+          </div>
+          <div class="ex-inciso-pane" id="pane-e8-d">
+            <div class="ex-q-statement">¿Qué conclusión sí se deduce legítimamente únicamente a partir de <span class="logic-inline">t → r</span> y <span class="logic-inline">r → m</span>, sin añadir premisas ni datos inventados?</div>
+            <div class="ex-opt-list">
+              <div class="ex-opt-item" id="opt-e8-d-A">
+                <span class="ex-opt-letter">A.</span>
+                <span>Que todos los estudiantes de la cohorte identifican la tesis central en la primera lectura (<span class="logic-inline">t</span>).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-B">
+                <span class="ex-opt-letter">B.</span>
+                <span>Que Sofía no comprendió el capítulo leído porque omitió la lectura en voz alta (<span class="logic-inline">¬r</span>).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-C">
+                <span class="ex-opt-letter">C.</span>
+                <span>Que resumir mejor el capítulo y recordar menos tiempo los argumentos principales son equivalentes (<span class="logic-inline">r ↔ ¬m</span>).</span>
+              </div>
+              <div class="ex-opt-item" id="opt-e8-d-D" data-correct="true">
+                <span class="ex-opt-letter">D.</span>
+                <span>Que si un lector identifica primero la tesis central, recuerda más tiempo los argumentos (<span class="logic-inline">t → m</span>).</span>
+              </div>
+            </div>
+            <button class="ex-sol-btn" aria-expanded="false" aria-controls="sol-e8-d" onclick="toggleExSol(8, 'd')">
+              <span>💡</span> <span id="btn-lbl-e8-d">Mostrar solución razonada</span>
+            </button>
+            <div class="ex-sol-card" id="sol-e8-d">
+              <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.4rem;">
+                <span style="background:var(--green); color:#ffffff; font-family:var(--font-mono); font-weight:700; font-size:0.78rem; padding:0.18rem 0.55rem; border-radius:4px;">RESPUESTA: D</span>
+                <span style="font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">Justificación del Solucionario</span>
+              </div>
+              <p style="font-size:0.93rem; line-height:1.52; color:var(--text-primary);">Únicamente combinando <span class="logic-inline">t → r</span> y <span class="logic-inline">r → m</span> mediante <em>Silogismo Hipotético</em> se deduce con rigor <span class="logic-inline">t → m</span> («si un lector identifica primero la tesis central, recuerda más tiempo los argumentos principales»), sin afirmar por separado <span class="logic-inline">t</span>, <span class="logic-inline">r</span>, <span class="logic-inline">m</span> ni <span class="logic-inline">c</span>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE FINAL — RESUMEN -->
+  <div class="slide" data-sec="">
+    <div class="sbadge"><span class="dot" style="background:var(--green)"></span>Resumen de la clase 7</div>
+    <div class="slide-title">¿Qué consolidamos hoy?</div>
+    <div class="sum-grid mt2">
+      <div class="sc">
+        <div class="sc-icon">⚖️</div>
+        <div class="sc-title">Necesidad y Solidez (Cap. V)</div>
+        <div class="sc-body">La validez depende de la forma; un <em>MP</em> con premisa falsa sigue siendo válido pero no sólido.</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">📐</div>
+        <div class="sc-title">Reglas y Refutación Formal</div>
+        <div class="sc-body">MP, MT, SH, SD, Simp., Conj., Ad., dilema, <em>reductio</em> y refutación por analogía lógica (Copi § 8.4).</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">⛓️</div>
+        <div class="sc-title">Cadenas y Yuxtaposiciones</div>
+        <div class="sc-body">Un compuesto tiene varias conclusiones distintas; la conclusión puente enlaza cadenas, mientras la reiteración sigue siendo simple.</div>
+      </div>
+      <div class="sc">
+        <div class="sc-icon">🔧</div>
+        <div class="sc-title">Reemplazos y Control IA</div>
+        <div class="sc-body"><em>D.N., De M., Trans. e Impl.</em> operan en subfórmulas y permiten auditar saltos e inversiones en chats de IA.</div>
+      </div>
+    </div>
+    <div class="bq mt3 mx-auto" style="max-width:960px; border-left-color:var(--accent);">
+      🎯 <strong>Proyección hacia la Clase 8:</strong> Completado el análisis formal y estructural, en la próxima sesión cerraremos el texto base con <strong>Errores en la argumentación (Cap. VII)</strong> y el <strong>Repaso general con Pentatlón (Cap. VIII)</strong>.
+    </div>
+  </div>
+</div><!-- /presentation -->
+
+<div id="controls">
+  <a class="cbtn" href="index.html" title="Volver al índice del curso" style="text-decoration:none; color:inherit; display:inline-flex; align-items:center; justify-content:center; font-size:16px;">⌂</a>
+  <button class="cbtn" id="btn-first" onclick="goTo(0)" title="Primera diapositiva">⟨⟨</button>
+  <button class="cbtn" id="btn-prev"  onclick="prevSlide()"  title="Anterior">‹</button>
+  <span id="counter">1 / 27</span>
+  <button class="cbtn" id="btn-next"  onclick="nextSlide()"  title="Siguiente">›</button>
+  <button class="cbtn" id="btn-last"  onclick="goTo(totalSlides-1)" title="Última diapositiva">⟩⟩</button>
+  <button class="cbtn" id="btn-fs"    onclick="toggleFS()"   title="Pantalla completa">⛶</button>
+</div>
+
+<div id="kb-hint">← → para navegar</div>
+
+<script src="js/theme.js"></script>
+<script src="js/clase-07.js"></script>
+<script src="js/course-nav.js"></script>
+</body>
+</html>
