@@ -16,7 +16,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 25–27',
     subtitle: 'Tetratlón V (4 ejercicios) · Necesidad lógica, reglas generales, conectores y entimemas (Modus Ponens)',
     summary: 'A diferencia de la inducción y la analogía (probables), en una deducción válida es imposible que las premisas verdaderas conduzcan a una conclusión falsa: la conclusión se sigue necesariamente de los principios asumidos.',
-    keyRule: 'Regla de oro del capítulo: en el Tetratlón V revisa dos planos complementarios: (1) qué principio universal o definición asume el autor como premisa de partida, y (2) qué regla condicional puente queda a veces implícita (entimema) para cerrar como Modus Ponens.',
+    keyRule: 'Criterio central del capítulo: en el Tetratlón V revisa dos planos complementarios: (1) qué principio universal o definición asume el autor como premisa de partida, y (2) qué regla condicional puente queda a veces implícita (entimema) para cerrar como Modus Ponens.',
     exercises: [
       {
         id: 'c5-e1',
@@ -46,14 +46,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Cuál es el marcador lógico que conecta las premisas globales del párrafo con la conclusión principal de Piaget?',
             options: [
-              { label: '«En resumen» (antecede a la conclusión principal).', correct: true, feedback: '¡Exacto! «por tanto» está solo dentro de la ilustración citada A=B, B=C; el puente de todo el argumento es «En resumen».' },
+              { label: '«En resumen» (antecede a la conclusión principal).', correct: true, feedback: '«por tanto» está solo dentro de la ilustración citada A=B, B=C; el puente de todo el argumento es «En resumen».' },
               { label: '«por tanto» en «A = B, B = C, por tanto, A = C».', correct: false, feedback: 'Fíjate bien: «A = B, B = C, por tanto, A = C» es solo un ejemplo citado DENTRO de la premisa para hablar de longitudes y pesos.' }
             ]
           },
           {
             question: '2. ¿Qué vuelve deductiva (y no mera encuesta de casos) a esta conclusión dentro del planteamiento de Piaget?',
             options: [
-              { label: 'Que parte de un principio universal inicial («todo conocimiento supone una intervención de la experiencia») bajo el cual subsumen las verdades lógicas y aritméticas.', correct: true, feedback: '¡Correcto! Si TODO conocimiento requiere inicialmente experiencia y las verdades lógico-aritméticas elementales son conocimientos construidos por el niño, entonces necesariamente requieren apoyo experiencial previo.' },
+              { label: 'Que parte de un principio universal inicial («todo conocimiento supone una intervención de la experiencia») bajo el cual subsumen las verdades lógicas y aritméticas.', correct: true, feedback: 'Si TODO conocimiento requiere inicialmente experiencia y las verdades lógico-aritméticas elementales son conocimientos construidos por el niño, entonces necesariamente requieren apoyo experiencial previo.' },
               { label: 'Que Piaget observó a todos los niños de la historia humana.', correct: false, feedback: 'Ningún investigador observa a todos los niños de la historia; la necesidad deductiva proviene de subsumir un caso bajo una premisa universal asumida.' }
             ]
           }
@@ -98,13 +98,13 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué papel cumple el verbo «Creo» al inicio de la última frase («Creo por lo tanto que…»)?',
             options: [
               { label: 'Convierte al verbo «Creo» en la premisa principal.', correct: false, feedback: '«Creo» solo introduce la postura del autor que afirma la conclusión que viene tras «por lo tanto que…».' },
-              { label: 'Es una fórmula de postura autoral; el conector lógico sigue siendo «por lo tanto» y antecede a la conclusión.', correct: true, feedback: '¡Exacto! Lo deducido es el contenido proposicional posterior: que el obrar humano está más influido por el instinto y expuesto a engaños del juicio.' }
+              { label: 'Es una fórmula de postura autoral; el conector lógico sigue siendo «por lo tanto» y antecede a la conclusión.', correct: true, feedback: 'Lo deducido es el contenido proposicional posterior: que el obrar humano está más influido por el instinto y expuesto a engaños del juicio.' }
             ]
           },
           {
             question: '2. ¿En qué premisas se apoya la necesidad deductiva dentro del pasaje?',
             options: [
-              { label: 'En una regla universal («extendida universalmente») y una clasificación conceptual («sólo cabe designarlo como instinto»).', correct: true, feedback: '¡Muy bien! Si todos exageran por instinto sin querer admitirlo, se desprende necesariamente que el instinto influye más de lo supuesto.' },
+              { label: 'En una regla universal («extendida universalmente») y una clasificación conceptual («sólo cabe designarlo como instinto»).', correct: true, feedback: 'Si todos exageran por instinto sin querer admitirlo, se desprende necesariamente que el instinto influye más de lo supuesto.' },
               { label: 'En una encuesta aleatoria a 100 estudiantes universitarios.', correct: false, feedback: 'No hay encuesta ni muestra empírica en el fragmento.' }
             ]
           }
@@ -149,14 +149,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué conector marca el paso principal hacia la tesis de que el pensamiento formal es «hipotético-deductivo»?',
             options: [
-              { label: '«por lo tanto» (antecede a la conclusión).', correct: true, feedback: '¡Exacto! El marcador «es por ello por lo que» que aparece después solo introduce una consecuencia explicativa adicional (el mayor esfuerzo mental).' },
+              { label: '«por lo tanto» (antecede a la conclusión).', correct: true, feedback: 'El marcador «es por ello por lo que» que aparece después solo introduce una consecuencia explicativa adicional (el mayor esfuerzo mental).' },
               { label: '«Cuando decimos».', correct: false, feedback: 'Solo introduce el ejemplo de los tres personajes ficticios dentro de la premisa.' }
             ]
           },
           {
             question: '2. ¿Por qué la frase «Sus conclusiones son válidas aun independientemente de su verdad de hecho» es fundamental en lógica?',
             options: [
-              { label: 'Porque recuerda que la validez deductiva depende de la conexión lógica entre premisas y conclusión, incluso trabajando con hipótesis o personajes imaginarios.', correct: true, feedback: '¡Brillante! Es exactamente la distinción central entre verdad material y validez formal.' },
+              { label: 'Porque recuerda que la validez deductiva depende de la conexión lógica entre premisas y conclusión, incluso trabajando con hipótesis o personajes imaginarios.', correct: true, feedback: 'Es exactamente la distinción central entre verdad material y validez formal.' },
               { label: 'Porque afirma que en lógica no importa comprobar nunca ningún hecho científico.', correct: false, feedback: 'Solo dice que la VALIDEZ de la deducción no depende de que Edith y Lili existan realmente, no que la ciencia desprecie los hechos.' }
             ]
           }
@@ -191,7 +191,7 @@ window.PLP_CHAPTERS.push(
           ]
         },
         annotatedHtml: '<span class="hl hl-mid">La psicología moderna puede proclamar que está más allá de Platón cuando controla los ambientes de los cuales se dice que las personas son conscientes</span>, pero <span class="hl hl-conc">no ha mejorado mucho su acceso a la conciencia misma</span>, <span class="hl hl-conn">porque</span> <span class="hl hl-premisa">no ha podido mejorar las contingencias verbales bajo las cuales se describen y conocen los sentimientos y estados de la mente</span>.',
-        highlightNote: 'Morado = concesión inicial; Rojo = tesis concluida («no ha mejorado mucho su acceso a la conciencia misma»); Amarillo = «porque» (¡antecede a las premisas!); Celeste al final = premisa causal/explicativa.',
+        highlightNote: 'Morado = concesión inicial; Rojo = tesis concluida («no ha mejorado mucho su acceso a la conciencia misma»); Amarillo = «porque» (antecede a las premisas); Celeste al final = premisa causal/explicativa.',
         consignas: [
           'a) Resaltas en el fragmento con celeste las premisas y con rojo la conclusión.',
           'b) Resaltas en el fragmento con amarillo el conector lógico que interconecta las premisas y la conclusión.',
@@ -200,16 +200,16 @@ window.PLP_CHAPTERS.push(
         ],
         checks: [
           {
-            question: '1. ¡Ojo con la inercia! A diferencia de los ejercicios 1, 2 y 3 del Tetratlón V, ¿qué hace aquí el conector «porque»?',
+            question: '1. A diferencia de los ejercicios 1, 2 y 3 del Tetratlón V, ¿qué hace aquí el conector «porque»?',
             options: [
-              { label: 'Antecede a la conclusión.', correct: false, feedback: '¡Cuidado! Es el único del Tetratlón V con orden invertido: después de «porque» viene la razón, no la tesis.' },
-              { label: 'Antecede a las premisas (orden invertido: conclusión → premisa).', correct: true, feedback: '¡Excelente atención! «Porque» siempre introduce la razón que apoya la tesis dicha antes.' }
+              { label: 'Antecede a la conclusión.', correct: false, feedback: 'Es el único del Tetratlón V con orden invertido: después de «porque» viene la razón, no la tesis.' },
+              { label: 'Antecede a las premisas (orden invertido: conclusión → premisa).', correct: true, feedback: '«Porque» siempre introduce la razón que apoya la tesis dicha antes.' }
             ]
           },
           {
             question: '2. ¿Qué regla condicional implícita (entimema) vuelve esta deducción un Modus Ponens riguroso?',
             options: [
-              { label: '«Si no mejoran las contingencias verbales bajo las cuales se describen los estados mentales, entonces no mejora mucho el acceso a la conciencia misma».', correct: true, feedback: '¡Exacto! Combinando esa regla conductista (P → Q) con el dato dado después de «porque» (P), se deduce necesariamente Q por Modus Ponens.' },
+              { label: '«Si no mejoran las contingencias verbales bajo las cuales se describen los estados mentales, entonces no mejora mucho el acceso a la conciencia misma».', correct: true, feedback: 'Combinando esa regla conductista (P → Q) con el dato dado después de «porque» (P), se deduce necesariamente Q por Modus Ponens.' },
               { label: '«Si Platón conoció la conciencia, entonces Skinner la niega».', correct: false, feedback: 'Platón aparece solo como referencia histórica en la frase concesiva sobre el avance del control ambiental.' }
             ]
           }
@@ -240,7 +240,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 30–31',
     subtitle: 'Tetratlón VI (4 ejercicios) · Razonamientos en cadena frente a yuxtapuestos',
     summary: 'Muchos textos filosóficos y psicológicos contienen más de una inferencia. Pueden ir «en cadena» (la conclusión del 1.º sirve de premisa al 2.º) o «yuxtapuestos» (varios razonamientos paralelos independientes).',
-    keyRule: 'Regla de oro del capítulo: haz la prueba del puente. Toma la conclusión del primer razonamiento y pregúntate: «¿se usa como premisa para sacar la conclusión del segundo?» Si SÍ → es en cadena (R1 → C1/P2 → C2). Si NO (por ejemplo, contrapone posturas distintas) → es yuxtapuesto (R1 // R2).',
+    keyRule: 'Criterio central del capítulo: haz la prueba del puente. Toma la conclusión del primer razonamiento y pregúntate: «¿se usa como premisa para sacar la conclusión del segundo?» Si SÍ → es en cadena (R1 → C1/P2 → C2). Si NO (por ejemplo, contrapone posturas distintas) → es yuxtapuesto (R1 // R2).',
     exercises: [
       {
         id: 'c6-e1',
@@ -269,14 +269,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué proposición cumple la doble función de puente (conclusión del R1 y premisa del R2) en esta cadena?',
             options: [
-              { label: 'La necesidad de atenerse a los hechos psíquicos (a diferencia de procesos fisiológicos y metafísicos).', correct: true, feedback: '¡Exacto! Se concluye tras «y, por lo tanto» y sirve de base inmediata a «De ahí que… la experimentación sea defendida hoy».' },
+              { label: 'La necesidad de atenerse a los hechos psíquicos (a diferencia de procesos fisiológicos y metafísicos).', correct: true, feedback: 'Se concluye tras «y, por lo tanto» y sirve de base inmediata a «De ahí que… la experimentación sea defendida hoy».' },
               { label: 'Que todas las escuelas psicológicas se opusieron a la experimentación.', correct: false, feedback: 'El texto afirma lo contrario: la experimentación es defendida hoy por todas las escuelas.' }
             ]
           },
           {
             question: '2. ¿Por qué clasificamos este pasaje como «en cadena» con 2 razonamientos simples?',
             options: [
-              { label: 'Porque tiene exactamente dos indicadores consecutivos encadenados («y, por lo tanto» → «De ahí que») donde C1 funda C2.', correct: true, feedback: '¡Correcto! Esa arquitectura P1 → C1(=P2) → C2 define la argumentación en cadena.' },
+              { label: 'Porque tiene exactamente dos indicadores consecutivos encadenados («y, por lo tanto» → «De ahí que») donde C1 funda C2.', correct: true, feedback: 'Esa arquitectura P1 → C1(=P2) → C2 define la argumentación en cadena.' },
               { label: 'Porque contrapone dos autores que piensan distinto.', correct: false, feedback: 'Eso sería una yuxtaposición de posturas contrastantes, no una cadena.' }
             ]
           }
@@ -311,7 +311,7 @@ window.PLP_CHAPTERS.push(
           ]
         },
         annotatedHtml: '<span class="hl hl-premisa">El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza</span> <span class="hl hl-conn">y, por consiguiente</span>, <span class="hl hl-mid">quiere alcanzar en la meditación el estado de indiferencia y de vacío</span>. <span class="hl hl-conc">Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza</span>, <span class="hl hl-conn">pues</span> <span class="hl hl-premisa">todo ello constituye para mí prodigios indescriptibles. La naturaleza, el alma y la vida se me muestran como la divinidad manifestándose</span>.',
-        highlightNote: 'R1 (orden directo): Celeste P1 («objetivo = nirvana / liberarse») → Amarillo («y, por consiguiente») → Morado C1 («alcanzar indiferencia y vacío»). R2 (¡orden invertido!): Rojo C2 («Yo, por el contrario, quiero perseverar… No deseo ni liberarme…») ◀── Amarillo («pues») ◀── Celeste P2 («prodigios indescriptibles / divinidad manifestándose»).',
+        highlightNote: 'R1 (orden directo): Celeste P1 («objetivo = nirvana / liberarse») → Amarillo («y, por consiguiente») → Morado C1 («alcanzar indiferencia y vacío»). R2 (orden invertido): Rojo C2 («Yo, por el contrario, quiero perseverar… No deseo ni liberarme…») ◀── Amarillo («pues») ◀── Celeste P2 («prodigios indescriptibles / divinidad manifestándose»).',
         consignas: [
           'a) ¿El razonamiento es en cadena o yuxtapuesto?',
           'b) ¿Cuántos razonamientos simples lo componen?',
@@ -322,15 +322,15 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Por qué este argumento múltiple es YUXTAPUESTO y NO en cadena?',
             options: [
-              { label: 'Porque Jung no usa la conclusión del asceta indio como premisa para demostrar su postura, sino que contrapone paralelamente su propio razonamiento opuesto («Yo, por el contrario…»).', correct: true, feedback: '¡Exacto! Ambos razonamientos corren en paralelo contrastando visiones de vida opuestas.' },
+              { label: 'Porque Jung no usa la conclusión del asceta indio como premisa para demostrar su postura, sino que contrapone paralelamente su propio razonamiento opuesto («Yo, por el contrario…»).', correct: true, feedback: 'Ambos razonamientos corren en paralelo contrastando visiones de vida opuestas.' },
               { label: 'Porque Jung adopta el estado de vacío del nirvana como premisa suya.', correct: false, feedback: 'Al revés: dice explícitamente «Yo, por el contrario… no deseo liberarme».' }
             ]
           },
           {
-            question: '2. ¡Cuidado con el orden del segundo razonamiento (R2)! ¿Cuál es la CONCLUSIÓN de R2?',
+            question: '2. En el segundo razonamiento (R2) el orden se invierte: ¿Cuál es la CONCLUSIÓN de R2?',
             options: [
               { label: '«Todo ello constituye para mí prodigios indescriptibles… la divinidad manifestándose».', correct: false, feedback: 'Eso viene DESPUÉS de «pues»: es la razón o premisa que explica por qué Jung no quiere liberarse del mundo.' },
-              { label: '«Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza».', correct: true, feedback: '¡Brillante! R2 invierte el orden: primero plantea la postura/conclusión de Jung y luego la justifica tras «pues».' }
+              { label: '«Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza».', correct: true, feedback: 'R2 invierte el orden: primero plantea la postura/conclusión de Jung y luego la justifica tras «pues».' }
             ]
           }
         ],
@@ -343,7 +343,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'a)', text: 'Tipo: yuxtapuesto (contrasta dos razonamientos independientes y opuestos con «Yo, por el contrario»; C1 no sirve de premisa a C2).' },
           { inciso: 'b)', text: 'Cantidad: dos (2) razonamientos simples.' },
           { inciso: 'c)', text: 'Premisa del primer razonamiento (P1): «El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza».' },
-          { inciso: 'd)', text: 'Conclusión del segundo razonamiento (C2, ¡en orden invertido antes de «pues»!): «Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza» (justificada después de «pues» por considerar que todo ello son prodigios indescriptibles).' }
+          { inciso: 'd)', text: 'Conclusión del segundo razonamiento (C2, en orden invertido antes de «pues»): «Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza» (justificada después de «pues» por considerar que todo ello son prodigios indescriptibles).' }
         ],
         caveat: 'Doble trampa evitada: (1) es yuxtapuesto, no en cadena; y (2) R2 está en orden invertido (conclusión → pues → premisa). Además compara este texto con el recorte defectuoso del libro en la p. 38.'
       },
@@ -374,14 +374,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué frase demuestra sin ninguna duda que la conclusión del R1 se convierte en premisa del R2?',
             options: [
-              { label: '«Por estos cuatro motivos» (retoma los puntos a–d recién deducidos para concluir que es oscurantista).', correct: true, feedback: '¡Exacto! El propio texto apunta con el dedo («Por estos cuatro motivos») a C1 para dar el siguiente paso deductivo.' },
+              { label: '«Por estos cuatro motivos» (retoma los puntos a–d recién deducidos para concluir que es oscurantista).', correct: true, feedback: 'El propio texto apunta con el dedo («Por estos cuatro motivos») a C1 para dar el siguiente paso deductivo.' },
               { label: '«Sin embargo, estos defectos no les impidieron…»', correct: false, feedback: 'Eso es una concesión histórica final que limita el alcance de la crítica, no un conector de inferencia encadenada.' }
             ]
           },
           {
             question: '2. Si comparas este texto con el Ejercicio 3 del Pentatlón VIII (p. 37–38), ¿cómo lo clasifica el propio libro base?',
             options: [
-              { label: 'Como razonamiento complejo encadenado (2 razonamientos principales en cadena).', correct: true, feedback: '¡Correcto! Allí se cita exactamente el núcleo positivismo → a–d → oscurantista como «complejo encadenado».' },
+              { label: 'Como razonamiento complejo encadenado (2 razonamientos principales en cadena).', correct: true, feedback: 'Allí se cita exactamente el núcleo positivismo → a–d → oscurantista como «complejo encadenado».' },
               { label: 'Como simple oración descriptiva sin inferencias.', correct: false, feedback: 'Contiene dos inferencias encadenadas explícitas.' }
             ]
           }
@@ -427,14 +427,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué afirma en realidad la pregunta retórica «¿Es sorprendente entonces que la agresión y la violencia sigan produciéndose…?»?',
             options: [
-              { label: 'Funciona como conclusión implícita afirmativa: «NO es nada sorprendente que sigan produciéndose la agresión y la violencia».', correct: true, feedback: '¡Exacto! El libro ya advirtió en el Cap. I (p. 10) que ciertas preguntas retóricas funcionan como proposiciones afirmadas.' },
-              { label: 'Es una duda genuina porque Fromm no sabe por qué existe violencia.', correct: false, feedback: 'Fromm acaba de explicar biológicamente la causa justo en la frase previa!' }
+              { label: 'Funciona como conclusión implícita afirmativa: «NO es nada sorprendente que sigan produciéndose la agresión y la violencia».', correct: true, feedback: 'El libro ya advirtió en el Cap. I (p. 10) que ciertas preguntas retóricas funcionan como proposiciones afirmadas.' },
+              { label: 'Es una duda genuina porque Fromm no sabe por qué existe violencia.', correct: false, feedback: 'Fromm acaba de explicar biológicamente la causa justo en la frase previa.' }
             ]
           },
           {
             question: '2. ¿Por qué clasificamos este pasaje como YUXTAPUESTO (con dos inferencias paralelas) y a quién pertenece la conclusión de R2?',
             options: [
-              { label: 'Porque C1 (no sorprende que haya violencia) no funge como premisa de la regla interna del prejuicio («no son personas → no deberían reaccionar como personas»); esa segunda inferencia describe la mentalidad racista que Fromm critica.', correct: true, feedback: '¡Excelente comprensión lectora y lógica! Distingues estructura yuxtapuesta + plano de cita del prejuicio frente a la voz de Fromm.' },
+              { label: 'Porque C1 (no sorprende que haya violencia) no funge como premisa de la regla interna del prejuicio («no son personas → no deberían reaccionar como personas»); esa segunda inferencia describe la mentalidad racista que Fromm critica.', correct: true, feedback: 'Distingues estructura yuxtapuesta + plano de cita del prejuicio frente a la voz de Fromm.' },
               { label: 'Porque Fromm mismo defiende que las personas racializadas no deben defenderse.', correct: false, feedback: 'Al contrario: Fromm denuncia la ceguera indignada de quienes ostentan el poder.' }
             ]
           }
@@ -465,7 +465,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 33–35',
     subtitle: 'Tetratlón VII (4 ejercicios) · Falacias, paralogismos y erratas editoriales del cuadernillo',
     summary: 'Una falacia (o paralogismo cuando es involuntaria, sofisma cuando busca engañar) parece psicológicamente persuasiva pero falla lógicamente porque sus premisas no sostienen la conclusión —ya sea por apelar a la multitud, al miedo, repetir en círculo o simplificar en exceso—.',
-    keyRule: 'Regla de oro del capítulo: analiza exactamente QUÉ falla entre las premisas dadas y la conclusión pretendida. Además, ten a la mano las advertencias editoriales del cuadernillo impreso (opciones repetidas a/b en Ej. 1, aclaración kantiana de «sujeto» en Ej. 3 y letra d) omitida en Ej. 4).',
+    keyRule: 'Criterio central del capítulo: analiza exactamente QUÉ falla entre las premisas dadas y la conclusión pretendida. Además, ten a la mano las advertencias editoriales del cuadernillo impreso (opciones repetidas a/b en Ej. 1, aclaración kantiana de «sujeto» en Ej. 3 y letra d) omitida en Ej. 4).',
     exercises: [
       {
         id: 'c7-e1',
@@ -482,9 +482,10 @@ window.PLP_CHAPTERS.push(
             { term: 'Generalización precipitada', def: 'Falacia distinta (distractor de a/b): saltar a una regla general tras ver apenas uno o dos casos.' }
           ]
         },
-        annotatedHtml: 'Para variar un poco el tono de nuestro escrito, abandonemos un momento el mundo de los libros y escuchemos la siguiente charla entre dos futuras mamás:<br>— <span class="hl hl-conc">Hacer escuchar música clásica a los fetos estimula su inteligencia</span>.<br>— ¿Qué pruebas tienes de ello?<br>— <span class="hl hl-premisa">Todos saben eso, todos dicen lo mismo</span>.<br><br><em>La falacia de la primera mamá del diálogo consiste en:</em>',
-        highlightNote: 'Rojo = tesis empírica que requeriría pruebas científicas («estimula su inteligencia»); Celeste = pretendida «prueba» ofrecida («Todos saben eso, todos dicen lo mismo» = apelación a la mayoría).',
+        annotatedHtml: 'Para variar un poco el tono de nuestro escrito, abandonemos un momento el mundo de los libros y escuchemos la siguiente charla entre dos futuras mamás:<br>— <span class="hl hl-conc">Hacer escuchar música clásica a los fetos estimula su inteligencia</span><br>— ¿Qué pruebas tienes de ello?<br>— <span class="hl hl-premisa">Todos saben eso, todos dicen lo mismo.</span>',
+        highlightNote: 'Rojo = tesis empírica que requeriría pruebas científicas («estimula su inteligencia»); Celeste = pretendida «prueba» ofrecida («Todos saben eso, todos dicen lo mismo.» = apelación a la mayoría).',
         consignas: [
+          'La falacia de la primera mamá del diálogo consiste en:',
           'a) Defender su tesis apoyándose en unos cuantos casos estudiados',
           'b) Defender su tesis apoyándose en unos cuantos casos estudiados [duplicado en el impreso]',
           'c) Defender su tesis apoyándose en el cariño que debe tenerse a los hijos',
@@ -497,13 +498,13 @@ window.PLP_CHAPTERS.push(
               { label: 'a) Defender su tesis apoyándose en unos cuantos casos estudiados.', correct: false, feedback: 'No menciona ningún estudio ni casos particulares; esa sería generalización precipitada (y en el PDF a y b aparecen duplicadas).' },
               { label: 'b) Defender su tesis apoyándose en unos cuantos casos estudiados.', correct: false, feedback: 'En el PDF impreso b) repite literalmente a a), y ninguna de las dos describe «todos dicen lo mismo».' },
               { label: 'c) Defender su tesis apoyándose en el cariño que debe tenerse a los hijos.', correct: false, feedback: 'La mamá no apela a la compasión ni al cariño (eso sería ad misericordiam), sino a que «todos saben eso».' },
-              { label: 'd) Defender su tesis apoyándose simplemente en las opiniones de la mayoría.', correct: true, feedback: '¡Exacto! «Todos saben eso, todos dicen lo mismo» es el sello clásico de la falacia ad populum.' }
+              { label: 'd) Defender su tesis apoyándose simplemente en las opiniones de la mayoría.', correct: true, feedback: '«Todos saben eso, todos dicen lo mismo» es el rasgo propio de la falacia ad populum.' }
             ]
           },
           {
             question: '2. ¿Qué prueba sí sería lógicamente pertinente para sostener esa tesis sobre música y fetos?',
             options: [
-              { label: 'Estudios experimentales o longitudinales controlados que comparen grupos con y sin exposición midiendo indicadores validados tras el nacimiento.', correct: true, feedback: '¡Correcto! La verdad científica exige evidencia controlada, nunca popularidad ni rumores.' },
+              { label: 'Estudios experimentales o longitudinales controlados que comparen grupos con y sin exposición midiendo indicadores validados tras el nacimiento.', correct: true, feedback: 'La verdad científica exige evidencia controlada, nunca popularidad ni rumores.' },
               { label: 'Preguntarle a cien personas más en la calle si también escucharon el mito.', correct: false, feedback: 'Eso solo ampliaría la misma apelación a la opinión popular sin medir hechos reales.' }
             ]
           }
@@ -533,9 +534,10 @@ window.PLP_CHAPTERS.push(
             { term: 'Evaluación lógica vs. creencia religiosa', def: 'Reconocer que una advertencia usa amenaza en vez de argumento no juzga la fe personal: solo constata que «amenazar con castigo» no es una prueba lógica.' }
           ]
         },
-        annotatedHtml: 'Yo testifico a cada uno que oye las palabras de la profecía de este libro: <span class="hl hl-premisa">si alguno pusiere adición a ella, pondrá Dios, sobre él, las plagas que están escritas en este libro: y si alguno quitare de las palabras de la profecía, quitará Dios su parte del libro de la vida, y de la ciudad santa, y de las cosas que están escritas en este libro</span>.<br><br><em>La falacia cometida en este fragmento consiste en que:</em>',
+        annotatedHtml: 'Yo testifico a cada uno que oye las palabras de la profecía de este libro: <span class="hl hl-premisa">si alguno pusiere adición a ella, pondrá Dios, sobre él, las plagas que están escritas en este libro: y si alguno quitare de las palabras de la profecía, quitará Dios su parte del libro de la vida, y de la ciudad santa, y de las cosas que están escritas en este libro.</span>',
         highlightNote: 'Celeste / advertencia coactiva = anuncio de plagas y exclusión del libro de la vida para quien añada o quite palabras (recurso intimidatorio en lugar de razones probatorias).',
         consignas: [
+          'La falacia cometida en este fragmento consiste en que:',
           'a) Quien escribió el fragmento se dedica a atacar la moralidad de sus adversarios para convencer de la justeza de su tesis',
           'b) Quien escribió el fragmento amenaza con usar la fuerza para convencer de la justeza de su tesis.',
           'c) Quien escribió el fragmento sólo repite en los argumentos lo que se dice en la tesis.',
@@ -546,7 +548,7 @@ window.PLP_CHAPTERS.push(
             question: '1. Marca la alternativa correcta según el análisis del libro base:',
             options: [
               { label: 'a) Ataca la moralidad de sus adversarios (ad hominem).', correct: false, feedback: 'No insulta la vida moral ni el carácter de un opositor; emite una advertencia de castigo.' },
-              { label: 'b) Quien escribió el fragmento amenaza con usar la fuerza para convencer de la justeza de su tesis.', correct: true, feedback: '¡Exacto! El anuncio de plagas y exclusión espiritual actúa como amenaza o coacción (ad baculum) en lugar de argumento.' },
+              { label: 'b) Quien escribió el fragmento amenaza con usar la fuerza para convencer de la justeza de su tesis.', correct: true, feedback: 'El anuncio de plagas y exclusión espiritual actúa como amenaza o coacción (ad baculum) en lugar de argumento.' },
               { label: 'c) Sólo repite en los argumentos lo dicho en la tesis (circularidad).', correct: false, feedback: 'No hay tautología circular aquí; hay una amenaza condicional («si alguno añade… recibirá plagas»).' },
               { label: 'd) Da un salto desde pocos casos a una regla universal (generalización precipitada).', correct: false, feedback: 'No cita ninguna muestra de casos particulares.' }
             ]
@@ -554,8 +556,8 @@ window.PLP_CHAPTERS.push(
           {
             question: '2. ¿Qué principio lógico fundamental viola la falacia ad baculum?',
             options: [
-              { label: 'Que el temor a una consecuencia o castigo NO vuelve verdadera una tesis ni refuta una duda.', correct: true, feedback: '¡Correcto! Una amenaza puede hacer que alguien calle por miedo, jamás demuestra que una proposición sea verdadera.' },
-              { label: 'Que toda frase que contiene la palabra «Dios» es automáticamente una amenaza.', correct: false, feedback: '¡Falso! La falacia reside específicamente en amenazar con plagas y castigo en vez de argumentar.' }
+              { label: 'Que el temor a una consecuencia o castigo NO vuelve verdadera una tesis ni refuta una duda.', correct: true, feedback: 'Una amenaza puede hacer que alguien calle por miedo, jamás demuestra que una proposición sea verdadera.' },
+              { label: 'Que toda frase que contiene la palabra «Dios» es automáticamente una amenaza.', correct: false, feedback: 'La falacia reside específicamente en amenazar con plagas y castigo en vez de argumentar.' }
             ]
           }
         ],
@@ -586,9 +588,10 @@ window.PLP_CHAPTERS.push(
             { term: 'Equivocación de término medio', def: 'Deslizamiento oculto en que una misma palabra («sujeto») cambia de significado entre la premisa mayor y la menor.' }
           ]
         },
-        annotatedHtml: 'En la segunda edición de la <em>Crítica de la razón pura</em>, Kant indica que el entero modo de proceder de la psicología racional se halla dominado por un paralogismo. Éste puede hacerse explícito mediante el silogismo siguiente: <span class="hl hl-premisa">(a) Lo que no puede pensarse de otro modo que, como sujeto, no existe de otro modo que como sujeto <span class="hl hl-ref">y es, por tanto, substancia</span>; (b) Un ser pensante, considerado meramente como tal, no puede ser pensado de otro modo que como sujeto;</span> <span class="hl hl-conn">(c) Por tanto</span>, <span class="hl hl-conc">existe solamente como sujeto, es decir, como substancia</span>.<br><br><em>Esta falacia de la psicología racional claramente explicitada por Kant consiste en que:</em>',
+        annotatedHtml: 'En la segunda edición de la <em>Crítica de la razón pura</em>, Kant indica que el entero modo de proceder de la psicología racional se halla dominado por un paralogismo. Éste puede hacerse explícito mediante el silogismo siguiente: <span class="hl hl-premisa">(a) Lo que no puede pensarse de otro modo que, como sujeto, no existe de otro modo que como sujeto <span class="hl hl-ref">y es, por tanto, substancia</span>; (b) Un ser pensante, considerado meramente como tal, no puede ser pensado de otro modo que como sujeto;</span> <span class="hl hl-conn">(c) Por tanto</span>, <span class="hl hl-conc">existe solamente como sujeto, es decir, como substancia</span>.',
         highlightNote: 'Mira la frase en ámbar al final de la premisa (a) («y es, por tanto, substancia») y compárala con la conclusión (c) («existe solamente como sujeto, es decir, como substancia»): dentro de la formulación resumida del libro base, la premisa mayor ya da por sentado lo que la conclusión pretende demostrar.',
         consignas: [
+          'Esta falacia de la psicología racional claramente explicitada por Kant consiste en que:',
           'a) Los representantes de la psicología racional sólo se dedican a atacar la moralidad de cada uno de sus adversarios.',
           'b) Los representantes de la psicología racional insinuarían amenazar con la fuerza para convencer de la justeza de su tesis',
           'c) Los representantes de la psicología racional repiten meramente en la conclusión lo ya dicho en las premisas.',
@@ -600,14 +603,14 @@ window.PLP_CHAPTERS.push(
             options: [
               { label: 'a) Ataque a la moralidad de adversarios.', correct: false, feedback: 'No ataca a nadie personalmente.' },
               { label: 'b) Amenaza con la fuerza.', correct: false, feedback: 'No hay coacción ni amenaza en el silogismo metafísico.' },
-              { label: 'c) Repiten meramente en la conclusión lo ya dicho en las premisas.', correct: true, feedback: '¡Exacto! Compara el cierre de (a) («y es, por tanto, substancia») con (c) («existe solamente como sujeto, es decir, como substancia»): esa circularidad corresponde a la clave c) del libro.' },
+              { label: 'c) Repiten meramente en la conclusión lo ya dicho en las premisas.', correct: true, feedback: 'Compara el cierre de (a) («y es, por tanto, substancia») con (c) («existe solamente como sujeto, es decir, como substancia»): esa circularidad corresponde a la clave c) del libro.' },
               { label: 'd) Apoyo en autoridad de una gran personalidad.', correct: false, feedback: 'Kant cita el silogismo como error de una escuela metafísica, no como apelación ciega a un famoso.' }
             ]
           },
           {
             question: '2. Además de la clave c) del cuadernillo, ¿qué precisión filosófica famosa añade Kant en la Crítica de la razón pura sobre la palabra «sujeto»?',
             options: [
-              { label: 'Que «sujeto» cambia de significado entre (a) —donde significa substancia real existente— y (b) —donde significa mero sujeto lógico del pensar (ambigüedad/equivocación).', correct: true, feedback: '¡Nivel experto! Así dominas tanto la clave oficial del libro como la explicación kantiana profunda.' },
+              { label: 'Que «sujeto» cambia de significado entre (a) —donde significa substancia real existente— y (b) —donde significa mero sujeto lógico del pensar (ambigüedad/equivocación).', correct: true, feedback: 'Así dominas tanto la clave oficial del libro como la explicación kantiana profunda.' },
               { label: 'Que la palabra «substancia» es un término puramente biológico de Darwin.', correct: false, feedback: 'Es un concepto filosófico metafísico sobre lo que existe por sí mismo, no biológico.' }
             ]
           }
@@ -631,7 +634,7 @@ window.PLP_CHAPTERS.push(
         citation: 'Jung, C. G., Energía psíquica y esencia del sueño, Paidós, Buenos Aires, 1954, pp. 159-160.',
         warnBadge: 'Errata PDF: falta la letra d)',
         meaning: {
-          context: 'Freud sostenía en gran parte de su teoría que todo sueño representa en el fondo la realización disfrazada de un deseo infantil (a menudo sexual o de dominio). Aquí Jung rechaza reducir toda la vida anímica y onírica a una única llave maestra.',
+          context: 'Freud sostenía en gran parte de su teoría que todo sueño representa en el fondo la realización disfrazada de un deseo infantil (a menudo sexual o de dominio). Aquí Jung rechaza reducir toda la vida anímica y onírica a una única causa explicativa.',
           plain: 'Para Jung, la psique humana nace de múltiples instintos, necesidades y factores físicos, culturales y psicológicos acumulados a lo largo de la historia humana. Por eso argumenta que intentar explicar todos los sueños apelando a un solo instinto infantil resulta «demasiado estrecho» y simplista: se requieren aportes de muchas ciencias del espíritu.',
           glossary: [
             { term: 'Arrangements', def: 'Palabra francesa usada en psicoanálisis y psicología adleriana para aludir a estrategias o ficciones inconscientes de dominio.' },
@@ -639,9 +642,10 @@ window.PLP_CHAPTERS.push(
             { term: 'Ciencias del espíritu', def: 'Expresión clásica de tradición alemana para las ciencias humanas y culturales (historia, antropología, mitología, psicología, filología).' }
           ]
         },
-        annotatedHtml: '«<span class="hl hl-ref">La concepción de los sueños como satisfacciones de deseos infantiles o como arrangements de orientación finalista al servicio de una intención infantil de dominio, es demasiado estrecha para dar cuenta de la esencia del sueño.</span> <span class="hl hl-premisa">El sueño, como todo elemento de la conexión psíquica, es una resultante de la totalidad de la psique. Por eso debemos estar preparados para encontrar en el sueño todo lo que desde épocas primitivas ha importado en la vida de la humanidad. La vida humana en sí no se limita a tal o cual instinto fundamental, sino se construye sobre una multitud de instintos, apetencias, necesidades y condicionamientos tanto físicos como psíquicos;</span> el sueño tampoco puede explicarse por tal o cual elemento, por seductora que parezca —en su simplicidad— tal explicación. Podemos estar seguros de que ésa es errónea, <span class="hl hl-conn">pues</span> <span class="hl hl-conc">ninguna teoría simplista de los instintos podría jamás abarcar la amplitud del alma humana, ni sondear sus misterios; por consiguiente, tampoco comprenderá los sueños, expresión del alma.</span> Para comprender el sueño, por lo menos en algo, precisamos instrumentos seleccionados trabajosamente de todos los sectores de las ciencias del espíritu».<br><br><em>La falacia cometida por Freud y denunciada por Jung consiste en que:</em>',
+        annotatedHtml: '«<span class="hl hl-ref">La concepción de los sueños como satisfacciones de deseos infantiles o como arrangements de orientación finalista al servicio de una intención infantil de dominio, es demasiado estrecha para dar cuenta de la esencia del sueño.</span> <span class="hl hl-premisa">El sueño, como todo elemento de la conexión psíquica, es una resultante de la totalidad de la psique. Por eso debemos estar preparados para encontrar en el sueño todo lo que desde épocas primitivas ha importado en la vida de la humanidad. La vida humana en sí no se limita a tal o cual instinto fundamental, sino se construye sobre una multitud de instintos, apetencias, necesidades y condicionamientos tanto físicos como psíquicos;</span> el sueño tampoco puede explicarse por tal o cual elemento, por seductora que parezca —en su simplicidad— tal explicación. Podemos estar seguros de que ésa es errónea, <span class="hl hl-conn">pues</span> <span class="hl hl-conc">ninguna teoría simplista de los instintos podría jamás abarcar la amplitud del alma humana, ni sondear sus misterios; por consiguiente, tampoco comprenderá los sueños, expresión del alma.</span> Para comprender el sueño, por lo menos en algo, precisamos instrumentos seleccionados trabajosamente de todos los sectores de las ciencias del espíritu».',
         highlightNote: 'Ámbar = tesis reduccionista rechazada; Celeste = complejidad multifactorial de la psique humana; Amarillo = «pues»; Rojo = crítica central contra toda «teoría simplista de los instintos».',
         consignas: [
+          'La falacia cometida por Freud y denunciada por Jung consiste en que:',
           'a) Freud complejiza innecesariamente el fenómeno de los sueños poniendo como pruebas un instinto',
           'b) Freud evade investigar el fenómeno de los sueños poniendo como pruebas un instinto',
           'c) Freud simplifica innecesariamente el fenómeno de los sueños poniendo como pruebas un instinto',
@@ -653,14 +657,14 @@ window.PLP_CHAPTERS.push(
             options: [
               { label: 'a) Freud complejiza innecesariamente el fenómeno…', correct: false, feedback: 'Dice exactamente lo opuesto: lo hace «demasiado estrecho» y «simplista», no demasiado complejo.' },
               { label: 'b) Freud evade investigar el fenómeno…', correct: false, feedback: 'Freud investigó profundamente los sueños; Jung critica su explicación estrecha/unilateral, no que evadiera el tema.' },
-              { label: 'c) Freud simplifica innecesariamente el fenómeno de los sueños poniendo como pruebas un instinto.', correct: true, feedback: '¡Exacto! «Demasiado estrecha», «por seductora que parezca en su simplicidad» y «ninguna teoría simplista de los instintos» confirman la clave c).' },
-              { label: '[d] Freud se apoya erradamente en la sabiduría de las épocas primitivas.', correct: false, feedback: 'Al contrario: Jung ES quien invoca incluir lo que ha importado desde épocas primitivas!' }
+              { label: 'c) Freud simplifica innecesariamente el fenómeno de los sueños poniendo como pruebas un instinto.', correct: true, feedback: '«Demasiado estrecha», «por seductora que parezca en su simplicidad» y «ninguna teoría simplista de los instintos» confirman la clave c).' },
+              { label: '[d] Freud se apoya erradamente en la sabiduría de las épocas primitivas.', correct: false, feedback: 'Al contrario: Jung ES quien invoca incluir lo que ha importado desde épocas primitivas.' }
             ]
           },
           {
             question: '2. ¿Por qué conviene distinguir qué significa este error como crítica argumentativa?',
             options: [
-              { label: 'Porque denuncia el reduccionismo explicativo: pretender explicar un fenómeno multifactorial completo apelando a un único factor exclusivo.', correct: true, feedback: '¡Muy bien! Tomar una causa parcial por toda la explicación vuelve simplista e insuficiente al argumento.' },
+              { label: 'Porque denuncia el reduccionismo explicativo: pretender explicar un fenómeno multifactorial completo apelando a un único factor exclusivo.', correct: true, feedback: 'Tomar una causa parcial por toda la explicación vuelve simplista e insuficiente al argumento.' },
               { label: 'Porque demuestra que los deseos infantiles nunca aparecen en ningún sueño.', correct: false, feedback: 'Jung no niega que puedan aparecer a veces; niega que baste reducir TODOS los sueños a un único instinto.' }
             ]
           }
@@ -689,7 +693,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 37–38',
     subtitle: 'Pentatlón VIII (5 ejercicios) · Síntesis final: ordenaciones dobles, estructuras complejas y erratas cotejadas',
     summary: 'El Pentatlón cierra el libro base poniendo a prueba todas las habilidades de los capítulos I al VII juntas: ordenaciones no estándar, argumentos anidados dentro de ejemplos, cadenas complejas y corrección crítica ante erratas de edición.',
-    keyRule: 'Regla de oro del capítulo: lee el párrafo completo dos veces antes de elegir una etiqueta rápida. En este Pentatlón hay un doble ciclo P→C en Fromm (Ej. 1), una estructura macro con 3 sub-ejemplos en Ardila & Bunge (Ej. 2) y un recorte tipográfico defectuoso en Jung p. 38 que debes cotejar con la p. 30 (Ej. 5).',
+    keyRule: 'Criterio central del capítulo: lee el párrafo completo dos veces antes de elegir una etiqueta rápida. En este Pentatlón hay un doble ciclo P→C en Fromm (Ej. 1), una estructura macro con 3 sub-ejemplos en Ardila & Bunge (Ej. 2) y un recorte tipográfico defectuoso en Jung p. 38 que debes cotejar con la p. 30 (Ej. 5).',
     exercises: [
       {
         id: 'c8-e1',
@@ -718,14 +722,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Cuál es el conector lógico que aparece repetido dos veces en el pasaje y qué papel cumple?',
             options: [
-              { label: '«por lo tanto» — en ambos casos antecede a la conclusión.', correct: true, feedback: '¡Exacto! Ambas apariciones de «por lo tanto» introducen respectivamente las dos formulaciones conclusivas sobre neurosis y enfermedad mental.' },
+              { label: '«por lo tanto» — en ambos casos antecede a la conclusión.', correct: true, feedback: 'Ambas apariciones de «por lo tanto» introducen respectivamente las dos formulaciones conclusivas sobre neurosis y enfermedad mental.' },
               { label: '«Para Freud» — antecede a las premisas.', correct: false, feedback: '«Para Freud» indica atribución de autoría (de quién es la tesis expuesta), no es el conector inferencial.' }
             ]
           },
           {
             question: '2. Al responder el inciso d) con rigor (sin disimular la estructura real del párrafo), ¿qué ordenación real ocurre y cómo se ubica frente a las 4 opciones impresas del libro?',
             options: [
-              { label: 'Ocurre en rigor un doble ciclo «premisas → conclusión → otra vez las premisas → conclusión»; entre las 4 opciones fijas impresas, la más cercana en continuidad es «premisas / conclusión / otra vez las premisas», aclarando el cierre doble.', correct: true, feedback: '¡Excelente honestidad analítica! No fuerzas el texto ni ocultas la última cláusula; explicas el doble ciclo P → C / P → C y su relación con la plantilla del cuadernillo.' },
+              { label: 'Ocurre en rigor un doble ciclo «premisas → conclusión → otra vez las premisas → conclusión»; entre las 4 opciones fijas impresas, la más cercana en continuidad es «premisas / conclusión / otra vez las premisas», aclarando el cierre doble.', correct: true, feedback: 'No fuerzas el texto ni ocultas la última cláusula; explicas el doble ciclo P → C / P → C y su relación con la plantilla del cuadernillo.' },
               { label: 'Es estrictamente «Conclusión / premisas» invertido.', correct: false, feedback: 'Al revés: empieza dando las premisas de la oposición y frustración, y solo tras «por lo tanto» llega la conclusión sobre neurosis.' }
             ]
           }
@@ -772,15 +776,15 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. En la estructura PRINCIPAL (macro) del fragmento, ¿qué conector enlaza la tesis con los tres casos y qué orden produce?',
             options: [
-              { label: 'Conector «dado que» (antecede a las premisas) · Orden: conclusión / premisas.', correct: true, feedback: '¡Exacto! Primero afirma «En cierto sentido, tenía razón» (conclusión global) y después de «dado que» expone las 3 razones paralelas.' },
+              { label: 'Conector «dado que» (antecede a las premisas) · Orden: conclusión / premisas.', correct: true, feedback: 'Primero afirma «En cierto sentido, tenía razón» (conclusión global) y después de «dado que» expone las 3 razones paralelas.' },
               { label: 'Conector «por consiguiente» (antecede a la conclusión) · Orden: premisas / conclusión.', correct: false, feedback: '«por consiguiente» aparece solo dentro del segundo ejemplo ilustrativo; el puente de todo el párrafo es «dado que».' }
             ]
           },
           {
             question: '2. ¿Cómo conviene responder el inciso e) («¿Cuántos razonamientos existen en este fragmento?»)?',
             options: [
-              { label: 'Hay 1 solo razonamiento y los ejemplos no contienen inferencia alguna.', correct: false, feedback: 'Observa que los propios ejemplos traen «por consiguiente» y «en consecuencia»!' },
-              { label: 'Explicitar ambos niveles: 1 argumento marco global (irrefutabilidad) respaldado por 3 casos/inferencias ilustrativas paralelas = 4 inferencias en total (o 3 casos paralelos subordinados bajo «dado que»).', correct: true, feedback: '¡Impecable! Distinguir el argumento global y los 3 sub-casos internos deja cero ambigüedad en la corrección.' }
+              { label: 'Hay 1 solo razonamiento y los ejemplos no contienen inferencia alguna.', correct: false, feedback: 'Observa que los propios ejemplos traen «por consiguiente» y «en consecuencia».' },
+              { label: 'Explicitar ambos niveles: 1 argumento marco global (irrefutabilidad) respaldado por 3 casos/inferencias ilustrativas paralelas = 4 inferencias en total (o 3 casos paralelos subordinados bajo «dado que»).', correct: true, feedback: 'Distinguir el argumento global y los 3 sub-casos internos deja cero ambigüedad en la corrección.' }
             ]
           }
         ],
@@ -796,7 +800,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'd)', text: 'Ordenación: conclusión / premisas en el argumento principal («En cierto sentido, tenía razón» → «dado que» → ejemplos).' },
           { inciso: 'e)', text: 'Cantidad de razonamientos: tres (3) inferencias ilustrativas paralelas subordinadas a un (1) argumento marco principal (4 inferencias en total si se suman marco + tres ejemplos internos).' }
         ],
-        caveat: '¡Gran ejemplo de cómo evitar el sesgo automático! No te limites a contar conectores sin ver cuál manda sobre todo el párrafo («dado que») y cuáles operan dentro de los ejemplos.'
+        caveat: 'Conviene distinguir la jerarquía del párrafo: no te limites a contar conectores sin ver cuál manda sobre todo el párrafo («dado que») y cuáles operan dentro de los ejemplos.'
       },
       {
         id: 'c8-e3',
@@ -812,9 +816,10 @@ window.PLP_CHAPTERS.push(
             { term: 'Complejo no encadenado (yuxtapuesto)', def: 'Dos o más razonamientos paralelos independientes cuyas conclusiones no alimentan al otro.' }
           ]
         },
-        annotatedHtml: '<span class="hl hl-premisa">El positivismo es fenomenista, es decir, se circunscribe a la descripción del comportamiento aparente.</span> <span class="hl hl-conn">Por consiguiente</span>, <span class="hl hl-mid">el conductismo [derivado de él] a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa.</span> <span class="hl hl-conn">Por estos cuatro motivos</span>, <span class="hl hl-conc">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo</span>.<br><br><em>¿A qué tipo de razonamiento complejo pertenece el anterior fragmento?</em>',
+        annotatedHtml: '<span class="hl hl-premisa">El positivismo es fenomenista, es decir, se circunscribe a la descripción del comportamiento aparente.</span> <span class="hl hl-conn">Por consiguiente</span>, <span class="hl hl-mid">el conductismo [derivado de él] a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa.</span> <span class="hl hl-conn">Por estos cuatro motivos</span>, <span class="hl hl-conc">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo.</span>',
         highlightNote: 'Celeste (P1: positivismo fenomenista) → Amarillo 1 («Por consiguiente») → Morado (C1/P2: rasgos a–d) → Amarillo 2 («Por estos cuatro motivos») → Rojo (C2: conductismo oscurantista).',
         consignas: [
+          '¿A qué tipo de razonamiento complejo pertenece el anterior fragmento?',
           'a) complejo encadenado',
           'b) complejo no encadenado'
         ],
@@ -822,14 +827,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. Elige la respuesta oficial del libro base:',
             options: [
-              { label: 'a) complejo encadenado', correct: true, feedback: '¡Correcto! C1 (los rasgos a–d deducidos del fenomenismo) sirve inmediatamente de premisa a C2 mediante «Por estos cuatro motivos».' },
+              { label: 'a) complejo encadenado', correct: true, feedback: 'C1 (los rasgos a–d deducidos del fenomenismo) sirve inmediatamente de premisa a C2 mediante «Por estos cuatro motivos».' },
               { label: 'b) complejo no encadenado', correct: false, feedback: 'Si no estuviera encadenado, la segunda inferencia no retomaría «Por estos cuatro motivos» la conclusión de la primera.' }
             ]
           },
           {
             question: '2. ¿Qué demuestra la frase «aun cuando critica el apriorismo y el idealismo»?',
             options: [
-              { label: 'Que matiza el alcance del veredicto sin destruir el enlace de la cadena lógica.', correct: true, feedback: '¡Exacto! Una aclaración concesiva dentro de C2 no convierte la cadena en no encadenada.' },
+              { label: 'Que matiza el alcance del veredicto sin destruir el enlace de la cadena lógica.', correct: true, feedback: 'Una aclaración concesiva dentro de C2 no convierte la cadena en no encadenada.' },
               { label: 'Que Bunge se contradice negando todo lo dicho antes.', correct: false, feedback: 'Solo precisa que criticar el idealismo no absuelve al conductismo de los otros cuatro defectos.' }
             ]
           }
@@ -868,7 +873,7 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué papel cumplen respectivamente los dos conectores «Puesto que» y «Así»?',
             options: [
-              { label: '«Puesto que» abre las premisas en el medio; «Así» cierra retomando de nuevo la conclusión al final.', correct: true, feedback: '¡Exacto! Ese doble puente confirma la arquitectura simétrica Conclusión / premisas / otra vez la conclusión.' },
+              { label: '«Puesto que» abre las premisas en el medio; «Así» cierra retomando de nuevo la conclusión al final.', correct: true, feedback: 'Ese doble puente confirma la arquitectura simétrica Conclusión / premisas / otra vez la conclusión.' },
               { label: 'Ambos introducen premisas nuevas después del cierre.', correct: false, feedback: '«Así» funciona como «Por lo tanto / De este modo», introduciendo la reiteración conclusiva.' }
             ]
           },
@@ -878,13 +883,13 @@ window.PLP_CHAPTERS.push(
               { label: 'premisas / conclusión', correct: false, feedback: 'La primera oración ya anticipa la conclusión antes de «Puesto que».' },
               { label: 'conclusión / premisas', correct: false, feedback: 'Le falta registrar que tras «Así» se vuelve a formular la conclusión.' },
               { label: 'premisas / conclusión / otra vez las premisas', correct: false, feedback: 'Ese orden es al revés del pasaje (aquí abre y cierra con la conclusión).' },
-              { label: 'Conclusión / premisas / otra vez la conclusión', correct: true, feedback: '¡Perfecto! Empieza con «pocas posibilidades de alcanzar su objetivo», fundamenta tras «Puesto que» y vuelve a cerrar tras «Así».' }
+              { label: 'Conclusión / premisas / otra vez la conclusión', correct: true, feedback: 'Empieza con «pocas posibilidades de alcanzar su objetivo», fundamenta tras «Puesto que» y vuelve a cerrar tras «Así».' }
             ]
           }
         ],
         hints: [
-          'Compara la primera oración con la última: ¿dicen en esencia la misma idea con palabras distintas?',
-          'Observa la pista visual infalible de los dos conectores: primero «Puesto que» (→ premisas) y luego «Así» (→ conclusión).'
+          'Compara la primera oración con la última: ¿formulan ambas la misma tesis con palabras distintas?',
+          'Fíjate en la secuencia de conectores: primero «Puesto que» (→ premisas) y luego «Así» (→ conclusión).'
         ],
         logicMap: 'Conclusión inicial ("quien solo busca admiración rara vez la logra") ◀──[Puesto que]── Premisas (éxito requiere interés auténtico; políticos pierden interés por narcisismo) ──[Así]──▶ Otra vez la conclusión ("no es admirable ni se siente admirado")',
         solutionSteps: [
@@ -905,11 +910,11 @@ window.PLP_CHAPTERS.push(
           plain: 'En R1, el ideal del indio parte de buscar el nirvana y querer liberarse de la naturaleza, concluyendo de ello alcanzar indiferencia y vacío. En R2, Jung afirma lo opuesto (no querer liberarse de los hombres, ni de sí ni de la naturaleza —erróneamente impreso como «recuerdos, …los hombres» en la p. 38—), y aporta como razón justificatoria tras «ya que» que todo ello constituye para él prodigios indescriptibles.',
           glossary: [
             { term: 'Cotejo editorial (p. 38 vs. p. 30)', def: 'La p. 38 imprimió «No deseo ni recuerdos, …los hombres»; al volver a la p. 30 del mismo libro se lee la frase íntegra correcta: «No deseo ni liberarme de los hombres…».' },
-            { term: 'Consigna selectiva', def: 'El ejercicio pide resaltar SOLO las premisas (celeste) de ambos razonamientos; ¡no confundirlas con las conclusiones!' }
+            { term: 'Consigna selectiva', def: 'El ejercicio pide resaltar SOLO las premisas (celeste) de ambos razonamientos; sin confundirlas con las conclusiones.' }
           ]
         },
-        annotatedHtml: '<span class="hl hl-premisa">El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza</span> <span class="hl hl-conn">y, por consiguiente</span>, <span class="hl hl-conc">quiere alcanzar en la meditación el estado de indiferencia y de vacío</span>. <span class="hl hl-conc">Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni [liberar]me de los hombres [impreso con errata en p. 38: «recuerdos, …los hombres»], ni de mí, ni de la naturaleza</span>, <span class="hl hl-conn">ya que</span> <span class="hl hl-premisa">todo ello constituye para mí prodigios indescriptibles</span>.',
-        highlightNote: 'La consigna del Pentatlón pide resaltar en CELESTE solo las premisas de ambos razonamientos: en R1 están ANTES de «y, por consiguiente»; en R2 están DESPUÉS de «ya que» (orden invertido). Las partes en rojo muestran las conclusiones (que no deben marcarse como premisas).',
+        annotatedHtml: '<span class="hl hl-premisa">El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza</span> <span class="hl hl-conn">y, por consiguiente</span>, <span class="hl hl-conc">quiere alcanzar en la meditación el estado de indiferencia y de vacío</span>. <span class="hl hl-conc">Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza y de las imágenes psíquicas. No deseo ni recuerdos, …los hombres, ni de mí, ni de la naturaleza</span>, <span class="hl hl-conn">ya que</span> <span class="hl hl-premisa">todo ello constituye para mí prodigios indescriptibles</span>.',
+        highlightNote: 'Se conserva arriba el texto literal impreso en la p. 38 («…ni recuerdos, …los hombres» = «…ni liberarme de los hombres…» en la p. 30). La consigna pide resaltar en CELESTE solo las premisas de ambos razonamientos: en R1 están ANTES de «y, por consiguiente»; en R2 están DESPUÉS de «ya que» (orden invertido).',
         consignas: [
           'Resaltas con celeste las premisas del primer razonamiento y las del segundo.'
         ],
@@ -917,14 +922,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Cuál es la premisa del SEGUNDO razonamiento (el de Jung) y por qué aparece al final?',
             options: [
-              { label: '«todo ello constituye para mí prodigios indescriptibles» — porque R2 está invertido mediante el conector «ya que».', correct: true, feedback: '¡Brillante! Quien marca mecánicamente «Yo, por el contrario, quiero perseverar…» como premisa cae en la trampa del orden invertido.' },
+              { label: '«todo ello constituye para mí prodigios indescriptibles» — porque R2 está invertido mediante el conector «ya que».', correct: true, feedback: 'Quien marca mecánicamente «Yo, por el contrario, quiero perseverar…» como premisa cae en la trampa del orden invertido.' },
               { label: '«Yo, por el contrario, quiero perseverar en la concepción viva de la naturaleza».', correct: false, feedback: 'Cuidado: esa es la CONCLUSIÓN que Jung sostiene. La razón por la cual la sostiene viene tras «ya que».' }
             ]
           },
           {
             question: '2. ¿Qué errata de edición presenta la línea 4 de este ejercicio en la p. 38 del PDF impreso?',
             options: [
-              { label: 'Imprime «No deseo ni recuerdos, …los hombres» por un recorte defectuoso de «No deseo ni liberarme de los hombres…» (visible completo en el Cap. VI, p. 30).', correct: true, feedback: '¡Exacto! Verificar contra la p. 30 del mismo libro restaura el sentido lógico completo del pasaje.' },
+              { label: 'Imprime «No deseo ni recuerdos, …los hombres» por un recorte defectuoso de «No deseo ni liberarme de los hombres…» (visible completo en el Cap. VI, p. 30).', correct: true, feedback: 'Verificar contra la p. 30 del mismo libro restaura el sentido lógico completo del pasaje.' },
               { label: 'Cambia el nombre de Carl Jung por el de Sigmund Freud.', correct: false, feedback: 'La atribución a C. G. Jung, Recuerdos…, pág. 325 se mantiene igual en ambas páginas.' }
             ]
           }
@@ -938,7 +943,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'Celeste R1:', text: 'Premisas del primer razonamiento: «El objetivo del indio no es la perfección moral, sino el estado de nirvana. Quiere liberarse de la naturaleza» (situadas antes de «y, por consiguiente, quiere alcanzar en la meditación el estado de indiferencia y de vacío»).' },
           { inciso: 'Celeste R2:', text: 'Premisa del segundo razonamiento: «todo ello constituye para mí prodigios indescriptibles» (introducida por «ya que» en p. 38 —«pues» en p. 30— después de la postura/conclusión invertida «Yo, por el contrario, quiero perseverar… No deseo ni [liberar]me…»).' }
         ],
-        caveat: 'Corrección editorial indispensable (p. 38 vs. p. 30): la p. 38 imprime por descuido «No deseo ni recuerdos, …los hombres, ni de mí, ni de la naturaleza». Al cotejar con el Tetratlón VI, Ej. 2 (p. 30), el texto auténtico es «No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza, pues todo ello…». ¡Y felicitaciones por completar los 33 ejercicios del libro base!'
+        caveat: 'Corrección editorial indispensable (p. 38 vs. p. 30): la p. 38 imprime por descuido «No deseo ni recuerdos, …los hombres, ni de mí, ni de la naturaleza». Al cotejar con el Tetratlón VI, Ej. 2 (p. 30), el texto auténtico es «No deseo ni liberarme de los hombres, ni de mí, ni de la naturaleza, pues todo ello…».'
       }
     ]
   }

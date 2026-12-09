@@ -155,7 +155,7 @@
     if (pickedOpt) {
       feedbackHtml = `
         <div class="quiz-feedback show ${pickedOpt.correct ? 'ok' : 'bad'}" role="status">
-          <strong>${pickedOpt.correct ? '✓ ¡Correcto!' : '✗ Revisa este punto:'}</strong> ${escapeHtml(pickedOpt.feedback)}
+          <strong>${pickedOpt.correct ? '✓ Correcto:' : '✗ Revisa este punto:'}</strong> ${escapeHtml(pickedOpt.feedback)}
         </div>`;
     } else {
       feedbackHtml = '<div class="quiz-feedback" role="status"></div>';
@@ -216,26 +216,10 @@
         </header>
 
         <div class="ex-body">
-          <!-- 1. COMPRENDER EL TEXTO -->
-          <section class="meaning-box" aria-label="Comprensión del texto y significado">
-            <div class="block-label">1 · Comprender el texto y su significado</div>
-            <div class="meaning-grid">
-              <div class="meaning-item">
-                <strong>Contexto del fragmento</strong>
-                <p>${escapeHtml(ex.meaning.context)}</p>
-              </div>
-              <div class="meaning-item">
-                <strong>¿Qué dice en palabras sencillas?</strong>
-                <p>${escapeHtml(ex.meaning.plain)}</p>
-              </div>
-            </div>
-            ${glossaryHtml ? `<div class="glossary-row">${glossaryHtml}</div>` : ''}
-          </section>
-
-          <!-- 2. CITA ORIGINAL + MARCACIÓN ANALÍTICA -->
+          <!-- 1. TEXTO COMPLETO DEL LIBRO BASE + CONSIGNAS -->
           <section class="quote-wrapper${allHighlightsOn ? ' highlights-on' : ''}" id="quote-${escapeHtml(ex.id)}">
             <div class="quote-topbar">
-              <span class="block-label" style="margin-bottom:0;">2 · Fragmento original del libro y consignas</span>
+              <span class="block-label" style="margin-bottom:0;">1 · Texto completo del libro base y consignas</span>
               <button type="button"
                       class="btn-highlight-toggle${allHighlightsOn ? ' is-on' : ''}"
                       data-quote-id="quote-${escapeHtml(ex.id)}"
@@ -245,7 +229,6 @@
             </div>
             <blockquote class="quote-text">${ex.annotatedHtml}</blockquote>
             <p class="quote-source">Fuente: ${escapeHtml(ex.citation)}</p>
-            ${ex.supportCardHtml ? `<div class="support-card-box">${ex.supportCardHtml}</div>` : ''}
             <div class="hl-note-box">
               <strong>Guía de colores en este fragmento:</strong> ${escapeHtml(ex.highlightNote)}
             </div>
@@ -253,6 +236,23 @@
               <strong>Consignas originales de <em>Pensamiento Lógico-5</em>:</strong>
               <ul>${consignasHtml}</ul>
             </div>
+          </section>
+
+          <!-- 2. EXPLICACIÓN DEL TEXTO Y SU SIGNIFICADO -->
+          <section class="meaning-box" aria-label="Explicación del texto y significado">
+            <div class="block-label">2 · Explicación del texto y su significado</div>
+            <div class="meaning-grid">
+              <div class="meaning-item">
+                <strong>Contexto del fragmento</strong>
+                <p>${escapeHtml(ex.meaning.context)}</p>
+              </div>
+              <div class="meaning-item">
+                <strong>¿Qué dice el texto?</strong>
+                <p>${escapeHtml(ex.meaning.plain)}</p>
+              </div>
+            </div>
+            ${glossaryHtml ? `<div class="glossary-row">${glossaryHtml}</div>` : ''}
+            ${ex.supportCardHtml ? `<div class="support-card-box">${ex.supportCardHtml}</div>` : ''}
           </section>
 
           <!-- 3. PRÁCTICA INTERACTIVA GUIADA + PISTAS -->
@@ -397,7 +397,7 @@
         const fb = quizCard.querySelector('.quiz-feedback');
         if (fb) {
           fb.className = `quiz-feedback show ${chosen.correct ? 'ok' : 'bad'}`;
-          fb.innerHTML = `<strong>${chosen.correct ? '✓ ¡Correcto!' : '✗ Revisa este punto:'}</strong> ${escapeHtml(chosen.feedback)}`;
+          fb.innerHTML = `<strong>${chosen.correct ? '✓ Correcto:' : '✗ Revisa este punto:'}</strong> ${escapeHtml(chosen.feedback)}`;
         }
       }
 

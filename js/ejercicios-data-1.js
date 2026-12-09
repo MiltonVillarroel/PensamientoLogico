@@ -16,7 +16,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 10–11',
     subtitle: 'Tetratlón I (4 ejercicios) · Premisas, conclusión, indicadores lógicos y ordenación',
     summary: 'Antes de evaluar si un argumento es bueno o malo, el primer paso es reconocer qué parte funciona como apoyo (premisa), qué afirmación se intenta sostener (conclusión) y qué palabra conecta ambas partes.',
-    keyRule: 'Regla de oro del capítulo: no confíes en la posición física en el párrafo. Pregunta siempre «¿qué afirma defender el autor?» (conclusión) y «¿qué razones da para ello?» (premisas). Conectores como «entonces», «de ese modo» o «de tal manera» anuncian la conclusión; conectores como «ya que» o «porque» anuncian las premisas.',
+    keyRule: 'Criterio central del capítulo: no confíes en la posición física en el párrafo. Pregunta siempre «¿qué afirma defender el autor?» (conclusión) y «¿qué razones da para ello?» (premisas). Conectores como «entonces», «de ese modo» o «de tal manera» anuncian la conclusión; conectores como «ya que» o «porque» anuncian las premisas.',
     exercises: [
       {
         id: 'c1-e1',
@@ -47,7 +47,7 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué papel cumple la palabra «entonces» en este fragmento según la lectura del libro?',
             options: [
               { label: 'Antecede a las premisas o razones del autor.', correct: false, feedback: 'Fíjate en lo que viene después de «entonces»: la fórmula sobre el instinto de muerte, que es justo lo que Freud quiere respaldar.' },
-              { label: 'Antecede a la conclusión (o consecuencia propuesta).', correct: true, feedback: '¡Exacto! En la estructura «Si [supuesto], entonces [tesis]», el indicador «entonces» introduce la conclusión condicionada.' },
+              { label: 'Antecede a la conclusión (o consecuencia propuesta).', correct: true, feedback: 'En la estructura «Si [supuesto], entonces [tesis]», el indicador «entonces» introduce la conclusión condicionada.' },
               { label: 'Solo sirve como adorno literario sin valor lógico.', correct: false, feedback: 'No es un adorno: marca la transición desde el supuesto biológico hacia la tesis psicoanalítica.' }
             ]
           },
@@ -55,7 +55,7 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Qué ordenación presenta la estructura del texto y qué precaución exige Copi & Cohen?',
             options: [
               { label: 'Conclusión / premisas; además prueba empíricamente la verdad del psicoanálisis.', correct: false, feedback: 'El orden es al revés y tampoco prueba empíricamente nada porque abre con un «Si aceptamos…».' },
-              { label: 'Premisas (supuesto) / conclusión propuesta; queda condicionado a que aceptemos el punto de partida.', correct: true, feedback: '¡Muy bien! Primero aparece el supuesto y luego la conclusión. Como empieza con «Si aceptamos…», la derivación queda condicionada.' }
+              { label: 'Premisas (supuesto) / conclusión propuesta; queda condicionado a que aceptemos el punto de partida.', correct: true, feedback: 'Primero aparece el supuesto y luego la conclusión. Como empieza con «Si aceptamos…», la derivación queda condicionada.' }
             ]
           }
         ],
@@ -100,14 +100,14 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué frase expresa la conclusión que Fromm extrae de su definición de respeto?',
             options: [
               { label: '«Respeto no significa temor y sumisa reverencia».', correct: false, feedback: 'Esa es parte de la aclaración conceptual previa (qué NO es respeto), usada para construir la premisa.' },
-              { label: '«El respeto implica la ausencia de explotación».', correct: true, feedback: '¡Correcto! Viene inmediatamente después del indicador «De ese modo» y cierra la idea como consecuencia lógica.' },
+              { label: '«El respeto implica la ausencia de explotación».', correct: true, feedback: 'Viene inmediatamente después del indicador «De ese modo» y cierra la idea como consecuencia lógica.' },
               { label: '«Respicere = mirar».', correct: false, feedback: 'Es la raíz etimológica dentro de las razones previas.' }
             ]
           },
           {
             question: '2. ¿Qué función tiene la expresión «De ese modo» y cuál es la ordenación?',
             options: [
-              { label: 'Antecede a la conclusión · Orden: premisas / conclusión.', correct: true, feedback: '¡Perfecto! Primero aparecen las definiciones (premisas) y el cierre con «De ese modo» introduce la conclusión.' },
+              { label: 'Antecede a la conclusión · Orden: premisas / conclusión.', correct: true, feedback: 'Primero aparecen las definiciones (premisas) y el cierre con «De ese modo» introduce la conclusión.' },
               { label: 'Antecede a las premisas · Orden: conclusión / premisas.', correct: false, feedback: 'Si antecediera a las premisas, lo que sigue tendría que justificar lo anterior, pero «la ausencia de explotación» se deriva de mirar y dejar crecer al otro.' }
             ]
           }
@@ -152,7 +152,7 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Cuál es el conector lógico que enlaza la explicación histórica con la conclusión?',
             options: [
               { label: '«por un lado / por el otro»', correct: false, feedback: 'Esos ordenan la enumeración de las dos premisas, no conectan premisas con conclusión.' },
-              { label: '«De tal manera»', correct: true, feedback: '¡Correcto! Resume el doble fundamento expuesto antes para extraer la síntesis conclusiva.' },
+              { label: '«De tal manera»', correct: true, feedback: 'Resume el doble fundamento expuesto antes para extraer la síntesis conclusiva.' },
               { label: '«cuyo primer resultado fue»', correct: false, feedback: 'Introduce una consecuencia histórica complementaria dentro de la frase final.' }
             ]
           },
@@ -160,7 +160,7 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Qué tipo de conector y qué ordenación corresponden?',
             options: [
               { label: 'Conector que antecede a las premisas · Orden: conclusión / premisas.', correct: false, feedback: 'Primero describe la necesidad del trabajo y el lazo del amor; solo al final concluye que Eros y Ananké son los padres de la cultura.' },
-              { label: 'Conector que antecede a la conclusión · Orden: premisas / conclusión.', correct: true, feedback: '¡Exacto! Primero van los dos fundamentos empíricos y luego la conclusión introducida por «De tal manera».' }
+              { label: 'Conector que antecede a la conclusión · Orden: premisas / conclusión.', correct: true, feedback: 'Primero van los dos fundamentos empíricos y luego la conclusión introducida por «De tal manera».' }
             ]
           }
         ],
@@ -183,7 +183,7 @@ window.PLP_CHAPTERS.push(
         title: 'Bertrand Russell y la diversidad de intereses',
         page: 'p. 11',
         citation: 'Russell, Bertrand, La conquista de la felicidad, Debolsillo, España, 2003, p. 97.',
-        warnBadge: 'Orden invertido (¡cuidado con «si»!)',
+        warnBadge: 'Orden invertido (atención a «si»)',
         meaning: {
           context: 'El filósofo y matemático británico Bertrand Russell aconseja en La conquista de la felicidad evitar poner todo el sentido de la vida en un único proyecto u obsesión.',
           plain: 'Russell sostiene que alguien con intereses variados (arte, amigos, trabajo, pasatiempos, lectura) es menos vulnerable a la mala suerte, porque si una de esas áreas fracasa o se pierde, todavía cuenta con otras fuentes de alegría donde apoyarse.',
@@ -205,14 +205,14 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Cuál de las dos cláusulas del párrafo es la CONCLUSIÓN que Russell quiere demostrar?',
             options: [
               { label: '«si le falla una de las cosas siempre puede recurrir a otra».', correct: false, feedback: 'Esa es la razón práctica que explica por qué no quedamos vulnerables. Va después de «ya que».' },
-              { label: '«Cuantas más cosas le interesen a un hombre, más oportunidades de felicidad tendrá, y menos expuesto estará a los caprichos del destino».', correct: true, feedback: '¡Muy bien! Aunque aparece primero en el texto, es la tesis que Russell fundamenta después.' }
+              { label: '«Cuantas más cosas le interesen a un hombre, más oportunidades de felicidad tendrá, y menos expuesto estará a los caprichos del destino».', correct: true, feedback: 'Aunque aparece primero en el texto, es la tesis que Russell fundamenta después.' }
             ]
           },
           {
             question: '2. ¿Cuál es el conector principal entre razón y tesis, y qué ordenación tiene el párrafo?',
             options: [
-              { label: 'Conector «ya que» (antecede a las premisas) · Orden: conclusión / premisas.', correct: true, feedback: '¡Excelente! Evitaste la trampa mecánica de pensar que toda conclusión va siempre al final.' },
-              { label: 'Conector «si» (antecede a la conclusión) · Orden: premisas / conclusión.', correct: false, feedback: '¡Cuidado! Aquí «si» está subordinado dentro de la premisa («si le falla una…»). El nexo entre tesis y razón es «ya que».' }
+              { label: 'Conector «ya que» (antecede a las premisas) · Orden: conclusión / premisas.', correct: true, feedback: 'Evitaste la trampa mecánica de pensar que toda conclusión va siempre al final.' },
+              { label: 'Conector «si» (antecede a la conclusión) · Orden: premisas / conclusión.', correct: false, feedback: 'Aquí «si» está subordinado dentro de la premisa («si le falla una…»). El nexo entre tesis y razón es «ya que».' }
             ]
           }
         ],
@@ -227,7 +227,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'c)', text: 'Tipo de conector: antecede a las premisas.' },
           { inciso: 'd)', text: 'Ordenación: conclusión / premisas.' }
         ],
-        caveat: 'Trampa clásica: confundir la palabra «si» dentro de la premisa con un indicador global. Aquí el puente entre premisa y conclusión es «ya que».'
+        caveat: 'Error frecuente: confundir la palabra «si» dentro de la premisa con un indicador global. Aquí el puente entre premisa y conclusión es «ya que».'
       }
     ]
   },
@@ -242,7 +242,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 14–15',
     subtitle: 'Tetratlón II (4 ejercicios) · Tesis refutada, contratesis y análisis crítico de argumentos',
     summary: 'Demostrar es aportar razones a favor de una tesis; refutar es ofrecer contraargumentos para rechazar o limitar una tesis ajena. Nunca hay que confundir «lo que el autor ataca» con «lo que el autor defiende», ni suponer que refutar una mala razón demuestra automáticamente lo opuesto.',
-    keyRule: 'Regla de oro del capítulo: distingue siempre 3 piezas en una refutación: (1) la tesis adversaria atacada, (2) los contraargumentos usados para atacarla y (3) la contratesis que propone el autor. Que alguien rechace «A» no significa que rechace todo aspecto relacionado con «A» (ojo con las concesiones como «sin embargo»).',
+    keyRule: 'Criterio central del capítulo: distingue siempre 3 piezas en una refutación: (1) la tesis adversaria atacada, (2) los contraargumentos usados para atacarla y (3) la contratesis que propone el autor. Que alguien rechace «A» no significa que rechace todo aspecto relacionado con «A» (ojo con las concesiones como «sin embargo»).',
     exercises: [
       {
         id: 'c2-e1',
@@ -271,14 +271,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué tesis exacta está refutando el pasaje?',
             options: [
-              { label: 'Que las conclusiones de esa psicología («judía») tengan validez universal para todo grupo.', correct: true, feedback: '¡Exacto! Eso es precisamente lo que califica de «error completamente imperdonable» al comenzar.' },
+              { label: 'Que las conclusiones de esa psicología («judía») tengan validez universal para todo grupo.', correct: true, feedback: 'Eso es precisamente lo que califica de «error completamente imperdonable» al comenzar.' },
               { label: 'Que exista la psicología china o india en el mundo.', correct: false, feedback: 'No niega que existan; las usa como comparación para rechazar su aplicabilidad universal.' }
             ]
           },
           {
             question: '2. Desde el pensamiento lógico actual, ¿qué falla crítica tiene este argumento aunque su estructura sea de refutación?',
             options: [
-              { label: 'Que el origen étnico o geográfico de un autor no refuta la validez científica ni empírica de una teoría.', correct: true, feedback: '¡Exacto! Evaluar la estructura del texto es una cosa; sus generalizaciones raciales carecen de evidencia controlada y caen en descalificación por origen.' },
+              { label: 'Que el origen étnico o geográfico de un autor no refuta la validez científica ni empírica de una teoría.', correct: true, feedback: 'Evaluar la estructura del texto es una cosa; sus generalizaciones raciales carecen de evidencia controlada y caen en descalificación por origen.' },
               { label: 'Que como Jung era psiquiatra famoso, su argumento es automáticamente verdadero.', correct: false, feedback: 'Eso sería apelar a la autoridad sin revisar evidencias.' }
             ]
           }
@@ -322,15 +322,15 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué palabra vuelve vulnerable a la tesis que Russell ataca?',
             options: [
-              { label: '«tiene que deberse a algún trastorno psicológico» (carácter absoluto/necesario).', correct: true, feedback: '¡Exacto! Cuando alguien afirma que algo ocurre «siempre» o «necesariamente», un solo contraejemplo razonable basta para refutarlo.' },
+              { label: '«tiene que deberse a algún trastorno psicológico» (carácter absoluto/necesario).', correct: true, feedback: 'Cuando alguien afirma que algo ocurre «siempre» o «necesariamente», un solo contraejemplo razonable basta para refutarlo.' },
               { label: '«es habitual suponer».', correct: false, feedback: 'Eso solo describe que mucha gente piensa así; lo refutado es la relación necesaria entre discrepancia y trastorno.' }
             ]
           },
           {
             question: '2. ¿Significa la contratesis de Russell que estar en conflicto con todo entorno sea siempre bueno?',
             options: [
-              { label: 'Sí, para Russell todo joven rebelde siempre tiene la razón.', correct: false, feedback: '¡Cuidado con exagerar! Russell mismo concede que suele ser una desgracia, y limita el «mérito» a entornos estúpidos, prejuiciosos o crueles.' },
-              { label: 'No; solo refuta el «necesariamente» y precisa que en entornos prejuiciosos o crueles disentir es un mérito.', correct: true, feedback: '¡Correcto! Matizar el alcance exacto evita caer en la falacia del extremo opuesto.' }
+              { label: 'Sí, para Russell todo joven rebelde siempre tiene la razón.', correct: false, feedback: 'Russell mismo concede que suele ser una desgracia, y limita el «mérito» a entornos estúpidos, prejuiciosos o crueles.' },
+              { label: 'No; solo refuta el «necesariamente» y precisa que en entornos prejuiciosos o crueles disentir es un mérito.', correct: true, feedback: 'Matizar el alcance exacto evita caer en la falacia del extremo opuesto.' }
             ]
           }
         ],
@@ -363,8 +363,8 @@ window.PLP_CHAPTERS.push(
             { term: 'Concesión argumentativa', def: 'Reconocer méritos reales del adversario («Sin embargo, estos defectos no les impidieron…») sin abandonar la crítica principal.' }
           ]
         },
-        annotatedHtml: '… el conductismo <span class="hl hl-premisa">a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa</span>. <span class="hl hl-conn">Por estos cuatro motivos</span>, <span class="hl hl-conc">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo</span>. <span class="hl hl-ref">[Tesis implícita refutada: que ese enfoque baste como psicología científica completa.]</span> <span class="hl hl-mid">Sin embargo, estos defectos no les impidieron a Watson, Skinner (ambos conductistas) y otros hacer importantes descubrimientos en el campo de la memoria y del aprendizaje, así como mejorar el rigor en la experimentación psicológica e inaugurar la terapia del comportamiento, que, aunque limitada, es exitosa</span>.',
-        highlightNote: 'Celeste = 4 razones críticas (a–d); Amarillo = «Por estos cuatro motivos»; Rojo = juicio crítico principal («es oscurantista»); Morado = matiz de equilibrio («Sin embargo…» reconoce aportes concretos).',
+        annotatedHtml: '… el conductismo <span class="hl hl-premisa">a) niega la existencia misma de procesos mentales, o al menos niega la posibilidad de estudiarlos científicamente; b) se rehúsa a aprender de la neurociencia, la que trata de cosas y procesos en su mayor parte invisibles al ojo desnudo; c) desconfía de toda teoría, y d) se niega a explicar lo que observa</span>. <span class="hl hl-conn">Por estos cuatro motivos</span>, <span class="hl hl-conc">el conductismo es oscurantista aun cuando critica el apriorismo y el idealismo</span>. <span class="hl hl-mid">Sin embargo, estos defectos no les impidieron a Watson, Skinner (ambos conductistas) y otros hacer importantes descubrimientos en el campo de la memoria y del aprendizaje, así como mejorar el rigor en la experimentación psicológica e inaugurar la terapia del comportamiento, que, aunque limitada, es exitosa</span>.',
+        highlightNote: 'Celeste = 4 razones críticas (a–d); Amarillo = «Por estos cuatro motivos»; Rojo = juicio crítico principal («es oscurantista»); Morado = matiz de equilibrio («Sin embargo…» reconoce aportes concretos). La tesis adversaria refutada queda implícita en el contexto («que ese enfoque baste como psicología científica»).',
         consignas: [
           'a) ¿Quién refuta?',
           'b) ¿Cuál es la tesis refutada?',
@@ -375,14 +375,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué error frecuente hay que evitar al identificar «la tesis refutada» (inciso b) en este fragmento?',
             options: [
-              { label: 'Confundir «el conductismo es oscurantista» (que es lo que Bunge DEFIENDE) con la tesis refutada.', correct: true, feedback: '¡Brillante! Bunge no refuta que el conductismo sea oscurantista: él SOSTIENE eso frente a la tesis implícita de que el conductismo sería un enfoque científico suficiente.' },
+              { label: 'Confundir «el conductismo es oscurantista» (que es lo que Bunge DEFIENDE) con la tesis refutada.', correct: true, feedback: 'Bunge no refuta que el conductismo sea oscurantista: él SOSTIENE eso frente a la tesis implícita de que el conductismo sería un enfoque científico suficiente.' },
               { label: 'Pensar que Bunge pertenece a la escuela conductista clásica.', correct: false, feedback: 'Bunge es un crítico filosófico del positivismo conductista, aunque reconozca aportes técnicos.' }
             ]
           },
           {
             question: '2. ¿Por qué sería falso decir que Bunge sostiene «el conductismo no aportó nada útil a la psicología»?',
             options: [
-              { label: 'Porque en la última oración tras «Sin embargo» reconoce logros reales en memoria, aprendizaje, rigor experimental y terapia.', correct: true, feedback: '¡Exacto! Leer hasta el punto final evita caricaturizar al autor.' },
+              { label: 'Porque en la última oración tras «Sin embargo» reconoce logros reales en memoria, aprendizaje, rigor experimental y terapia.', correct: true, feedback: 'Leer hasta el punto final evita caricaturizar al autor.' },
               { label: 'Porque Bunge jamás escribió críticas contra Skinner.', correct: false, feedback: 'En la primera mitad del fragmento sí critica explícitamente al conductismo como oscurantista.' }
             ]
           }
@@ -398,7 +398,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'c)', text: 'Argumentos: (a) niega los procesos mentales o su estudio científico; (b) rechaza aportes de la neurociencia; (c) desconfía de toda teoría; (d) se limita a describir sin explicar lo observado.' },
           { inciso: 'd)', text: 'Contratesis: el conductismo es oscurantista y limitado como marco explicativo general de lo psicológico, aunque haya logrado importantes aportes en memoria, aprendizaje, rigor experimental y terapia conductual.' }
         ],
-        caveat: 'Regla anti-caricatura: no atribuir a Bunge «el conductismo no hizo ningún aporte»; la concesión final tras «Sin embargo» demuestra lo contrario.'
+        caveat: 'Lectura fiel al texto: no atribuir a Bunge «el conductismo no hizo ningún aporte»; la concesión final tras «Sin embargo» demuestra lo contrario.'
       },
       {
         id: 'c2-e4',
@@ -426,13 +426,13 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué demuestra Piaget a partir de la frase «no existen comienzos absolutos»?',
             options: [
               { label: 'Que solo importa estudiar a los recién nacidos y olvidar la ciencia moderna.', correct: false, feedback: 'Justo lo contrario: niega dar un privilegio exclusivo a una supuesta primera fase.' },
-              { label: 'Que remontarse a la génesis no privilegia una primera fase absoluta, sino que exige conocer todas las fases para entender la construcción.', correct: true, feedback: '¡Correcto! Esa es la tesis compleja que abre después del conector «Por tanto».' }
+              { label: 'Que remontarse a la génesis no privilegia una primera fase absoluta, sino que exige conocer todas las fases para entender la construcción.', correct: true, feedback: 'Esa es la tesis compleja que abre después del conector «Por tanto».' }
             ]
           },
           {
             question: '2. ¿Qué ordenación estructural tiene esta demostración?',
             options: [
-              { label: 'Premisas → conclusión.', correct: true, feedback: '¡Sí! Primero caracteriza su enfoque y la continuidad sin comienzos absolutos; luego concluye con «Por tanto».' },
+              { label: 'Premisas → conclusión.', correct: true, feedback: 'Primero caracteriza su enfoque y la continuidad sin comienzos absolutos; luego concluye con «Por tanto».' },
               { label: 'Conclusión → premisas.', correct: false, feedback: 'Observa dónde está el «Por tanto»: aparece antes del último gran bloque.' }
             ]
           }
@@ -462,7 +462,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 17–19',
     subtitle: 'Tetratlón III (4 ejercicios) · De casos singulares a generalizaciones probables y lectura honesta de muestras',
     summary: 'La inducción parte de observaciones o casos particulares para proyectar una conclusión general con grado probable (no necesario). Además, no todo párrafo incluye una muestra estadística formal.',
-    keyRule: 'Regla de oro del capítulo: en el Tetratlón III distingue siempre dos planos (Solucionario Clase 3): (1) si el texto presenta una muestra empírica con individuos y proporciones, o si solo usa ejemplos conceptuales/reflexiones teóricas; y (2) no inventes muestras ni porcentajes donde el autor no los da.',
+    keyRule: 'Criterio central del capítulo: en el Tetratlón III distingue siempre dos planos (Solucionario Clase 3): (1) si el texto presenta una muestra empírica con individuos y proporciones, o si solo usa ejemplos conceptuales/reflexiones teóricas; y (2) no inventes muestras ni porcentajes donde el autor no los da.',
     exercises: [
       {
         id: 'c3-e1',
@@ -492,7 +492,7 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué conector marca el paso a la conclusión en este fragmento y qué significa?',
             options: [
-              { label: '«Ergo» (equivale a «por lo tanto / en consecuencia»).', correct: true, feedback: '¡Exacto! Justo después de los dos ejemplos con «Si…», «Ergo» introduce la conclusión.' },
+              { label: '«Ergo» (equivale a «por lo tanto / en consecuencia»).', correct: true, feedback: 'Justo después de los dos ejemplos con «Si…», «Ergo» introduce la conclusión.' },
               { label: '«¿Pero es esta línea algo más…?»', correct: false, feedback: 'Esas preguntas iniciales abren el problema; no conectan premisas con conclusión.' }
             ]
           },
@@ -500,7 +500,7 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Conviene describir los casos del pasaje (bolsa y grabado de Hokusai) como una «muestra estadística»?',
             options: [
               { label: 'Sí, porque son dos personas distintas encuestadas.', correct: false, feedback: 'No son participantes encuestados, sino dos ejemplos conceptuales de uso de un trazo.' },
-              { label: 'No; son dos ejemplos ilustrativos de usos de una línea, así que apoyan una conclusión probable y conceptual, no necesaria ni estadística.', correct: true, feedback: '¡Correcto! Reconocer cuándo NO hay una muestra experimental es una habilidad crítica esencial.' }
+              { label: 'No; son dos ejemplos ilustrativos de usos de una línea, así que apoyan una conclusión probable y conceptual, no necesaria ni estadística.', correct: true, feedback: 'Reconocer cuándo NO hay una muestra experimental es una habilidad crítica esencial.' }
             ]
           }
         ],
@@ -544,7 +544,7 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué frase introduce el conector «por tanto» hacia el cierre del pasaje?',
             options: [
-              { label: '«El yo pasó… a ocupar un puesto entre los objetos sexuales y fue reconocido… como el más significativo de ellos».', correct: true, feedback: '¡Exacto! Parte del reconocimiento previo de que el yo es el depósito primitivo de la libido para concluir su lugar central.' },
+              { label: '«El yo pasó… a ocupar un puesto entre los objetos sexuales y fue reconocido… como el más significativo de ellos».', correct: true, feedback: 'Parte del reconocimiento previo de que el yo es el depósito primitivo de la libido para concluir su lugar central.' },
               { label: '«Cuando la libido permanecía así en el yo, se la denominó narcisista».', correct: false, feedback: 'Esa oración solo introduce un nombre técnico («narcisista») para ese fenómeno.' }
             ]
           },
@@ -552,7 +552,7 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Presenta el texto pacientes individuales enumerados o un tamaño de muestra definido?',
             options: [
               { label: 'Sí, cita 24 niños y adultos observados.', correct: false, feedback: 'Eso pasaba en el prototipo de Ardila y Bunge sobre Vaughan (p. 17), no aquí. Aquí no se individualizan sujetos ni cantidades.' },
-              { label: 'No; invoca observaciones clínicas y estudio infantil en términos generales, sin detallar personas ni selección muestral.', correct: true, feedback: '¡Correcto! Por eso la conclusión es revisable/probable dentro del análisis psicoanalítico, sin inventar cifras.' }
+              { label: 'No; invoca observaciones clínicas y estudio infantil en términos generales, sin detallar personas ni selección muestral.', correct: true, feedback: 'Por eso la conclusión es revisable/probable dentro del análisis psicoanalítico, sin inventar cifras.' }
             ]
           }
         ],
@@ -567,7 +567,7 @@ window.PLP_CHAPTERS.push(
           { inciso: 'c)', text: 'Casos mencionados: observaciones sobre introversión y desarrollo infantil temprano, pero sin individualizar personas, cantidades ni procedimiento de selección (no inventar una muestra).' },
           { inciso: 'd)', text: 'Alcance: presenta una caracterización general de la dinámica del yo y la libido, sin restringirse expresamente a «la mayoría» ni reportar porcentaje poblacional.' }
         ],
-        caveat: 'Regla anti-invención: si el autor no dice cuántos niños observó, tu solución debe indicar honestamente que no se especifican sujetos ni muestra cuantificada.'
+        caveat: 'Criterio de fidelidad textual: si el autor no dice cuántos niños observó, tu solución debe indicar honestamente que no se especifican sujetos ni muestra cuantificada.'
       },
       {
         id: 'c3-e3',
@@ -597,13 +597,13 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué tono de fuerza lógica imprimen las palabras «puede» y «tal vez» en el texto?',
             options: [
               { label: 'Necesidad matemática absoluta e infalible.', correct: false, feedback: '«Puede» y «tal vez» expresan exactamente lo contrario: posibilidad abierta y cautela.' },
-              { label: 'Posibilidad y cautela (conclusión no necesaria ni medida estadísticamente).', correct: true, feedback: '¡Exacto! El propio Fromm modera lo que concluye con «tal vez».' }
+              { label: 'Posibilidad y cautela (conclusión no necesaria ni medida estadísticamente).', correct: true, feedback: 'El propio Fromm modera lo que concluye con «tal vez».' }
             ]
           },
           {
             question: '2. ¿Existen «casos singulares observados» en este pasaje o es una reflexión conceptual?',
             options: [
-              { label: 'Es una reflexión conceptual general: «la otra persona» designa un término genérico, no un sujeto individual observado en una muestra.', correct: true, feedback: '¡Correcto! Reconocer esto demuestra lectura crítica real en vez de forzar el molde estadístico donde no aplica.' },
+              { label: 'Es una reflexión conceptual general: «la otra persona» designa un término genérico, no un sujeto individual observado en una muestra.', correct: true, feedback: 'Reconocer esto demuestra lectura crítica real en vez de forzar el molde estadístico donde no aplica.' },
               { label: 'Sí, narra la historia de un paciente concreto llamado «él».', correct: false, feedback: '«Él» retoma gramaticalmente a «la otra persona» en abstracto, no a un estudio de caso individual.' }
             ]
           }
@@ -649,13 +649,13 @@ window.PLP_CHAPTERS.push(
             question: '1. ¿Qué sostiene exactamente la conclusión introducida después del «Pero» y «por lo tanto»?',
             options: [
               { label: 'Que Freud tenía razón sobre los impulsos instintivos frente a Marx.', correct: false, feedback: 'Freud es mencionado precisamente como otro de los enfoques unilaterales cuando se excluye a los demás sectores.' },
-              { label: 'Que toda explicación unilateral que excluye los demás sectores carece de equilibrio y es errónea, debiendo estudiarse cómo interactúan todos.', correct: true, feedback: '¡Exacto! Integra la crítica al reduccionismo con la tarea de estudiar sus influencias mutuas.' }
+              { label: 'Que toda explicación unilateral que excluye los demás sectores carece de equilibrio y es errónea, debiendo estudiarse cómo interactúan todos.', correct: true, feedback: 'Integra la crítica al reduccionismo con la tarea de estudiar sus influencias mutuas.' }
             ]
           },
           {
             question: '2. ¿Qué alcance tiene la frase «toda explicación que analice un solo sector…» y cómo se respalda?',
             options: [
-              { label: 'La frase se formula con alcance universal («toda explicación»), apoyándose en 4 ejemplos históricos de teorías, no en un recuento de todos los autores posibles.', correct: true, feedback: '¡Brillante distinción! Diferenciar la pretensión universal de la frase respecto del apoyo conceptual/ejemplar es clave.' },
+              { label: 'La frase se formula con alcance universal («toda explicación»), apoyándose en 4 ejemplos históricos de teorías, no en un recuento de todos los autores posibles.', correct: true, feedback: 'Diferenciar la pretensión universal de la frase respecto del apoyo conceptual/ejemplar es clave.' },
               { label: 'Habla solo de una minoría estadística medida en encuesta.', correct: false, feedback: '«Toda explicación» es universal, aunque tampoco hay encuesta estadística.' }
             ]
           }
@@ -686,7 +686,7 @@ window.PLP_CHAPTERS.push(
     pages: 'pp. 22–23',
     subtitle: 'Tetratlón IV (4 ejercicios) · Origen, destino, atributos observados y propiedad inferida probablemente',
     summary: 'La analogía argumentativa compara dos o más objetos o casos (origen y destino) con varios atributos semejantes ya conocidos para inferir con probabilidad que el destino comparte además otro atributo observado en el origen.',
-    keyRule: 'Regla de oro del capítulo: separa rigurosamente (1) los atributos observados/presupuestos que van en las PREMISAS de (2) el nuevo atributo todavía inferido que aparece solo en la CONCLUSIÓN. No confundas metáfora literaria (solo ilustra) con argumento analógico (extrae conclusión probable).',
+    keyRule: 'Criterio central del capítulo: separa rigurosamente (1) los atributos observados/presupuestos que van en las PREMISAS de (2) el nuevo atributo todavía inferido que aparece solo en la CONCLUSIÓN. No confundas metáfora literaria (solo ilustra) con argumento analógico (extrae conclusión probable).',
     exercises: [
       {
         id: 'c4-e1',
@@ -716,14 +716,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué papel lógico cumple la «semejanza de los nervios del gusto y del sistema nervioso» en este texto?',
             options: [
-              { label: 'Es una observación anatómica hecha al microscopio antes de empezar el razonamiento.', correct: false, feedback: '¡Cuidado! El texto solo observa conductas ante café, tabaco y cerveza; no realiza ninguna disección.' },
-              { label: 'Es la propiedad INFERIDA en la conclusión a partir de las semejanzas conductuales observadas.', correct: true, feedback: '¡Exacto! Separar lo observado en conducta de lo inferido en anatomía es la clave de este ejercicio.' }
+              { label: 'Es una observación anatómica hecha al microscopio antes de empezar el razonamiento.', correct: false, feedback: 'El texto solo observa conductas ante café, tabaco y cerveza; no realiza ninguna disección.' },
+              { label: 'Es la propiedad INFERIDA en la conclusión a partir de las semejanzas conductuales observadas.', correct: true, feedback: 'Separar lo observado en conducta de lo inferido en anatomía es la clave de este ejercicio.' }
             ]
           },
           {
             question: '2. ¿Cuáles son las dos clases u «objetos» comparados por Darwin?',
             options: [
-              { label: 'Los monos (incluidos los mandriles) y el ser humano.', correct: true, feedback: '¡Correcto! El libro menciona mandriles como parte del conjunto de los monos frente al ser humano.' },
+              { label: 'Los monos (incluidos los mandriles) y el ser humano.', correct: true, feedback: 'El libro menciona mandriles como parte del conjunto de los monos frente al ser humano.' },
               { label: 'El café, el tabaco, la cerveza y el jugo de limón.', correct: false, feedback: 'Esas son las sustancias empleadas para observar los gustos y reacciones, no los organismos comparados.' }
             ]
           }
@@ -768,7 +768,7 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Cuáles son los dos dominios comparados por Gardner?',
             options: [
-              { label: 'El aprendizaje del canto de las aves (origen) y el dominio de sistemas cognoscitivos/simbólicos culturales en organismos superiores y humanos (destino).', correct: true, feedback: '¡Exacto! Compara dos procesos de adquisición de habilidades complejas.' },
+              { label: 'El aprendizaje del canto de las aves (origen) y el dominio de sistemas cognoscitivos/simbólicos culturales en organismos superiores y humanos (destino).', correct: true, feedback: 'Compara dos procesos de adquisición de habilidades complejas.' },
               { label: 'El canto de las aves y la teoría evolutiva de Darwin.', correct: false, feedback: 'Gardner no menciona a Darwin aquí; proyecta el modelo aviario hacia sistemas simbólicos humanos.' }
             ]
           },
@@ -776,7 +776,7 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Por qué esta conclusión analógica es particularmente cautelosa y académicamente sólida?',
             options: [
               { label: 'Porque afirma que hablar castellano es idéntico biológicamente a piar.', correct: false, feedback: 'Nunca afirma identidad total; eso sería exagerar una analogía.' },
-              { label: 'Porque usa matizadores («algún día», «podrán», «algunos de los principios») evitando exagerar el alcance.', correct: true, feedback: '¡Correcto! Reconoce el carácter probable y heurístico de la comparación.' }
+              { label: 'Porque usa matizadores («algún día», «podrán», «algunos de los principios») evitando exagerar el alcance.', correct: true, feedback: 'Reconoce el carácter probable y heurístico de la comparación.' }
             ]
           }
         ],
@@ -819,14 +819,14 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué dos propiedades principales comparte, según Jung, el ámbito físico con el psicológico en las premisas?',
             options: [
-              { label: 'Variación de intensidad («en más o menos») y diversidad de modos de manifestarse (como calor/luz frente a sexualidad/hambre).', correct: true, feedback: '¡Correcto! Esas son las dos correspondencias centrales que motivan la unificación conceptual.' },
+              { label: 'Variación de intensidad («en más o menos») y diversidad de modos de manifestarse (como calor/luz frente a sexualidad/hambre).', correct: true, feedback: 'Esas son las dos correspondencias centrales que motivan la unificación conceptual.' },
               { label: 'Que las emociones humanas se miden exactamente en voltios y grados Celsius.', correct: false, feedback: 'Eso confundiría una analogía conceptual con identidad física de unidades de medida.' }
             ]
           },
           {
             question: '2. ¿Qué advierte el análisis crítico frente a este tipo de analogía psicológica?',
             options: [
-              { label: 'Que concebir los impulsos por analogía con la energía no prueba que «energía psíquica» sea una magnitud física real ni permite importar leyes físicas sin evidencia propia.', correct: true, feedback: '¡Exacto! Las analogías conceptuales inspiran modelos, pero exigen definiciones y pruebas empíricas propias en psicología.' },
+              { label: 'Que concebir los impulsos por analogía con la energía no prueba que «energía psíquica» sea una magnitud física real ni permite importar leyes físicas sin evidencia propia.', correct: true, feedback: 'Las analogías conceptuales inspiran modelos, pero exigen definiciones y pruebas empíricas propias en psicología.' },
               { label: 'Que demuestra por deducción las leyes de la termodinámica aplicadas a la mente.', correct: false, feedback: 'Al contrario: la analogía nunca deduce ni demuestra leyes físicas dentro de otra disciplina.' }
             ]
           }
@@ -860,9 +860,9 @@ window.PLP_CHAPTERS.push(
             { term: 'Tendencia grupal vs. determinismo', def: 'Que un grupo muestre mayor promedio de imitación hace probable la respuesta en un nuevo caso similar, pero NO la vuelve inevitable.' }
           ]
         },
-        annotatedHtml: 'Observa el experimento del psicólogo canadiense Albert Bandura sobre el aprendizaje de la agresividad por parte de los niños en el siguiente sitio web: http://www.youtube.com/watch?v=uMwOexrV6fM<br><br>Ahora bien, las características de nuestro razonamiento analógico, <span class="hl hl-premisa">al realizar el experimento con otro niño</span>, sería el siguiente: <span class="hl hl-conc">[Escenario analógico guiado: si el nuevo niño comparte edad preescolar, exposición al modelo agresivo y sala de juego posterior sin el modelo, entonces es probable que imite conductas agresivas observadas]</span>.',
-        highlightNote: 'Dado que la cita original solo plantea la instrucción y un enlace vencido, el análisis compara a los niños observados en Bandura et al. (1961) (origen) con el nuevo niño hipotético en situación análoga (destino).',
-        supportCardHtml: '<strong>Ficha empírica verificada — Bandura, Ross y Ross (1961):</strong> Participaron <strong>72 niños en edad preescolar</strong> (36 niños y 36 niñas). Se compararon exposición a un modelo adulto agresivo (física y verbalmente ante el muñeco), un modelo no agresivo y un grupo de control sin modelo. Al pasar luego a otra sala sin el adulto, quienes observaron el modelo agresivo mostraron significativamente mayor imitación agresiva (<a href="https://doi.org/10.1037/h0045925" target="_blank" rel="noopener noreferrer">DOI: 10.1037/h0045925</a>).',
+        annotatedHtml: 'Observa el experimento del psicólogo canadiense Albert Bandura sobre el aprendizaje de la agresividad por parte de los niños en el siguiente sitio web:<br>http://www.youtube.com/watch?v=uMwOexrV6fM<br><br>Ahora bien, las características de nuestro razonamiento analógico, <span class="hl hl-premisa">al realizar el experimento con otro niño</span>, sería el siguiente:',
+        highlightNote: 'El libro introduce aquí una consigna de extensión analógica apoyada en un enlace de video externo actualmente caído; por eso la ficha empírica y el escenario comparable se detallan abajo en la explicación.',
+        supportCardHtml: '<strong>Ficha empírica verificada — Bandura, Ross y Ross (1961):</strong> Participaron <strong>72 niños en edad preescolar</strong> (36 niños y 36 niñas). Se compararon exposición a un modelo adulto agresivo (física y verbalmente ante el muñeco), un modelo no agresivo y un grupo de control sin modelo. Al pasar luego a otra sala sin el adulto, quienes observaron el modelo agresivo mostraron significativamente mayor imitación agresiva (<a href="https://doi.org/10.1037/h0045925" target="_blank" rel="noopener noreferrer">DOI: 10.1037/h0045925</a>). <strong>Caso hipotético de destino:</strong> otro niño preescolar observa el modelo agresivo y pasa a una sala de juego equivalente sin el adulto.',
         consignas: [
           'a) ¿Cuántos y cuáles son los objetos comparados?',
           'b) ¿Cuántos y cuáles son los atributos comparados?',
@@ -873,7 +873,7 @@ window.PLP_CHAPTERS.push(
           {
             question: '1. ¿Qué error típico hay que evitar al señalar los «objetos comparados» (origen y destino)?',
             options: [
-              { label: 'Confundir al modelo adulto con el niño que observa; el origen son los niños observados en el estudio y el destino es el nuevo niño.', correct: true, feedback: '¡Exacto! Predecimos la conducta de un niño a partir de otros niños en condiciones similares, no comparando al adulto con el niño.' },
+              { label: 'Confundir al modelo adulto con el niño que observa; el origen son los niños observados en el estudio y el destino es el nuevo niño.', correct: true, feedback: 'Predecimos la conducta de un niño a partir de otros niños en condiciones similares, no comparando al adulto con el niño.' },
               { label: 'Comparar el video de YouTube contra el muñeco Bobo.', correct: false, feedback: 'Son elementos del diseño o soporte, no los sujetos cuya respuesta comparamos.' }
             ]
           },
@@ -881,12 +881,12 @@ window.PLP_CHAPTERS.push(
             question: '2. ¿Cómo debe formularse la conclusión analógica sobre el nuevo niño?',
             options: [
               { label: '«Con total seguridad y sin excepción, el nuevo niño golpeará exactamente igual al muñeco».', correct: false, feedback: 'Eso convierte una tendencia estadística/analógica probable en determinismo absoluto, lo cual es inválido.' },
-              { label: '«Es probable que el nuevo niño también imite algunas conductas agresivas observadas del modelo».', correct: true, feedback: '¡Perfecto! Conserva la cautela probabilística propia de la analogía y de los datos de Bandura et al. (1961).' }
+              { label: '«Es probable que el nuevo niño también imite algunas conductas agresivas observadas del modelo».', correct: true, feedback: 'Conserva la cautela probabilística propia de la analogía y de los datos de Bandura et al. (1961).' }
             ]
           }
         ],
         hints: [
-          'Asegúrate de no incluir la «imitación agresiva futura» dentro de las semejanzas YA observadas del nuevo niño: ¡eso es justo lo que todavía no hemos visto y vamos a inferir!',
+          'Asegúrate de no incluir la «imitación agresiva futura» dentro de las semejanzas YA observadas del nuevo niño: porque ese rasgo es precisamente lo que aún se quiere inferir.',
           'En condiciones pertinentes incluye: edad preescolar, exposición al modelo adulto agresivo y oportunidad posterior de jugar en un ambiente similar.'
         ],
         logicMap: 'Origen (niños de Bandura 1961: preescolares + vieron modelo agresivo + sala sin modelo ──▶ imitaron) + Destino (nuevo niño con esas 3 condiciones) ──▶ Conclusión probable (nuevo niño probablemente imitará conductas agresivas)',
