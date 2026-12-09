@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicios del Libro Base (Caps. I–VIII) — Pensamiento Lógico Preuniversitario</title>
+  <meta name="description" content="Recopilación completa, interactiva y guiada de los 33 ejercicios del libro base Pensamiento Lógico-5 (UMSA · Psicología): comprensión del texto, pistas paso a paso y resolución detallada.">
+
+  <!-- Tipografía Académica y Didáctica -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/ejercicios-libro.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="crest-icon" aria-label="Volver al portal del curso" title="Portal del curso">Ψ</a>
+        <div class="brand-text">
+          <h1>Banco Guiado del Libro Base</h1>
+          <p>Pensamiento Lógico-5 · Capítulos I–VIII (33 ejercicios)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn-header-secondary" title="Volver al portal principal del curso">
+          <span>← Portal del curso</span>
+        </a>
+        <button id="btn-reset-progress" type="button" class="btn-header-ghost" title="Reiniciar respuestas guardadas">
+          <span>Reiniciar avance</span>
+        </button>
+        <button id="theme-toggle" type="button" class="theme-toggle-btn" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PORTADA DIDÁCTICA Y GUÍA DE USO -->
+  <section class="hero-guide">
+    <div class="container">
+      <div class="hero-badge">Cuaderno Interactivo Completo · UMSA Psicología</div>
+      <h2 class="hero-title">Todos los Tetratlones y el Pentatlón del Libro Base</h2>
+      <p class="hero-lead">
+        Aquí tienes reunidos los <strong>33 ejercicios oficiales</strong> de <em>Pensamiento Lógico-5</em> (Capítulos I al VIII). Cada ficha está pensada para acompañarte paso a paso: primero entender qué dice realmente el autor en su contexto, luego ensayar tu propio análisis con retroalimentación inmediata y finalmente contrastar cada inciso con rigor lógico.
+      </p>
+
+      <div class="method-steps" aria-label="Ruta recomendada en cuatro pasos">
+        <div class="method-step">
+          <span class="step-num">1</span>
+          <div>
+            <strong>Comprende el texto</strong>
+            <span>Contexto, traducción a palabras claras y glosario breve antes de analizar.</span>
+          </div>
+        </div>
+        <div class="method-step">
+          <span class="step-num">2</span>
+          <div>
+            <strong>Practica con pistas</strong>
+            <span>Responde el autochequeo interactivo y usa las pistas progresivas si lo necesitas.</span>
+          </div>
+        </div>
+        <div class="method-step">
+          <span class="step-num">3</span>
+          <div>
+            <strong>Activa el subrayado</strong>
+            <span>Visualiza premisas, conclusiones y conectores directamente sobre la cita original.</span>
+          </div>
+        </div>
+        <div class="method-step">
+          <span class="step-num">4</span>
+          <div>
+            <strong>Revisa cada inciso</strong>
+            <span>Compara tu solución con el solucionario completo, el esquema lógico y las erratas detectadas.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="color-legend" aria-label="Código de colores del análisis lógico">
+        <span class="legend-title">Código de colores:</span>
+        <span class="legend-chip hl-premisa">Premisa / Origen</span>
+        <span class="legend-chip hl-conc">Conclusión / Tesis</span>
+        <span class="legend-chip hl-conn">Conector lógico</span>
+        <span class="legend-chip hl-mid">Conclusión intermedia</span>
+        <span class="legend-chip hl-ref">Tesis refutada</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BARRA DE FILTROS, BÚSQUEDA Y PROGRESO -->
+  <div class="controls-bar" id="controls-bar">
+    <div class="container controls-inner">
+      <div class="progress-summary" aria-live="polite">
+        <div class="progress-text-row">
+          <span class="progress-label">Progreso de práctica autochequeada</span>
+          <span class="progress-count" id="progress-count">0 / 33 ejercicios</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="33" aria-valuenow="0" id="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="search-and-actions">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="search-input" placeholder="Buscar por autor, palabra, conector o falacia..." aria-label="Buscar ejercicios">
+        </div>
+        <button type="button" id="btn-toggle-highlights-all" class="btn-utility" aria-pressed="false" title="Activar o desactivar subrayado en todas las tarjetas visibles">
+          🖍️ Subrayar todos
+        </button>
+        <button type="button" id="btn-toggle-solutions-all" class="btn-utility" aria-pressed="false" title="Abrir o cerrar todas las resoluciones visibles">
+          📖 Abrir soluciones
+        </button>
+      </div>
+
+      <nav class="chapter-tabs" id="chapter-tabs" aria-label="Filtrar ejercicios por capítulo"></nav>
+    </div>
+  </div>
+
+  <!-- LISTADO PRINCIPAL DE CAPÍTULOS Y EJERCICIOS -->
+  <main class="main-workspace container" id="exercises-root">
+    <noscript>
+      <p class="noscript-warning">Activa JavaScript para cargar el banco interactivo de los 33 ejercicios del libro base.</p>
+    </noscript>
+  </main>
+
+  <!-- BOTÓN SUBIR ARRIBA -->
+  <button type="button" id="btn-scroll-top" class="btn-scroll-top" aria-label="Volver arriba" title="Volver al inicio">↑</button>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Pensamiento Lógico Preuniversitario · Carrera de Psicología · UMSA</strong></p>
+      <p style="margin-top: 0.35rem; font-size: 0.78rem;">
+        Material basado íntegramente en <em>Pensamiento Lógico-5</em> (Salazar et al., s. f.) y alineado con los solucionarios del curso.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/ejercicios-data-1.js"></script>
+  <script src="js/ejercicios-data-2.js"></script>
+  <script src="js/ejercicios-libro.js"></script>
+</body>
+</html>

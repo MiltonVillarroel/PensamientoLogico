@@ -179,6 +179,11 @@
       background: var(--bg-hover);
       color: var(--brand-accent);
     }
+    .cnav-book-link {
+      margin-top: -10px;
+      border-color: var(--brand-accent);
+      background: var(--brand-light);
+    }
 
     .cnav-sec-title {
       font-family: var(--font-mono, 'Roboto Mono', monospace);
@@ -591,6 +596,10 @@
       <a href="index.html" class="cnav-home-link">
         <span>⌂ &nbsp;Portal e Índice del Curso</span>
         <span style="color:var(--text-muted); font-size:0.8rem;">→</span>
+      </a>
+      <a href="ejercicios-libro.html" target="_blank" rel="noopener noreferrer" class="cnav-home-link cnav-book-link">
+        <span>📖 &nbsp;Ejercicios del libro (Caps. I–VIII)</span>
+        <span style="color:var(--brand-accent); font-size:0.8rem;" title="Se abre en una nueva pestaña">↗</span>
       </a>
 
       <div>
