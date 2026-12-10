@@ -28,6 +28,8 @@ El proyecto se organiza dentro de la carpeta `sitio/`:
 ```
 sitio/
 ├── index.html                      # Portal institucional (Sesiones 01–08 visibles y disponibles; 09 oculta)
+├── contenido-diapositivas.html     # Presentación completa del Módulo III en diapositivas (53 slides: portada + 52 láminas)
+├── ejercicios-libro.html           # Banco guiado de los 33 ejercicios del libro base (Caps. I–VIII)
 ├── clase-01.html                   # Diapositivas interactivas de la Clase 1 (44 slides)
 ├── clase-02.html                   # Diapositivas interactivas de la Clase 2 (33 slides)
 ├── clase-03.html                   # Diapositivas interactivas de la Clase 3 · Inducción (18 slides)
@@ -38,9 +40,10 @@ sitio/
 ├── clase-08.html                   # Diapositivas interactivas de la Clase 8 · Falacias y Repaso general Caps. VII–VIII (27 slides)
 ├── assets/
 │   ├── qr.svg                      # Código QR de acceso móvil al sitio
+│   ├── diapositivas-modulo/        # Láminas diapositiva-01.webp a diapositiva-52.webp extraídas de Pensamiento _logico.pdf
 │   └── slides/                     # Láminas lamina-01.webp a lamina-26.webp extraídas de presentacion.pdf
-├── css/                            # Hojas de estilo separadas (index, clase-01 a clase-08)
-├── js/                             # Scripts separados (theme, index, course-nav, clase-01 a clase-08)
+├── css/                            # Hojas de estilo separadas (index, contenido-diapositivas, ejercicios-libro, clase-01 a clase-08)
+├── js/                             # Scripts separados (theme, index, contenido-diapositivas, course-nav, ejercicios-*, clase-01 a clase-08)
 ├── pendientes/
 │   └── clase-03-pendiente.html     # Material pendiente de Clase 3 (Cap. IV Analogía, Tetratlón IV y Ejercicios 4–7 y 9)
 └── README.md                       # Documentación técnica y pedagógica (este archivo)

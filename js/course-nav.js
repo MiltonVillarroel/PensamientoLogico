@@ -184,6 +184,20 @@
       border-color: var(--brand-accent);
       background: var(--brand-light);
     }
+    .cnav-slides-link {
+      margin-top: -10px;
+      border-color: var(--brand-accent);
+      background: var(--brand-light);
+    }
+    .cnav-slides-link.is-current {
+      background: var(--brand-primary);
+      border-color: var(--brand-primary);
+      color: #ffffff;
+    }
+    .cnav-slides-link.is-current:hover {
+      background: var(--brand-primary);
+      color: #ffffff;
+    }
 
     .cnav-sec-title {
       font-family: var(--font-mono, 'Roboto Mono', monospace);
@@ -601,6 +615,18 @@
         <span>📖 &nbsp;Ejercicios del libro (Caps. I–VIII)</span>
         <span style="color:var(--brand-accent); font-size:0.8rem;" title="Se abre en una nueva pestaña">↗</span>
       </a>
+      ${(() => {
+        const isSlidesPage = currentFile === 'contenido-diapositivas.html' || currentFile === 'contenido-diapositivas';
+        return isSlidesPage
+          ? `<a href="contenido-diapositivas.html" class="cnav-home-link cnav-slides-link is-current">
+               <span>🖥️ &nbsp;Contenido en diapositivas</span>
+               <span style="font-size:0.78rem;">Actual</span>
+             </a>`
+          : `<a href="contenido-diapositivas.html" target="_blank" rel="noopener noreferrer" class="cnav-home-link cnav-slides-link">
+               <span>🖥️ &nbsp;Contenido en diapositivas</span>
+               <span style="color:var(--brand-accent); font-size:0.8rem;" title="Se abre en una nueva pestaña">↗</span>
+             </a>`;
+      })()}
 
       <div>
         <div class="cnav-sec-title">Saltar a otra clase</div>
@@ -619,7 +645,7 @@
       </div>` : ''}
 
       <div>
-        <div class="cnav-sec-title">Diapositivas de esta clase (${slideEls.length})</div>
+        <div class="cnav-sec-title">${(currentFile === 'contenido-diapositivas.html' || currentFile === 'contenido-diapositivas') ? 'Diapositivas del módulo' : 'Diapositivas de esta clase'} (${slideEls.length})</div>
         <div class="cnav-slide-list" id="cnav-slide-list">
           ${slideListHtml}
         </div>

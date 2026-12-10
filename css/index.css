@@ -200,6 +200,47 @@ header.site-header {
   flex-shrink: 0;
 }
 
+/* BOTÓN NUEVA PESTAÑA: CONTENIDO EN DIAPOSITIVAS */
+.btn-slides-deck {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.45rem 0.92rem;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  background-color: #ede9fe;
+  color: #5b21b6;
+  border: 1px solid rgba(109, 40, 217, 0.28);
+  transition: var(--transition);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.btn-slides-deck:hover {
+  background-color: #6d28d9;
+  color: #ffffff;
+  border-color: transparent;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(109, 40, 217, 0.24);
+}
+
+[data-theme="dark"] .btn-slides-deck {
+  background-color: rgba(167, 139, 250, 0.16);
+  color: #c4b5fd;
+  border-color: rgba(167, 139, 250, 0.35);
+}
+
+[data-theme="dark"] .btn-slides-deck:hover {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+.btn-slides-deck svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
 /* BOTÓN ÚNICO DE ACCESO AL DRIVE */
 .btn-material {
   display: inline-flex;
@@ -723,6 +764,7 @@ footer.site-footer {
     flex-wrap: wrap;
   }
   .btn-book-bank,
+  .btn-slides-deck,
   .btn-material,
   .btn-whatsapp,
   .btn-qr {
